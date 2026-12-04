@@ -11,3 +11,4 @@ GeoStory-Pack/workspace/*/frames/
 GeoStory-Pack/workspace/*/frames_preview/
 GeoStory-Pack/workspace/*/mix.wav
 GeoStory-Pack/workspace/*/plates/terrain_v/
+*.log
