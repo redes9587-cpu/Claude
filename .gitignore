@@ -1,0 +1,10 @@
+# downloaded archives
+_dl/
+# installed dependencies and caches
+node_modules/
+__pycache__/
+*.pyc
+# render outputs / self-test (regenerable, large)
+GeoStory-Pack/workspace/_selftest/
+GeoStory-Pack/workspace/*/frames/
+*.mp4
