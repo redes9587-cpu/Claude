@@ -1,0 +1,288 @@
+{
+ "characters": [
+  {
+   "id": "boss",
+   "role": "1980s trafficking network organiser, ex-police (role-based)",
+   "skin": "light",
+   "head": "oval",
+   "hair": {
+    "style": "side",
+    "color": "#1f1714"
+   },
+   "facial": {
+    "style": "mustache",
+    "color": "#1f1714"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "suit",
+    "color": "#2b2f3a",
+    "shirt": "#ece6da",
+    "tie": "#6a2230",
+    "buttons": "single"
+   },
+   "headwear": {
+    "type": "none"
+   }
+  },
+  {
+   "id": "grower",
+   "role": "1980s ranch boss / grower (role-based)",
+   "skin": "tan",
+   "head": "round",
+   "hair": {
+    "style": "curly",
+    "color": "#18120f"
+   },
+   "facial": {
+    "style": "mustache",
+    "color": "#18120f"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "civilian",
+    "color": "#b8874a",
+    "shirt": "#f0e8d8",
+    "buttons": "single"
+   },
+   "headwear": {
+    "type": "fedora",
+    "color": "#d8c49a"
+   }
+  },
+  {
+   "id": "farmer",
+   "role": "Sierra Madre farmer",
+   "skin": "brown",
+   "head": "square",
+   "hair": {
+    "style": "short",
+    "color": "#141010"
+   },
+   "facial": {
+    "style": "stubble",
+    "color": "#141010"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "civilian",
+    "color": "#e9e2d0",
+    "shirt": "#e9e2d0",
+    "buttons": "none"
+   },
+   "headwear": {
+    "type": "fedora",
+    "color": "#c9ad74"
+   }
+  },
+  {
+   "id": "soldier",
+   "role": "Mexican army soldier 1970s-80s",
+   "skin": "tan",
+   "head": "oval",
+   "hair": {
+    "style": "short",
+    "color": "#1a1512"
+   },
+   "facial": {
+    "style": "none"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "uniform",
+    "color": "#55603f",
+    "accent": "#3d452c",
+    "shirt": "#55603f",
+    "trim": "none",
+    "buttons": "single",
+    "belt": true,
+    "tie": "#4b5538"
+   },
+   "headwear": {
+    "type": "helmet",
+    "color": "#4b5538",
+    "badge": "none"
+   }
+  },
+  {
+   "id": "agent",
+   "role": "1980s US federal drug agent (role-based)",
+   "skin": "tan",
+   "head": "square",
+   "hair": {
+    "style": "short",
+    "color": "#231915"
+   },
+   "facial": {
+    "style": "mustache",
+    "color": "#231915"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "suit",
+    "color": "#8a8e94",
+    "shirt": "#dfe8f0",
+    "tie": "#24324a",
+    "buttons": "single"
+   },
+   "headwear": {
+    "type": "none"
+   }
+  },
+  {
+   "id": "cop",
+   "role": "1980s Mexican state police officer",
+   "skin": "brown",
+   "head": "round",
+   "hair": {
+    "style": "short",
+    "color": "#151111"
+   },
+   "facial": {
+    "style": "mustache",
+    "color": "#151111"
+   },
+   "eyewear": "aviator",
+   "garment": {
+    "type": "uniform",
+    "color": "#c2b088",
+    "accent": "#8a7a58",
+    "shirt": "#c2b088",
+    "trim": "silver",
+    "buttons": "single",
+    "belt": true,
+    "tie": "#8a7a58"
+   },
+   "headwear": {
+    "type": "peaked_cap",
+    "color": "#3a3a40",
+    "badge": "star"
+   }
+  },
+  {
+   "id": "customs",
+   "role": "1980s US border inspector",
+   "skin": "pale",
+   "head": "oval",
+   "hair": {
+    "style": "short",
+    "color": "#7a5a3a"
+   },
+   "facial": {
+    "style": "none"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "uniform",
+    "color": "#2f4466",
+    "accent": "#d8c070",
+    "shirt": "#9fb2cc",
+    "tie": "#1d2436",
+    "trim": "gold",
+    "buttons": "single"
+   },
+   "headwear": {
+    "type": "peaked_cap",
+    "color": "#22304a",
+    "badge": "crest"
+   }
+  },
+  {
+   "id": "supplier",
+   "role": "1980s Colombian cocaine supplier (role-based)",
+   "skin": "light",
+   "head": "oval",
+   "hair": {
+    "style": "curly",
+    "color": "#2a1a12"
+   },
+   "facial": {
+    "style": "beard",
+    "color": "#2a1a12"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "civilian",
+    "color": "#f2efe6",
+    "shirt": "#f2efe6",
+    "buttons": "single"
+   },
+   "headwear": {
+    "type": "none"
+   }
+  },
+  {
+   "id": "heir_tj",
+   "role": "Tijuana successor boss (role-based)",
+   "skin": "light",
+   "head": "square",
+   "hair": {
+    "style": "short",
+    "color": "#3a2a1c"
+   },
+   "facial": {
+    "style": "goatee",
+    "color": "#3a2a1c"
+   },
+   "eyewear": "aviator",
+   "garment": {
+    "type": "coat",
+    "color": "#7a2e3a",
+    "shirt": "#efe6da",
+    "buttons": "single"
+   },
+   "headwear": {
+    "type": "none"
+   }
+  },
+  {
+   "id": "heir_jz",
+   "role": "Juarez successor boss (role-based)",
+   "skin": "tan",
+   "head": "oval",
+   "hair": {
+    "style": "side",
+    "color": "#14100e"
+   },
+   "facial": {
+    "style": "none"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "suit",
+    "color": "#3b5c78",
+    "shirt": "#efe6da",
+    "tie": "#c8a24a",
+    "buttons": "double"
+   },
+   "headwear": {
+    "type": "none"
+   }
+  },
+  {
+   "id": "heir_sin",
+   "role": "Sinaloa successor boss (role-based)",
+   "skin": "brown",
+   "head": "round",
+   "hair": {
+    "style": "short",
+    "color": "#120e0c"
+   },
+   "facial": {
+    "style": "mustache",
+    "color": "#120e0c"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "civilian",
+    "color": "#3f6a4a",
+    "shirt": "#3f6a4a",
+    "buttons": "single"
+   },
+   "headwear": {
+    "type": "fedora",
+    "color": "#2a2622"
+   }
+  }
+ ]
+}

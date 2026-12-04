@@ -1,0 +1,65 @@
+  frames 0/1564  4s
+  frames 30/1564  9s
+  frames 60/1564  20s
+  frames 90/1564  31s
+  frames 120/1564  33s
+  frames 150/1564  40s
+  frames 180/1564  48s
+  frames 210/1564  66s
+  frames 240/1564  85s
+  frames 270/1564  92s
+  frames 300/1564  104s
+  frames 330/1564  106s
+  frames 360/1564  112s
+  frames 390/1564  119s
+/home/user/Claude/GeoStory-Pack/engine/geostory/scene.py:353: RuntimeWarning: invalid value encountered in cast
+  if len(s_) >= 3: cv2.fillPoly(m, [np.round((s_ - off) * 16).astype(np.int32)], 1.0, cv2.LINE_AA, shift=4)
+/home/user/Claude/GeoStory-Pack/engine/geostory/scene.py:353: RuntimeWarning: invalid value encountered in cast
+  if len(s_) >= 3: cv2.fillPoly(m, [np.round((s_ - off) * 16).astype(np.int32)], 1.0, cv2.LINE_AA, shift=4)
+/home/user/Claude/GeoStory-Pack/engine/geostory/scene.py:353: RuntimeWarning: invalid value encountered in cast
+  if len(s_) >= 3: cv2.fillPoly(m, [np.round((s_ - off) * 16).astype(np.int32)], 1.0, cv2.LINE_AA, shift=4)
+/home/user/Claude/GeoStory-Pack/engine/geostory/scene.py:353: RuntimeWarning: invalid value encountered in cast
+  if len(s_) >= 3: cv2.fillPoly(m, [np.round((s_ - off) * 16).astype(np.int32)], 1.0, cv2.LINE_AA, shift=4)
+  frames 420/1564  126s
+  frames 450/1564  134s
+  frames 480/1564  140s
+  frames 510/1564  145s
+  frames 540/1564  151s
+  frames 570/1564  157s
+  frames 600/1564  162s
+WARN t=61.7s character 'cop' is partly outside the frame (feet/head cut) - move it or change the camera view
+WARN t=61.8s character 'cop' is partly outside the frame (feet/head cut) - move it or change the camera view
+  frames 630/1564  166s
+  frames 660/1564  168s
+  frames 690/1564  173s
+  frames 720/1564  177s
+  frames 750/1564  182s
+  frames 780/1564  187s
+  frames 810/1564  194s
+  frames 840/1564  196s
+  frames 870/1564  196s
+  frames 900/1564  200s
+  frames 930/1564  207s
+  frames 960/1564  213s
+  frames 990/1564  219s
+  frames 1020/1564  224s
+  frames 1050/1564  234s
+  frames 1080/1564  247s
+  frames 1110/1564  253s
+  frames 1140/1564  259s
+  frames 1170/1564  264s
+  frames 1200/1564  270s
+  frames 1230/1564  275s
+  frames 1260/1564  282s
+  frames 1290/1564  288s
+  frames 1320/1564  294s
+  frames 1350/1564  300s
+  frames 1380/1564  305s
+  frames 1410/1564  311s
+  frames 1440/1564  312s
+  frames 1470/1564  315s
+  frames 1500/1564  321s
+WARN t=151.2s text overlap: 'BROOKLYN' x '+38'
+  frames 1530/1564  327s
+  frames 1560/1564  333s
+done /home/user/Claude/GeoStory-Pack/workspace/guadalajara/final_preview.mp4 370s

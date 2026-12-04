@@ -8,3 +8,6 @@ __pycache__/
 GeoStory-Pack/workspace/_selftest/
 GeoStory-Pack/workspace/*/frames/
 *.mp4
+GeoStory-Pack/workspace/*/frames_preview/
+GeoStory-Pack/workspace/*/mix.wav
+GeoStory-Pack/workspace/*/plates/terrain_v/

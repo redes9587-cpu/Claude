@@ -1,0 +1,4 @@
+plate 5400x4325px  1.463 km/px
+tier: imagery
+regions: ['Peru', 'France', 'Suriname', 'Guyana', 'Costa Rica', 'Nicaragua', 'St-Martin', 'Sint Maarten', 'Brazil', 'Russia', 'Netherlands', 'Haiti'] | border lines: 21
+done workspace/guadalajara/plates/amer.png

@@ -1,0 +1,1797 @@
+[
+ {
+  "word": "El",
+  "start": 0.0,
+  "end": 0.163
+ },
+ {
+  "word": "quince",
+  "start": 0.209,
+  "end": 0.476
+ },
+ {
+  "word": "de",
+  "start": 0.534,
+  "end": 0.592
+ },
+ {
+  "word": "noviembre",
+  "start": 0.65,
+  "end": 1.091
+ },
+ {
+  "word": "de",
+  "start": 1.161,
+  "end": 1.242
+ },
+ {
+  "word": "dos",
+  "start": 1.312,
+  "end": 1.463
+ },
+ {
+  "word": "mil",
+  "start": 1.521,
+  "end": 1.683
+ },
+ {
+  "word": "veintiséis",
+  "start": 1.753,
+  "end": 2.577
+ },
+ {
+  "word": "un",
+  "start": 2.694,
+  "end": 2.821
+ },
+ {
+  "word": "preso",
+  "start": 2.868,
+  "end": 3.158
+ },
+ {
+  "word": "de",
+  "start": 3.216,
+  "end": 3.274
+ },
+ {
+  "word": "ochenta",
+  "start": 3.367,
+  "end": 3.762
+ },
+ {
+  "word": "años",
+  "start": 3.82,
+  "end": 4.238
+ },
+ {
+  "word": "murió",
+  "start": 4.296,
+  "end": 4.69
+ },
+ {
+  "word": "en",
+  "start": 4.772,
+  "end": 4.876
+ },
+ {
+  "word": "un",
+  "start": 4.992,
+  "end": 5.074
+ },
+ {
+  "word": "hospital",
+  "start": 5.108,
+  "end": 5.573
+ },
+ {
+  "word": "de",
+  "start": 5.631,
+  "end": 5.7
+ },
+ {
+  "word": "Guadalajara",
+  "start": 5.759,
+  "end": 6.629
+ },
+ {
+  "word": "México",
+  "start": 6.78,
+  "end": 7.442
+ },
+ {
+  "word": "Se",
+  "start": 7.767,
+  "end": 7.918
+ },
+ {
+  "word": "llamaba",
+  "start": 7.941,
+  "end": 8.348
+ },
+ {
+  "word": "Miguel",
+  "start": 8.591,
+  "end": 8.951
+ },
+ {
+  "word": "Ángel",
+  "start": 9.033,
+  "end": 9.392
+ },
+ {
+  "word": "Félix",
+  "start": 9.509,
+  "end": 9.903
+ },
+ {
+  "word": "Gallardo",
+  "start": 9.973,
+  "end": 10.67
+ },
+ {
+  "word": "y",
+  "start": 10.995,
+  "end": 11.064
+ },
+ {
+  "word": "en",
+  "start": 11.157,
+  "end": 11.215
+ },
+ {
+  "word": "los",
+  "start": 11.262,
+  "end": 11.424
+ },
+ {
+  "word": "años",
+  "start": 11.482,
+  "end": 11.773
+ },
+ {
+  "word": "ochenta",
+  "start": 11.854,
+  "end": 12.225
+ },
+ {
+  "word": "dirigió",
+  "start": 12.283,
+  "end": 12.725
+ },
+ {
+  "word": "la",
+  "start": 12.794,
+  "end": 12.875
+ },
+ {
+  "word": "red",
+  "start": 12.968,
+  "end": 13.259
+ },
+ {
+  "word": "que",
+  "start": 13.433,
+  "end": 13.56
+ },
+ {
+  "word": "después",
+  "start": 13.618,
+  "end": 14.013
+ },
+ {
+  "word": "se",
+  "start": 14.036,
+  "end": 14.129
+ },
+ {
+  "word": "partió",
+  "start": 14.187,
+  "end": 14.582
+ },
+ {
+  "word": "en",
+  "start": 14.663,
+  "end": 14.768
+ },
+ {
+  "word": "algunos",
+  "start": 14.849,
+  "end": 15.244
+ },
+ {
+  "word": "de",
+  "start": 15.279,
+  "end": 15.337
+ },
+ {
+  "word": "los",
+  "start": 15.383,
+  "end": 15.523
+ },
+ {
+  "word": "cárteles",
+  "start": 15.581,
+  "end": 16.057
+ },
+ {
+  "word": "más",
+  "start": 16.138,
+  "end": 16.277
+ },
+ {
+  "word": "poderosos",
+  "start": 16.335,
+  "end": 16.916
+ },
+ {
+  "word": "del",
+  "start": 16.951,
+  "end": 17.055
+ },
+ {
+  "word": "planeta",
+  "start": 17.102,
+  "end": 17.74
+ },
+ {
+  "word": "Su",
+  "start": 18.123,
+  "end": 18.286
+ },
+ {
+  "word": "historia",
+  "start": 18.309,
+  "end": 18.739
+ },
+ {
+  "word": "empieza",
+  "start": 18.797,
+  "end": 19.284
+ },
+ {
+  "word": "en",
+  "start": 19.365,
+  "end": 19.458
+ },
+ {
+  "word": "Sinaloa",
+  "start": 19.528,
+  "end": 20.201
+ },
+ {
+  "word": "cerca",
+  "start": 20.41,
+  "end": 20.817
+ },
+ {
+  "word": "de",
+  "start": 20.875,
+  "end": 20.956
+ },
+ {
+  "word": "la",
+  "start": 21.026,
+  "end": 21.107
+ },
+ {
+  "word": "ciudad",
+  "start": 21.153,
+  "end": 21.571
+ },
+ {
+  "word": "de",
+  "start": 21.606,
+  "end": 21.676
+ },
+ {
+  "word": "Culiacán",
+  "start": 21.722,
+  "end": 22.5
+ },
+ {
+  "word": "En",
+  "start": 22.825,
+  "end": 22.965
+ },
+ {
+  "word": "las",
+  "start": 22.999,
+  "end": 23.116
+ },
+ {
+  "word": "montañas",
+  "start": 23.174,
+  "end": 23.661
+ },
+ {
+  "word": "donde",
+  "start": 23.708,
+  "end": 23.951
+ },
+ {
+  "word": "se",
+  "start": 23.998,
+  "end": 24.091
+ },
+ {
+  "word": "juntan",
+  "start": 24.137,
+  "end": 24.532
+ },
+ {
+  "word": "Sinaloa",
+  "start": 24.602,
+  "end": 25.31
+ },
+ {
+  "word": "Durango",
+  "start": 25.426,
+  "end": 25.972
+ },
+ {
+  "word": "y",
+  "start": 26.088,
+  "end": 26.146
+ },
+ {
+  "word": "Chihuahua",
+  "start": 26.239,
+  "end": 26.947
+ },
+ {
+  "word": "los",
+  "start": 27.191,
+  "end": 27.342
+ },
+ {
+  "word": "campesinos",
+  "start": 27.388,
+  "end": 27.945
+ },
+ {
+  "word": "cultivaban",
+  "start": 28.003,
+  "end": 28.653
+ },
+ {
+  "word": "amapola",
+  "start": 28.735,
+  "end": 29.338
+ },
+ {
+  "word": "y",
+  "start": 29.431,
+  "end": 29.501
+ },
+ {
+  "word": "marihuana",
+  "start": 29.582,
+  "end": 30.314
+ },
+ {
+  "word": "Félix",
+  "start": 30.755,
+  "end": 31.092
+ },
+ {
+  "word": "Gallardo",
+  "start": 31.138,
+  "end": 31.591
+ },
+ {
+  "word": "había",
+  "start": 31.672,
+  "end": 32.021
+ },
+ {
+  "word": "sido",
+  "start": 32.079,
+  "end": 32.346
+ },
+ {
+  "word": "policía",
+  "start": 32.404,
+  "end": 33.089
+ },
+ {
+  "word": "En",
+  "start": 33.414,
+  "end": 33.565
+ },
+ {
+  "word": "mil",
+  "start": 33.611,
+  "end": 33.774
+ },
+ {
+  "word": "novecientos",
+  "start": 33.855,
+  "end": 34.505
+ },
+ {
+  "word": "setenta",
+  "start": 34.528,
+  "end": 34.923
+ },
+ {
+  "word": "y",
+  "start": 34.958,
+  "end": 34.993
+ },
+ {
+  "word": "siete",
+  "start": 35.051,
+  "end": 35.562
+ },
+ {
+  "word": "el",
+  "start": 35.678,
+  "end": 35.805
+ },
+ {
+  "word": "ejército",
+  "start": 35.864,
+  "end": 36.374
+ },
+ {
+  "word": "mexicano",
+  "start": 36.432,
+  "end": 36.966
+ },
+ {
+  "word": "barrió",
+  "start": 37.001,
+  "end": 37.431
+ },
+ {
+  "word": "esas",
+  "start": 37.501,
+  "end": 37.686
+ },
+ {
+  "word": "montañas",
+  "start": 37.744,
+  "end": 38.325
+ },
+ {
+  "word": "y",
+  "start": 38.65,
+  "end": 38.766
+ },
+ {
+  "word": "destruyó",
+  "start": 38.859,
+  "end": 39.312
+ },
+ {
+  "word": "cultivos",
+  "start": 39.405,
+  "end": 39.973
+ },
+ {
+  "word": "con",
+  "start": 40.032,
+  "end": 40.171
+ },
+ {
+  "word": "apoyo",
+  "start": 40.24,
+  "end": 40.612
+ },
+ {
+  "word": "de",
+  "start": 40.67,
+  "end": 40.74
+ },
+ {
+  "word": "Estados",
+  "start": 40.798,
+  "end": 41.181
+ },
+ {
+  "word": "Unidos",
+  "start": 41.251,
+  "end": 41.854
+ },
+ {
+  "word": "Muchos",
+  "start": 42.179,
+  "end": 42.528
+ },
+ {
+  "word": "traficantes",
+  "start": 42.562,
+  "end": 43.271
+ },
+ {
+  "word": "no",
+  "start": 43.352,
+  "end": 43.456
+ },
+ {
+  "word": "se",
+  "start": 43.514,
+  "end": 43.584
+ },
+ {
+  "word": "rindieron",
+  "start": 43.654,
+  "end": 44.397
+ },
+ {
+  "word": "Se",
+  "start": 44.571,
+  "end": 44.699
+ },
+ {
+  "word": "mudaron",
+  "start": 44.745,
+  "end": 45.175
+ },
+ {
+  "word": "al",
+  "start": 45.233,
+  "end": 45.291
+ },
+ {
+  "word": "sur",
+  "start": 45.349,
+  "end": 45.686
+ },
+ {
+  "word": "a",
+  "start": 45.802,
+  "end": 45.86
+ },
+ {
+  "word": "Guadalajara",
+  "start": 45.929,
+  "end": 46.8
+ },
+ {
+  "word": "A",
+  "start": 47.183,
+  "end": 47.253
+ },
+ {
+  "word": "través",
+  "start": 47.334,
+  "end": 47.636
+ },
+ {
+  "word": "de",
+  "start": 47.682,
+  "end": 47.728
+ },
+ {
+  "word": "un",
+  "start": 47.845,
+  "end": 47.903
+ },
+ {
+  "word": "traficante",
+  "start": 47.949,
+  "end": 48.541
+ },
+ {
+  "word": "hondureño",
+  "start": 48.599,
+  "end": 49.284
+ },
+ {
+  "word": "Félix",
+  "start": 49.493,
+  "end": 49.888
+ },
+ {
+  "word": "Gallardo",
+  "start": 49.958,
+  "end": 50.457
+ },
+ {
+  "word": "se",
+  "start": 50.526,
+  "end": 50.631
+ },
+ {
+  "word": "conectó",
+  "start": 50.689,
+  "end": 51.177
+ },
+ {
+  "word": "con",
+  "start": 51.269,
+  "end": 51.409
+ },
+ {
+  "word": "proveedores",
+  "start": 51.467,
+  "end": 52.175
+ },
+ {
+  "word": "colombianos",
+  "start": 52.245,
+  "end": 52.837
+ },
+ {
+  "word": "de",
+  "start": 52.883,
+  "end": 52.953
+ },
+ {
+  "word": "cocaína",
+  "start": 53.011,
+  "end": 53.696
+ },
+ {
+  "word": "Cuando",
+  "start": 54.137,
+  "end": 54.451
+ },
+ {
+  "word": "Estados",
+  "start": 54.497,
+  "end": 54.834
+ },
+ {
+  "word": "Unidos",
+  "start": 54.927,
+  "end": 55.275
+ },
+ {
+  "word": "apretó",
+  "start": 55.345,
+  "end": 55.786
+ },
+ {
+  "word": "la",
+  "start": 55.879,
+  "end": 55.96
+ },
+ {
+  "word": "vieja",
+  "start": 56.018,
+  "end": 56.389
+ },
+ {
+  "word": "ruta",
+  "start": 56.459,
+  "end": 56.738
+ },
+ {
+  "word": "del",
+  "start": 56.796,
+  "end": 56.924
+ },
+ {
+  "word": "Caribe",
+  "start": 56.982,
+  "end": 57.365
+ },
+ {
+  "word": "hacia",
+  "start": 57.4,
+  "end": 57.643
+ },
+ {
+  "word": "Florida",
+  "start": 57.701,
+  "end": 58.305
+ },
+ {
+  "word": "México",
+  "start": 58.549,
+  "end": 58.932
+ },
+ {
+  "word": "se",
+  "start": 58.979,
+  "end": 59.071
+ },
+ {
+  "word": "convirtió",
+  "start": 59.118,
+  "end": 59.78
+ },
+ {
+  "word": "en",
+  "start": 59.872,
+  "end": 59.954
+ },
+ {
+  "word": "el",
+  "start": 60.023,
+  "end": 60.105
+ },
+ {
+  "word": "nuevo",
+  "start": 60.151,
+  "end": 60.465
+ },
+ {
+  "word": "camino",
+  "start": 60.511,
+  "end": 60.894
+ },
+ {
+  "word": "al",
+  "start": 60.941,
+  "end": 60.999
+ },
+ {
+  "word": "norte",
+  "start": 61.057,
+  "end": 61.509
+ },
+ {
+  "word": "y",
+  "start": 61.684,
+  "end": 61.753
+ },
+ {
+  "word": "algunos",
+  "start": 61.823,
+  "end": 62.241
+ },
+ {
+  "word": "policías",
+  "start": 62.299,
+  "end": 62.81
+ },
+ {
+  "word": "cobraban",
+  "start": 62.879,
+  "end": 63.344
+ },
+ {
+  "word": "de",
+  "start": 63.39,
+  "end": 63.448
+ },
+ {
+  "word": "la",
+  "start": 63.495,
+  "end": 63.553
+ },
+ {
+  "word": "red",
+  "start": 63.646,
+  "end": 64.052
+ },
+ {
+  "word": "Su",
+  "start": 65.004,
+  "end": 65.155
+ },
+ {
+  "word": "socio",
+  "start": 65.225,
+  "end": 65.712
+ },
+ {
+  "word": "Rafael",
+  "start": 65.921,
+  "end": 66.421
+ },
+ {
+  "word": "Caro",
+  "start": 66.502,
+  "end": 66.757
+ },
+ {
+  "word": "Quintero",
+  "start": 66.804,
+  "end": 67.64
+ },
+ {
+  "word": "cultivaba",
+  "start": 67.814,
+  "end": 68.441
+ },
+ {
+  "word": "marihuana",
+  "start": 68.499,
+  "end": 69.16
+ },
+ {
+  "word": "a",
+  "start": 69.242,
+  "end": 69.311
+ },
+ {
+  "word": "una",
+  "start": 69.404,
+  "end": 69.578
+ },
+ {
+  "word": "escala",
+  "start": 69.602,
+  "end": 69.985
+ },
+ {
+  "word": "enorme",
+  "start": 70.054,
+  "end": 70.647
+ },
+ {
+  "word": "En",
+  "start": 71.25,
+  "end": 71.424
+ },
+ {
+  "word": "noviembre",
+  "start": 71.448,
+  "end": 72.005
+ },
+ {
+  "word": "de",
+  "start": 72.121,
+  "end": 72.214
+ },
+ {
+  "word": "mil",
+  "start": 72.388,
+  "end": 72.69
+ },
+ {
+  "word": "novecientos",
+  "start": 72.841,
+  "end": 73.537
+ },
+ {
+  "word": "ochenta",
+  "start": 73.595,
+  "end": 73.897
+ },
+ {
+  "word": "y",
+  "start": 73.944,
+  "end": 73.979
+ },
+ {
+  "word": "cuatro",
+  "start": 74.037,
+  "end": 74.629
+ },
+ {
+  "word": "los",
+  "start": 74.838,
+  "end": 75.0
+ },
+ {
+  "word": "soldados",
+  "start": 75.047,
+  "end": 75.592
+ },
+ {
+  "word": "entraron",
+  "start": 75.662,
+  "end": 76.173
+ },
+ {
+  "word": "a",
+  "start": 76.231,
+  "end": 76.266
+ },
+ {
+  "word": "un",
+  "start": 76.359,
+  "end": 76.44
+ },
+ {
+  "word": "rancho",
+  "start": 76.51,
+  "end": 76.869
+ },
+ {
+  "word": "llamado",
+  "start": 76.893,
+  "end": 77.334
+ },
+ {
+  "word": "El",
+  "start": 77.45,
+  "end": 77.554
+ },
+ {
+  "word": "Búfalo",
+  "start": 77.624,
+  "end": 78.205
+ },
+ {
+  "word": "en",
+  "start": 78.298,
+  "end": 78.437
+ },
+ {
+  "word": "Chihuahua",
+  "start": 78.507,
+  "end": 79.157
+ },
+ {
+  "word": "y",
+  "start": 79.4,
+  "end": 79.47
+ },
+ {
+  "word": "encontraron",
+  "start": 79.586,
+  "end": 80.225
+ },
+ {
+  "word": "miles",
+  "start": 80.295,
+  "end": 80.597
+ },
+ {
+  "word": "de",
+  "start": 80.643,
+  "end": 80.713
+ },
+ {
+  "word": "toneladas",
+  "start": 80.771,
+  "end": 81.549
+ },
+ {
+  "word": "El",
+  "start": 81.932,
+  "end": 82.106
+ },
+ {
+  "word": "dato",
+  "start": 82.129,
+  "end": 82.35
+ },
+ {
+  "word": "vino",
+  "start": 82.408,
+  "end": 82.663
+ },
+ {
+  "word": "de",
+  "start": 82.721,
+  "end": 82.791
+ },
+ {
+  "word": "un",
+  "start": 82.884,
+  "end": 83.012
+ },
+ {
+  "word": "agente",
+  "start": 83.07,
+  "end": 83.534
+ },
+ {
+  "word": "estadounidense",
+  "start": 83.604,
+  "end": 84.718
+ },
+ {
+  "word": "Enrique",
+  "start": 84.892,
+  "end": 85.357
+ },
+ {
+  "word": "Camarena",
+  "start": 85.415,
+  "end": 86.03
+ },
+ {
+  "word": "conocido",
+  "start": 86.181,
+  "end": 86.715
+ },
+ {
+  "word": "como",
+  "start": 86.773,
+  "end": 87.156
+ },
+ {
+  "word": "Kiki",
+  "start": 87.272,
+  "end": 87.853
+ },
+ {
+  "word": "El",
+  "start": 88.457,
+  "end": 88.631
+ },
+ {
+  "word": "siete",
+  "start": 88.677,
+  "end": 88.933
+ },
+ {
+  "word": "de",
+  "start": 88.991,
+  "end": 89.06
+ },
+ {
+  "word": "febrero",
+  "start": 89.118,
+  "end": 89.618
+ },
+ {
+  "word": "de",
+  "start": 89.734,
+  "end": 89.838
+ },
+ {
+  "word": "mil",
+  "start": 89.908,
+  "end": 90.07
+ },
+ {
+  "word": "novecientos",
+  "start": 90.14,
+  "end": 90.767
+ },
+ {
+  "word": "ochenta",
+  "start": 90.825,
+  "end": 91.15
+ },
+ {
+  "word": "y",
+  "start": 91.208,
+  "end": 91.255
+ },
+ {
+  "word": "cinco",
+  "start": 91.301,
+  "end": 91.824
+ },
+ {
+  "word": "Camarena",
+  "start": 91.998,
+  "end": 92.509
+ },
+ {
+  "word": "fue",
+  "start": 92.567,
+  "end": 92.718
+ },
+ {
+  "word": "secuestrado",
+  "start": 92.787,
+  "end": 93.495
+ },
+ {
+  "word": "en",
+  "start": 93.553,
+  "end": 93.635
+ },
+ {
+  "word": "una",
+  "start": 93.751,
+  "end": 93.913
+ },
+ {
+  "word": "calle",
+  "start": 93.96,
+  "end": 94.238
+ },
+ {
+  "word": "de",
+  "start": 94.297,
+  "end": 94.366
+ },
+ {
+  "word": "Guadalajara",
+  "start": 94.424,
+  "end": 95.341
+ },
+ {
+  "word": "no",
+  "start": 95.516,
+  "end": 95.643
+ },
+ {
+  "word": "lejos",
+  "start": 95.701,
+  "end": 96.061
+ },
+ {
+  "word": "del",
+  "start": 96.131,
+  "end": 96.236
+ },
+ {
+  "word": "consulado",
+  "start": 96.294,
+  "end": 96.805
+ },
+ {
+  "word": "de",
+  "start": 96.863,
+  "end": 96.932
+ },
+ {
+  "word": "Estados",
+  "start": 96.99,
+  "end": 97.35
+ },
+ {
+  "word": "Unidos",
+  "start": 97.432,
+  "end": 98.001
+ },
+ {
+  "word": "Un",
+  "start": 98.442,
+  "end": 98.627
+ },
+ {
+  "word": "mes",
+  "start": 98.674,
+  "end": 98.848
+ },
+ {
+  "word": "después",
+  "start": 98.895,
+  "end": 99.417
+ },
+ {
+  "word": "lo",
+  "start": 99.591,
+  "end": 99.707
+ },
+ {
+  "word": "encontraron",
+  "start": 99.765,
+  "end": 100.334
+ },
+ {
+  "word": "sin",
+  "start": 100.381,
+  "end": 100.508
+ },
+ {
+  "word": "vida",
+  "start": 100.555,
+  "end": 100.822
+ },
+ {
+  "word": "en",
+  "start": 100.845,
+  "end": 100.891
+ },
+ {
+  "word": "Michoacán",
+  "start": 100.949,
+  "end": 101.716
+ },
+ {
+  "word": "Como",
+  "start": 102.227,
+  "end": 102.505
+ },
+ {
+  "word": "respuesta",
+  "start": 102.575,
+  "end": 103.318
+ },
+ {
+  "word": "en",
+  "start": 103.492,
+  "end": 103.608
+ },
+ {
+  "word": "la",
+  "start": 103.678,
+  "end": 103.747
+ },
+ {
+  "word": "frontera",
+  "start": 103.794,
+  "end": 104.293
+ },
+ {
+  "word": "revisaron",
+  "start": 104.467,
+  "end": 105.001
+ },
+ {
+  "word": "los",
+  "start": 105.048,
+  "end": 105.199
+ },
+ {
+  "word": "autos",
+  "start": 105.28,
+  "end": 105.582
+ },
+ {
+  "word": "uno",
+  "start": 105.698,
+  "end": 105.849
+ },
+ {
+  "word": "por",
+  "start": 105.907,
+  "end": 106.069
+ },
+ {
+  "word": "uno",
+  "start": 106.162,
+  "end": 106.557
+ },
+ {
+  "word": "y",
+  "start": 106.766,
+  "end": 106.824
+ },
+ {
+  "word": "el",
+  "start": 106.94,
+  "end": 107.033
+ },
+ {
+  "word": "tráfico",
+  "start": 107.103,
+  "end": 107.579
+ },
+ {
+  "word": "casi",
+  "start": 107.637,
+  "end": 107.915
+ },
+ {
+  "word": "se",
+  "start": 107.974,
+  "end": 108.066
+ },
+ {
+  "word": "detuvo",
+  "start": 108.124,
+  "end": 108.705
+ },
+ {
+  "word": "Ese",
+  "start": 109.402,
+  "end": 109.703
+ },
+ {
+  "word": "abril",
+  "start": 109.75,
+  "end": 110.284
+ },
+ {
+  "word": "Caro",
+  "start": 110.435,
+  "end": 110.737
+ },
+ {
+  "word": "Quintero",
+  "start": 110.795,
+  "end": 111.329
+ },
+ {
+  "word": "fue",
+  "start": 111.503,
+  "end": 111.712
+ },
+ {
+  "word": "capturado",
+  "start": 111.758,
+  "end": 112.362
+ },
+ {
+  "word": "en",
+  "start": 112.42,
+  "end": 112.501
+ },
+ {
+  "word": "Costa",
+  "start": 112.571,
+  "end": 112.827
+ },
+ {
+  "word": "Rica",
+  "start": 112.896,
+  "end": 113.396
+ },
+ {
+  "word": "En",
+  "start": 113.674,
+  "end": 113.86
+ },
+ {
+  "word": "abril",
+  "start": 113.918,
+  "end": 114.243
+ },
+ {
+  "word": "de",
+  "start": 114.301,
+  "end": 114.359
+ },
+ {
+  "word": "mil",
+  "start": 114.417,
+  "end": 114.603
+ },
+ {
+  "word": "novecientos",
+  "start": 114.684,
+  "end": 115.277
+ },
+ {
+  "word": "ochenta",
+  "start": 115.358,
+  "end": 115.683
+ },
+ {
+  "word": "y",
+  "start": 115.718,
+  "end": 115.741
+ },
+ {
+  "word": "nueve",
+  "start": 115.811,
+  "end": 116.24
+ },
+ {
+  "word": "Félix",
+  "start": 116.414,
+  "end": 116.763
+ },
+ {
+  "word": "Gallardo",
+  "start": 116.821,
+  "end": 117.215
+ },
+ {
+  "word": "fue",
+  "start": 117.297,
+  "end": 117.529
+ },
+ {
+  "word": "arrestado",
+  "start": 117.587,
+  "end": 118.214
+ },
+ {
+  "word": "en",
+  "start": 118.272,
+  "end": 118.318
+ },
+ {
+  "word": "Guadalajara",
+  "start": 118.388,
+  "end": 119.259
+ },
+ {
+  "word": "Se",
+  "start": 119.642,
+  "end": 119.781
+ },
+ {
+  "word": "cuenta",
+  "start": 119.816,
+  "end": 120.141
+ },
+ {
+  "word": "que",
+  "start": 120.211,
+  "end": 120.536
+ },
+ {
+  "word": "desde",
+  "start": 120.652,
+  "end": 120.896
+ },
+ {
+  "word": "la",
+  "start": 120.942,
+  "end": 121.012
+ },
+ {
+  "word": "cárcel",
+  "start": 121.07,
+  "end": 121.604
+ },
+ {
+  "word": "repartió",
+  "start": 121.848,
+  "end": 122.312
+ },
+ {
+  "word": "su",
+  "start": 122.393,
+  "end": 122.51
+ },
+ {
+  "word": "imperio",
+  "start": 122.579,
+  "end": 122.962
+ },
+ {
+  "word": "por",
+  "start": 123.02,
+  "end": 123.183
+ },
+ {
+  "word": "regiones",
+  "start": 123.218,
+  "end": 123.903
+ },
+ {
+  "word": "Tijuana",
+  "start": 124.344,
+  "end": 124.785
+ },
+ {
+  "word": "quedó",
+  "start": 124.832,
+  "end": 125.087
+ },
+ {
+  "word": "para",
+  "start": 125.145,
+  "end": 125.354
+ },
+ {
+  "word": "la",
+  "start": 125.412,
+  "end": 125.482
+ },
+ {
+  "word": "familia",
+  "start": 125.528,
+  "end": 125.981
+ },
+ {
+  "word": "Arellano",
+  "start": 126.051,
+  "end": 126.527
+ },
+ {
+  "word": "Félix",
+  "start": 126.585,
+  "end": 127.223
+ },
+ {
+  "word": "Ciudad",
+  "start": 127.548,
+  "end": 127.931
+ },
+ {
+  "word": "Juárez",
+  "start": 128.001,
+  "end": 128.35
+ },
+ {
+  "word": "terminó",
+  "start": 128.419,
+  "end": 128.895
+ },
+ {
+  "word": "en",
+  "start": 128.965,
+  "end": 129.023
+ },
+ {
+  "word": "manos",
+  "start": 129.093,
+  "end": 129.453
+ },
+ {
+  "word": "de",
+  "start": 129.499,
+  "end": 129.557
+ },
+ {
+  "word": "la",
+  "start": 129.604,
+  "end": 129.673
+ },
+ {
+  "word": "familia",
+  "start": 129.731,
+  "end": 130.149
+ },
+ {
+  "word": "Carrillo",
+  "start": 130.207,
+  "end": 130.591
+ },
+ {
+  "word": "Fuentes",
+  "start": 130.66,
+  "end": 131.334
+ },
+ {
+  "word": "Sinaloa",
+  "start": 131.612,
+  "end": 132.181
+ },
+ {
+  "word": "pasó",
+  "start": 132.239,
+  "end": 132.599
+ },
+ {
+  "word": "a",
+  "start": 132.68,
+  "end": 132.75
+ },
+ {
+  "word": "hombres",
+  "start": 132.796,
+  "end": 133.168
+ },
+ {
+  "word": "más",
+  "start": 133.238,
+  "end": 133.389
+ },
+ {
+  "word": "jóvenes",
+  "start": 133.447,
+  "end": 133.969
+ },
+ {
+  "word": "como",
+  "start": 134.12,
+  "end": 134.387
+ },
+ {
+  "word": "Joaquín",
+  "start": 134.445,
+  "end": 134.805
+ },
+ {
+  "word": "Guzmán",
+  "start": 134.863,
+  "end": 135.467
+ },
+ {
+  "word": "Esas",
+  "start": 135.85,
+  "end": 136.14
+ },
+ {
+  "word": "piezas",
+  "start": 136.198,
+  "end": 136.523
+ },
+ {
+  "word": "se",
+  "start": 136.546,
+  "end": 136.639
+ },
+ {
+  "word": "convirtieron",
+  "start": 136.697,
+  "end": 137.429
+ },
+ {
+  "word": "en",
+  "start": 137.487,
+  "end": 137.557
+ },
+ {
+  "word": "tres",
+  "start": 137.603,
+  "end": 137.824
+ },
+ {
+  "word": "cárteles",
+  "start": 137.905,
+  "end": 138.369
+ },
+ {
+  "word": "rivales",
+  "start": 138.439,
+  "end": 139.101
+ },
+ {
+  "word": "que",
+  "start": 139.217,
+  "end": 139.333
+ },
+ {
+  "word": "pronto",
+  "start": 139.391,
+  "end": 139.716
+ },
+ {
+  "word": "se",
+  "start": 139.762,
+  "end": 139.844
+ },
+ {
+  "word": "enfrentaron",
+  "start": 139.902,
+  "end": 140.505
+ },
+ {
+  "word": "entre",
+  "start": 140.564,
+  "end": 140.807
+ },
+ {
+  "word": "sí",
+  "start": 140.842,
+  "end": 141.19
+ },
+ {
+  "word": "Félix",
+  "start": 141.701,
+  "end": 142.038
+ },
+ {
+  "word": "Gallardo",
+  "start": 142.096,
+  "end": 142.526
+ },
+ {
+  "word": "siempre",
+  "start": 142.584,
+  "end": 142.978
+ },
+ {
+  "word": "negó",
+  "start": 143.036,
+  "end": 143.292
+ },
+ {
+  "word": "cualquier",
+  "start": 143.373,
+  "end": 143.791
+ },
+ {
+  "word": "papel",
+  "start": 143.861,
+  "end": 144.232
+ },
+ {
+  "word": "en",
+  "start": 144.325,
+  "end": 144.418
+ },
+ {
+  "word": "la",
+  "start": 144.488,
+  "end": 144.558
+ },
+ {
+  "word": "muerte",
+  "start": 144.616,
+  "end": 144.929
+ },
+ {
+  "word": "de",
+  "start": 144.987,
+  "end": 145.057
+ },
+ {
+  "word": "Camarena",
+  "start": 145.103,
+  "end": 145.811
+ },
+ {
+  "word": "Hoy",
+  "start": 146.09,
+  "end": 146.554
+ },
+ {
+  "word": "su",
+  "start": 146.763,
+  "end": 146.914
+ },
+ {
+  "word": "antiguo",
+  "start": 146.972,
+  "end": 147.39
+ },
+ {
+  "word": "socio",
+  "start": 147.46,
+  "end": 147.878
+ },
+ {
+  "word": "enfrenta",
+  "start": 147.924,
+  "end": 148.493
+ },
+ {
+  "word": "un",
+  "start": 148.586,
+  "end": 148.679
+ },
+ {
+  "word": "juicio",
+  "start": 148.737,
+  "end": 149.109
+ },
+ {
+  "word": "en",
+  "start": 149.155,
+  "end": 149.213
+ },
+ {
+  "word": "Brooklyn",
+  "start": 149.271,
+  "end": 149.84
+ },
+ {
+  "word": "más",
+  "start": 150.119,
+  "end": 150.339
+ },
+ {
+  "word": "de",
+  "start": 150.397,
+  "end": 150.467
+ },
+ {
+  "word": "cuarenta",
+  "start": 150.513,
+  "end": 151.001
+ },
+ {
+  "word": "años",
+  "start": 151.071,
+  "end": 151.419
+ },
+ {
+  "word": "después",
+  "start": 151.477,
+  "end": 151.86
+ },
+ {
+  "word": "de",
+  "start": 151.918,
+  "end": 152.0
+ },
+ {
+  "word": "un",
+  "start": 152.116,
+  "end": 152.232
+ },
+ {
+  "word": "secuestro",
+  "start": 152.278,
+  "end": 152.835
+ },
+ {
+  "word": "que",
+  "start": 152.882,
+  "end": 152.963
+ },
+ {
+  "word": "cambió",
+  "start": 153.021,
+  "end": 153.358
+ },
+ {
+  "word": "la",
+  "start": 153.416,
+  "end": 153.486
+ },
+ {
+  "word": "guerra",
+  "start": 153.555,
+  "end": 153.834
+ },
+ {
+  "word": "contra",
+  "start": 153.892,
+  "end": 154.194
+ },
+ {
+  "word": "las",
+  "start": 154.252,
+  "end": 154.391
+ },
+ {
+  "word": "drogas",
+  "start": 154.426,
+  "end": 155.157
+ }
+]
