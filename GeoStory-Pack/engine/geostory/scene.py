@@ -415,7 +415,7 @@ def render_map(shot, t, ctx):
         else: c = mp.px(tg['point']); m = focus_mask(cam, [c], tg.get('radius_km', 80) * 2 / mp.meta.km_per_px() * cam.s, 140)
         spotlight(img, m, lerp(1, sp.get('dim', .62), a_), lerp(1, sp.get('boost', 1.18), a_))
     for ly in shot.get('layers', []):
-        if ly.get('type') in MAP_LAYERS and t >= ly['t0'] - .05 and t <= ly.get('t1', 1e9) + .6: MAP_LAYERS[ly['type']](img, cam, mp, ly, t, ctx)
+        if ly.get('type') in MAP_LAYERS and t >= ly['t0'] - .05 and t <= ly.get('hold', ly.get('t1', 1e9)) + .6: MAP_LAYERS[ly['type']](img, cam, mp, ly, t, ctx)
     MX.draw_fx_below(img, cam, mp, shot, t, ctx)
     MX.draw_actors(img, cam, mp, shot, t, ctx)
     MX.draw_fx(img, cam, mp, shot, t, ctx)

@@ -1,0 +1,204 @@
+{
+ "characters": [
+  {
+   "id": "farmer",
+   "role": "Sierra Madre farmer",
+   "skin": "brown",
+   "head": "square",
+   "hair": {
+    "style": "short",
+    "color": "#141010"
+   },
+   "facial": {
+    "style": "stubble",
+    "color": "#141010"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "civilian",
+    "color": "#e9e2d0",
+    "shirt": "#e9e2d0",
+    "buttons": "none"
+   },
+   "headwear": {
+    "type": "fedora",
+    "color": "#c9ad74"
+   }
+  },
+  {
+   "id": "soldier",
+   "role": "Mexican army soldier 1970s-80s",
+   "skin": "tan",
+   "head": "oval",
+   "hair": {
+    "style": "short",
+    "color": "#1a1512"
+   },
+   "facial": {
+    "style": "none"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "uniform",
+    "color": "#55603f",
+    "accent": "#3d452c",
+    "shirt": "#55603f",
+    "trim": "none",
+    "buttons": "single",
+    "belt": true,
+    "tie": "#4b5538"
+   },
+   "headwear": {
+    "type": "helmet",
+    "color": "#4b5538",
+    "badge": "none"
+   }
+  },
+  {
+   "id": "agent",
+   "role": "1980s US federal drug agent (role-based)",
+   "skin": "tan",
+   "head": "square",
+   "hair": {
+    "style": "short",
+    "color": "#231915"
+   },
+   "facial": {
+    "style": "mustache",
+    "color": "#231915"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "suit",
+    "color": "#8a8e94",
+    "shirt": "#dfe8f0",
+    "tie": "#24324a",
+    "buttons": "single"
+   },
+   "headwear": {
+    "type": "none"
+   }
+  },
+  {
+   "id": "migrant",
+   "role": "late-19th-century immigrant labourer on Mexico's Pacific coast (role-based)",
+   "skin": "light",
+   "head": "oval",
+   "hair": {
+    "style": "short",
+    "color": "#141210"
+   },
+   "facial": {
+    "style": "none"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "civilian",
+    "color": "#56657a",
+    "shirt": "#56657a",
+    "buttons": "none"
+   },
+   "headwear": {
+    "type": "fedora",
+    "color": "#4a4036"
+   }
+  },
+  {
+   "id": "capo1",
+   "role": "older sierra trafficker, 1970s (role-based)",
+   "skin": "tan",
+   "head": "square",
+   "hair": {
+    "style": "side",
+    "color": "#8a8580"
+   },
+   "facial": {
+    "style": "mustache",
+    "color": "#8a8580"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "civilian",
+    "color": "#6a4a32",
+    "shirt": "#efe6d6",
+    "buttons": "single"
+   },
+   "headwear": {
+    "type": "fedora",
+    "color": "#e6dcc4"
+   }
+  },
+  {
+   "id": "capo2",
+   "role": "young 1970s grower from the sierra (role-based)",
+   "skin": "light",
+   "head": "round",
+   "hair": {
+    "style": "curly",
+    "color": "#1a120e"
+   },
+   "facial": {
+    "style": "mustache",
+    "color": "#1a120e"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "civilian",
+    "color": "#a33a3a",
+    "shirt": "#a33a3a",
+    "buttons": "single"
+   },
+   "headwear": {
+    "type": "none"
+   }
+  },
+  {
+   "id": "capo3",
+   "role": "short young trafficker from the sierra, 1970s-80s (role-based)",
+   "skin": "brown",
+   "head": "oval",
+   "hair": {
+    "style": "short",
+    "color": "#0f0c0a"
+   },
+   "facial": {
+    "style": "mustache",
+    "color": "#0f0c0a"
+   },
+   "eyewear": "none",
+   "garment": {
+    "type": "coat",
+    "color": "#2f5a6a",
+    "shirt": "#ece4d4",
+    "buttons": "single"
+   },
+   "headwear": {
+    "type": "none"
+   }
+  },
+  {
+   "id": "cook",
+   "role": "present-day clandestine lab worker (role-based)",
+   "skin": "tan",
+   "head": "square",
+   "hair": {
+    "style": "short",
+    "color": "#1c1612"
+   },
+   "facial": {
+    "style": "stubble",
+    "color": "#1c1612"
+   },
+   "eyewear": "round",
+   "garment": {
+    "type": "labcoat",
+    "color": "#d6d8d2",
+    "shirt": "#5a6a5a",
+    "buttons": "single"
+   },
+   "headwear": {
+    "type": "none"
+   }
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "kind": "room",
+ "seed": 8,
+ "exposure": 1.0,
+ "room": {
+  "w": 6,
+  "d": 6,
+  "h": 3.0,
+  "wall": "stone",
+  "wallColor": 11704954,
+  "floor": "parquet",
+  "floorColor": 6965804,
+  "ceiling": "beams",
+  "wainscot": false
+ },
+ "windows": [
+  {
+   "wall": "back",
+   "x": 0,
+   "w": 1.6,
+   "h": 1.4,
+   "y": 1.2,
+   "view": {
+    "sky": "day",
+    "view": "mountains"
+   },
+   "sun": true
+  }
+ ],
+ "props": [
+  {
+   "type": "rug",
+   "pos": [
+    0,
+    0,
+    -0.6
+   ],
+   "w": 2.6,
+   "d": 2.0,
+   "color": 9058852
+  },
+  {
+   "type": "table",
+   "pos": [
+    -1.9,
+    0,
+    -1.6
+   ],
+   "w": 1.4,
+   "d": 0.8,
+   "color": 5913118
+  },
+  {
+   "type": "chair",
+   "pos": [
+    -1.9,
+    0,
+    -0.9
+   ],
+   "rotY": 3.14,
+   "color": 4860436,
+   "fabric": 8018490
+  },
+  {
+   "type": "table",
+   "pos": [
+    1.9,
+    0,
+    -1.4
+   ],
+   "w": 1.2,
+   "d": 0.8,
+   "color": 4861984
+  },
+  {
+   "type": "chair",
+   "pos": [
+    2.2,
+    0,
+    -0.6
+   ],
+   "rotY": 2.6,
+   "color": 4860436,
+   "fabric": 8018490
+  },
+  {
+   "type": "bookshelf",
+   "pos": [
+    2.3,
+    0,
+    -2.75
+   ],
+   "w": 1.0,
+   "h": 1.9,
+   "color": 5913118
+  },
+  {
+   "type": "plant",
+   "pos": [
+    -1.2,
+    0,
+    -2.6
+   ]
+  },
+  {
+   "type": "plant",
+   "pos": [
+    1.1,
+    0,
+    -2.6
+   ]
+  },
+  {
+   "type": "painting",
+   "pos": [
+    -2.95,
+    1.9,
+    -0.6
+   ],
+   "rotY": 90,
+   "w": 0.7,
+   "h": 0.5
+  },
+  {
+   "type": "curtain",
+   "pos": [
+    -1.0,
+    0,
+    -2.95
+   ],
+   "w": 0.45,
+   "h": 2.8,
+   "color": 9067066
+  },
+  {
+   "type": "curtain",
+   "pos": [
+    1.0,
+    0,
+    -2.95
+   ],
+   "w": 0.45,
+   "h": 2.8,
+   "color": 9067066
+  },
+  {
+   "type": "door",
+   "pos": [
+    2.95,
+    0,
+    0.6
+   ],
+   "rotY": -90
+  },
+  {
+   "type": "lamp",
+   "pos": [
+    0,
+    3.0,
+    -0.8
+   ],
+   "drop": 0.8,
+   "intensity": 7
+  },
+  {
+   "type": "lamp",
+   "pos": [
+    1.9,
+    0.78,
+    -1.5
+   ],
+   "drop": 0.0,
+   "intensity": 4
+  },
+  {
+   "type": "bookshelf",
+   "pos": [
+    -2.3,
+    0,
+    -2.75
+   ],
+   "w": 1.0,
+   "h": 1.9,
+   "color": 5913118
+  }
+ ],
+ "views": [
+  {
+   "name": "main",
+   "pos": [
+    0,
+    1.6,
+    4.6
+   ],
+   "look": [
+    0,
+    1.35,
+    -3
+   ],
+   "fov": 56,
+   "width": 1620,
+   "height": 2880
+  },
+  {
+   "name": "side",
+   "pos": [
+    -1.4,
+    1.55,
+    4.2
+   ],
+   "look": [
+    0.6,
+    1.25,
+    -2.6
+   ],
+   "fov": 54,
+   "width": 1620,
+   "height": 2880
+  }
+ ],
+ "walkable": [
+  [
+   -1.2,
+   -2.2,
+   1.2,
+   0.4
+  ]
+ ]
+}

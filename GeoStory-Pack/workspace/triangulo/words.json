@@ -1,0 +1,767 @@
+[
+ {
+  "word": "En",
+  "start": 0.0,
+  "end": 0.151
+ },
+ {
+  "word": "el",
+  "start": 0.209,
+  "end": 0.279
+ },
+ {
+  "word": "mapa",
+  "start": 0.337,
+  "end": 0.604
+ },
+ {
+  "word": "de",
+  "start": 0.65,
+  "end": 0.72
+ },
+ {
+  "word": "México",
+  "start": 0.778,
+  "end": 1.254
+ },
+ {
+  "word": "hay",
+  "start": 1.382,
+  "end": 1.625
+ },
+ {
+  "word": "un",
+  "start": 1.707,
+  "end": 1.776
+ },
+ {
+  "word": "triángulo",
+  "start": 1.834,
+  "end": 2.357
+ },
+ {
+  "word": "que",
+  "start": 2.415,
+  "end": 2.508
+ },
+ {
+  "word": "no",
+  "start": 2.624,
+  "end": 2.74
+ },
+ {
+  "word": "sale",
+  "start": 2.81,
+  "end": 3.077
+ },
+ {
+  "word": "en",
+  "start": 3.135,
+  "end": 3.216
+ },
+ {
+  "word": "los",
+  "start": 3.262,
+  "end": 3.402
+ },
+ {
+  "word": "libros",
+  "start": 3.471,
+  "end": 4.017
+ },
+ {
+  "word": "Sus",
+  "start": 4.4,
+  "end": 4.621
+ },
+ {
+  "word": "vértices",
+  "start": 4.69,
+  "end": 5.224
+ },
+ {
+  "word": "son",
+  "start": 5.259,
+  "end": 5.596
+ },
+ {
+  "word": "Sinaloa",
+  "start": 5.921,
+  "end": 6.722
+ },
+ {
+  "word": "Durango",
+  "start": 6.838,
+  "end": 7.419
+ },
+ {
+  "word": "y",
+  "start": 7.512,
+  "end": 7.605
+ },
+ {
+  "word": "Chihuahua",
+  "start": 7.686,
+  "end": 8.533
+ },
+ {
+  "word": "y",
+  "start": 8.707,
+  "end": 8.789
+ },
+ {
+  "word": "en",
+  "start": 8.905,
+  "end": 8.986
+ },
+ {
+  "word": "su",
+  "start": 9.044,
+  "end": 9.149
+ },
+ {
+  "word": "centro",
+  "start": 9.195,
+  "end": 9.648
+ },
+ {
+  "word": "está",
+  "start": 9.718,
+  "end": 10.066
+ },
+ {
+  "word": "la",
+  "start": 10.182,
+  "end": 10.31
+ },
+ {
+  "word": "Sierra",
+  "start": 10.391,
+  "end": 10.762
+ },
+ {
+  "word": "Madre",
+  "start": 10.832,
+  "end": 11.111
+ },
+ {
+  "word": "Occidental",
+  "start": 11.157,
+  "end": 12.04
+ },
+ {
+  "word": "barrancas",
+  "start": 12.318,
+  "end": 12.864
+ },
+ {
+  "word": "profundas",
+  "start": 12.934,
+  "end": 13.723
+ },
+ {
+  "word": "pueblos",
+  "start": 13.897,
+  "end": 14.28
+ },
+ {
+  "word": "sin",
+  "start": 14.303,
+  "end": 14.466
+ },
+ {
+  "word": "carretera",
+  "start": 14.524,
+  "end": 15.07
+ },
+ {
+  "word": "y",
+  "start": 15.244,
+  "end": 15.36
+ },
+ {
+  "word": "el",
+  "start": 15.441,
+  "end": 15.523
+ },
+ {
+  "word": "clima",
+  "start": 15.569,
+  "end": 15.894
+ },
+ {
+  "word": "perfecto",
+  "start": 15.94,
+  "end": 16.44
+ },
+ {
+  "word": "para",
+  "start": 16.486,
+  "end": 16.672
+ },
+ {
+  "word": "la",
+  "start": 16.73,
+  "end": 16.811
+ },
+ {
+  "word": "amapola",
+  "start": 16.858,
+  "end": 17.543
+ },
+ {
+  "word": "Se",
+  "start": 17.926,
+  "end": 18.065
+ },
+ {
+  "word": "cuenta",
+  "start": 18.112,
+  "end": 18.448
+ },
+ {
+  "word": "que",
+  "start": 18.518,
+  "end": 18.611
+ },
+ {
+  "word": "inmigrantes",
+  "start": 18.692,
+  "end": 19.435
+ },
+ {
+  "word": "chinos",
+  "start": 19.516,
+  "end": 19.853
+ },
+ {
+  "word": "trajeron",
+  "start": 19.923,
+  "end": 20.445
+ },
+ {
+  "word": "la",
+  "start": 20.503,
+  "end": 20.573
+ },
+ {
+  "word": "flor",
+  "start": 20.631,
+  "end": 20.91
+ },
+ {
+  "word": "a",
+  "start": 21.003,
+  "end": 21.026
+ },
+ {
+  "word": "Sinaloa",
+  "start": 21.072,
+  "end": 21.664
+ },
+ {
+  "word": "a",
+  "start": 21.78,
+  "end": 21.827
+ },
+ {
+  "word": "finales",
+  "start": 21.908,
+  "end": 22.407
+ },
+ {
+  "word": "del",
+  "start": 22.465,
+  "end": 22.593
+ },
+ {
+  "word": "siglo",
+  "start": 22.674,
+  "end": 22.976
+ },
+ {
+  "word": "diecinueve",
+  "start": 23.034,
+  "end": 23.87
+ },
+ {
+  "word": "Los",
+  "start": 24.311,
+  "end": 24.486
+ },
+ {
+  "word": "campesinos",
+  "start": 24.544,
+  "end": 25.182
+ },
+ {
+  "word": "de",
+  "start": 25.24,
+  "end": 25.298
+ },
+ {
+  "word": "la",
+  "start": 25.356,
+  "end": 25.438
+ },
+ {
+  "word": "sierra",
+  "start": 25.507,
+  "end": 25.89
+ },
+ {
+  "word": "aprendieron",
+  "start": 25.983,
+  "end": 26.668
+ },
+ {
+  "word": "a",
+  "start": 26.738,
+  "end": 26.761
+ },
+ {
+  "word": "sembrarla",
+  "start": 26.819,
+  "end": 27.388
+ },
+ {
+  "word": "junto",
+  "start": 27.446,
+  "end": 27.783
+ },
+ {
+  "word": "a",
+  "start": 27.852,
+  "end": 27.876
+ },
+ {
+  "word": "la",
+  "start": 27.922,
+  "end": 27.992
+ },
+ {
+  "word": "marihuana",
+  "start": 28.05,
+  "end": 28.735
+ },
+ {
+  "word": "y",
+  "start": 29.06,
+  "end": 29.13
+ },
+ {
+  "word": "las",
+  "start": 29.222,
+  "end": 29.362
+ },
+ {
+  "word": "avionetas",
+  "start": 29.42,
+  "end": 30.093
+ },
+ {
+  "word": "empezaron",
+  "start": 30.174,
+  "end": 30.755
+ },
+ {
+  "word": "a",
+  "start": 30.825,
+  "end": 30.848
+ },
+ {
+  "word": "bajar",
+  "start": 30.906,
+  "end": 31.277
+ },
+ {
+  "word": "la",
+  "start": 31.347,
+  "end": 31.428
+ },
+ {
+  "word": "goma",
+  "start": 31.486,
+  "end": 31.858
+ },
+ {
+  "word": "hacia",
+  "start": 31.904,
+  "end": 32.206
+ },
+ {
+  "word": "Culiacán",
+  "start": 32.264,
+  "end": 32.833
+ },
+ {
+  "word": "y",
+  "start": 33.112,
+  "end": 33.228
+ },
+ {
+  "word": "de",
+  "start": 33.321,
+  "end": 33.402
+ },
+ {
+  "word": "ahí",
+  "start": 33.449,
+  "end": 33.727
+ },
+ {
+  "word": "a",
+  "start": 33.785,
+  "end": 33.809
+ },
+ {
+  "word": "la",
+  "start": 33.855,
+  "end": 33.925
+ },
+ {
+  "word": "frontera",
+  "start": 33.971,
+  "end": 34.621
+ },
+ {
+  "word": "De",
+  "start": 35.132,
+  "end": 35.248
+ },
+ {
+  "word": "un",
+  "start": 35.33,
+  "end": 35.422
+ },
+ {
+  "word": "solo",
+  "start": 35.469,
+  "end": 35.689
+ },
+ {
+  "word": "municipio",
+  "start": 35.736,
+  "end": 36.56
+ },
+ {
+  "word": "Badiraguato",
+  "start": 36.734,
+  "end": 37.733
+ },
+ {
+  "word": "salieron",
+  "start": 37.849,
+  "end": 38.371
+ },
+ {
+  "word": "Ernesto",
+  "start": 38.464,
+  "end": 38.94
+ },
+ {
+  "word": "Fonseca",
+  "start": 38.998,
+  "end": 39.637
+ },
+ {
+  "word": "Rafael",
+  "start": 39.915,
+  "end": 40.426
+ },
+ {
+  "word": "Caro",
+  "start": 40.508,
+  "end": 40.751
+ },
+ {
+  "word": "Quintero",
+  "start": 40.809,
+  "end": 41.32
+ },
+ {
+  "word": "y",
+  "start": 41.494,
+  "end": 41.611
+ },
+ {
+  "word": "Joaquín",
+  "start": 41.68,
+  "end": 42.11
+ },
+ {
+  "word": "Guzmán",
+  "start": 42.156,
+  "end": 42.632
+ },
+ {
+  "word": "el",
+  "start": 42.806,
+  "end": 42.922
+ },
+ {
+  "word": "Chapo",
+  "start": 42.992,
+  "end": 43.515
+ },
+ {
+  "word": "En",
+  "start": 43.84,
+  "end": 43.967
+ },
+ {
+  "word": "los",
+  "start": 44.025,
+  "end": 44.165
+ },
+ {
+  "word": "años",
+  "start": 44.211,
+  "end": 44.467
+ },
+ {
+  "word": "setenta",
+  "start": 44.49,
+  "end": 45.094
+ },
+ {
+  "word": "el",
+  "start": 45.163,
+  "end": 45.314
+ },
+ {
+  "word": "ejército",
+  "start": 45.372,
+  "end": 45.929
+ },
+ {
+  "word": "y",
+  "start": 46.022,
+  "end": 46.069
+ },
+ {
+  "word": "la",
+  "start": 46.15,
+  "end": 46.231
+ },
+ {
+  "word": "DEA",
+  "start": 46.313,
+  "end": 46.591
+ },
+ {
+  "word": "lanzaron",
+  "start": 46.661,
+  "end": 47.207
+ },
+ {
+  "word": "la",
+  "start": 47.276,
+  "end": 47.334
+ },
+ {
+  "word": "Operación",
+  "start": 47.416,
+  "end": 48.019
+ },
+ {
+  "word": "Cóndor",
+  "start": 48.077,
+  "end": 48.518
+ },
+ {
+  "word": "y",
+  "start": 48.611,
+  "end": 48.658
+ },
+ {
+  "word": "fumigaron",
+  "start": 48.739,
+  "end": 49.412
+ },
+ {
+  "word": "la",
+  "start": 49.447,
+  "end": 49.528
+ },
+ {
+  "word": "sierra",
+  "start": 49.586,
+  "end": 49.9
+ },
+ {
+  "word": "desde",
+  "start": 49.958,
+  "end": 50.237
+ },
+ {
+  "word": "el",
+  "start": 50.283,
+  "end": 50.376
+ },
+ {
+  "word": "aire",
+  "start": 50.434,
+  "end": 50.852
+ },
+ {
+  "word": "Pero",
+  "start": 51.177,
+  "end": 51.409
+ },
+ {
+  "word": "los",
+  "start": 51.456,
+  "end": 51.595
+ },
+ {
+  "word": "capos",
+  "start": 51.665,
+  "end": 51.99
+ },
+ {
+  "word": "no",
+  "start": 52.071,
+  "end": 52.152
+ },
+ {
+  "word": "desaparecieron",
+  "start": 52.222,
+  "end": 53.267
+ },
+ {
+  "word": "bajaron",
+  "start": 53.511,
+  "end": 54.022
+ },
+ {
+  "word": "a",
+  "start": 54.103,
+  "end": 54.138
+ },
+ {
+  "word": "Guadalajara",
+  "start": 54.207,
+  "end": 55.008
+ },
+ {
+  "word": "y",
+  "start": 55.055,
+  "end": 55.09
+ },
+ {
+  "word": "fundaron",
+  "start": 55.159,
+  "end": 55.705
+ },
+ {
+  "word": "el",
+  "start": 55.786,
+  "end": 55.856
+ },
+ {
+  "word": "primer",
+  "start": 55.926,
+  "end": 56.309
+ },
+ {
+  "word": "gran",
+  "start": 56.39,
+  "end": 56.587
+ },
+ {
+  "word": "cártel",
+  "start": 56.645,
+  "end": 57.005
+ },
+ {
+  "word": "del",
+  "start": 57.063,
+  "end": 57.179
+ },
+ {
+  "word": "país",
+  "start": 57.226,
+  "end": 57.818
+ },
+ {
+  "word": "Hoy",
+  "start": 58.329,
+  "end": 58.549
+ },
+ {
+  "word": "la",
+  "start": 58.619,
+  "end": 58.7
+ },
+ {
+  "word": "sierra",
+  "start": 58.758,
+  "end": 59.141
+ },
+ {
+  "word": "sigue",
+  "start": 59.2,
+  "end": 59.49
+ },
+ {
+  "word": "ahí",
+  "start": 59.559,
+  "end": 59.989
+ },
+ {
+  "word": "con",
+  "start": 60.07,
+  "end": 60.233
+ },
+ {
+  "word": "laboratorios",
+  "start": 60.279,
+  "end": 61.057
+ },
+ {
+  "word": "donde",
+  "start": 61.115,
+  "end": 61.405
+ },
+ {
+  "word": "antes",
+  "start": 61.463,
+  "end": 61.777
+ },
+ {
+  "word": "había",
+  "start": 61.835,
+  "end": 62.137
+ },
+ {
+  "word": "flores",
+  "start": 62.195,
+  "end": 62.775
+ },
+ {
+  "word": "El",
+  "start": 63.217,
+  "end": 63.391
+ },
+ {
+  "word": "triángulo",
+  "start": 63.437,
+  "end": 63.971
+ },
+ {
+  "word": "nunca",
+  "start": 64.087,
+  "end": 64.436
+ },
+ {
+  "word": "se",
+  "start": 64.482,
+  "end": 64.575
+ },
+ {
+  "word": "cerró",
+  "start": 64.621,
+  "end": 65.248
+ }
+]
