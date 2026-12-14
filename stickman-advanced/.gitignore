@@ -2,3 +2,10 @@ kit/env.json
 smoke/
 story/
 __pycache__/
+*/frames/
+*/frames_h/
+*/stills/
+*/vo/
+*/cast/
+*/voice.wav
+*/final.mp4
