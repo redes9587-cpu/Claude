@@ -6,3 +6,4 @@ stories/*/frames/
 stories/*/stills/still_*.jpg
 stories/*/voice_untightened.wav
 stories/*/render_log.txt
+stories/*/__pycache__/
