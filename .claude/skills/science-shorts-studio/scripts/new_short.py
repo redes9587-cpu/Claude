@@ -1,8 +1,8 @@
 """new_short.py: start a folder for a new Short, so day one is writing, not plumbing.
 
-    python new_short.py <folder> --slug rayo_caliente [--title "Un rayo quema|5 veces más que el Sol"] [--lang es|es-419|en]
+    python new_short.py <folder> --slug rayo_caliente [--title "Un rayo quema|5 veces más que el Sol"] [--lang es-419|es|en]
 
---lang es (the default) writes a Spanish starter: the Spanish voice (em_alex), Spanish placeholder lines and labels.
+--lang es-419 (the default) or es writes a Spanish starter: the Spanish voice (em_alex), Spanish placeholder lines and labels.
 
 Makes <folder>/ with build/, out/, qa/ and:
   sources.md         the fact table to fill (fact / used where / source + read date) and "Left out"
@@ -20,7 +20,7 @@ Cada dato de la voz, los subtítulos o la imagen, dónde se usa y la página de 
 |---|---|---|
 |  |  |  |
 
-## Fuera del vídeo
+## Fuera del video
 - (datos que no pudiste verificar, o en los que las fuentes no coinciden)
 """
 
@@ -81,8 +81,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("folder")
     ap.add_argument("--slug", required=True)
-    ap.add_argument("--lang", default="es", choices=["es", "es-419", "en"],
-                    help="es = Spanish from Spain (default), es-419 = Latin American Spanish, en = English")
+    ap.add_argument("--lang", default="es-419", choices=["es-419", "es", "en"],
+                    help="es-419 = Latin American Spanish (default), es = Spanish from Spain, en = English")
     ap.add_argument("--title", default=None, help='two lines split by "|"')
     a = ap.parse_args()
     es = a.lang.startswith("es")

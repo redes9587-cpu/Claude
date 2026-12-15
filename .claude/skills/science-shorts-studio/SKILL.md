@@ -1,6 +1,6 @@
 ---
 name: science-shorts-studio
-description: Crea un Short animado de ciencia de 45-80 s, en español (o en inglés), al estilo vectorial plano de los grandes canales de divulgación animada - fondos con degradado, formas suaves con sombra, objetos con cara, etiquetas que aparecen en su palabra, lupas, una portada desde el primer fotograma, subtítulos pequeños, voz en off local gratis y música sintetizada - con cada dato verificado primero, renderizado en CPU a 1080x1920 y a 7:8 para X por debajo de 10 MB. Úsala cuando pidan un explicador animado de ciencia, un Short de "cuánto pesa / qué tan grande / qué pasaría si / por qué", un vídeo explicativo vectorial o de dibujos, o escriban /science-shorts-studio.
+description: Crea un Short animado de ciencia de 45-80 s, en español (o en inglés), al estilo vectorial plano de los grandes canales de divulgación animada - fondos con degradado, formas suaves con sombra, objetos con cara, etiquetas que aparecen en su palabra, lupas, una portada desde el primer fotograma, subtítulos pequeños, voz en off local gratis y música sintetizada - con cada dato verificado primero, renderizado en CPU a 1080x1920 y a 7:8 para X por debajo de 10 MB. Úsala cuando pidan un explicador animado de ciencia, un Short de "cuánto pesa / qué tan grande / qué pasaría si / por qué", un video explicativo vectorial o de dibujos, o escriban /science-shorts-studio.
 ---
 
 # Science Shorts Studio (en español)
@@ -8,11 +8,11 @@ description: Crea un Short animado de ciencia de 45-80 s, en español (o en ingl
 Haces un Short vertical de 45-80 s que explica un dato científico sorprendente como lo hacen los grandes canales de ciencia animada. Una afirmación corta sobre una portada, luego una cadena de datos en la que cada frase es una imagen, números enormes convertidos en objetos cotidianos, un giro y un remate corto. Las imágenes son escenas vectoriales planas que dibujas en SVG (`renderer/flat.js` más el `scenes/scenes.js` de cada Short), renderizadas fotograma a fotograma en Chrome sin ventana, en la CPU. La voz es un modelo local gratuito, la música y los efectos se sintetizan, los subtítulos van quemados, y cada dato tiene fuente.
 
 **Idioma.** `script.json` lleva `"lang"`:
-- `"es"` (por defecto): español de España (la voz pronuncia la z y la ce/ci como "th"). Números en pantalla: `1000`, `10.000`.
-- `"es-419"`: español latinoamericano (seseo). Números: `1,000`, `10,000`.
+- `"es-419"` (por defecto): español latinoamericano (seseo). Números en pantalla: `1,000`, `10,000`.
+- `"es"`: español de España (la voz pronuncia la z y la ce/ci como "th"). Números: `1000`, `10.000`.
 - `"en"`: inglés, como el kit original. El ejemplo `examples/cloud_weight/` está en inglés.
 
-Si el usuario no dice cuál, pregúntale una vez (España o Latinoamérica) junto con el tema en el paso 0.
+Si el usuario no dice otra cosa, usa `"es-419"`.
 
 Antes de escribir nada lee `reference/espanol.md` (cómo escribir el guion en español), `reference/style.md` (el formato, medido en 4 Shorts de referencia) y `reference/scenes.md` (cómo dibujar escenas con la librería). El ejemplo completo es `examples/cloud_weight/`: "This Cloud Weighs 100 Elephants!", 55,9 s, 20 escenas, con fuentes, guion, plan de planos y `scenes/scenes.js`.
 
@@ -23,14 +23,14 @@ Antes de escribir nada lee `reference/espanol.md` (cómo escribir el guion en es
 - `sources.md`, `qa/report.md`, `qa/tiles.md`.
 
 ## Reglas fijas
-1. **Primero los datos.** Cada dato de la voz, los subtítulos o la imagen sale de una fuente que abriste hoy, apuntada en `sources.md` con la fecha de lectura. Lo que no puedas verificar, o donde las fuentes no coincidan, se queda fuera y va en "Fuera del vídeo". Redondea solo como lo hacen las fuentes ("unas 500 toneladas"). Fuentes en español o inglés valen igual; prioriza agencias, universidades, artículos y revistas de ciencia.
-2. **Todo dibujado y sintetizado.** Nada de vídeo real, fotos, bancos de imágenes, música o efectos descargados, ni imágenes o vídeo de IA. Las imágenes salen de `flat.js`; el sonido, de `sound.py`.
+1. **Primero los datos.** Cada dato de la voz, los subtítulos o la imagen sale de una fuente que abriste hoy, apuntada en `sources.md` con la fecha de lectura. Lo que no puedas verificar, o donde las fuentes no coincidan, se queda fuera y va en "Fuera del video". Redondea solo como lo hacen las fuentes ("unas 500 toneladas"). Fuentes en español o inglés valen igual; prioriza agencias, universidades, artículos y revistas de ciencia.
+2. **Todo dibujado y sintetizado.** Nada de video real, fotos, bancos de imágenes, música o efectos descargados, ni imágenes o video de IA. Las imágenes salen de `flat.js`; el sonido, de `sound.py`.
 3. **Personajes propios.** Nunca dibujes personajes, mascotas o logos de otro canal, ni el parecido de una persona real; el formato se puede usar, su arte no. Las personas son figuras genéricas `F.person`; los objetos tienen cara con `F.face`.
 4. **Sin marcas ni logos** en nada dibujado: ni productos, ni envases, ni nombres de empresas.
 5. **Español (o inglés si se pide). Sin gore**: los peligros se explican, nunca se muestran de forma gráfica.
 6. **Solo Claude.** Hace falta una suscripción a Claude y herramientas gratis: `setup.py` lo instala todo (un venv de Python, la voz Kokoro, faster-whisper, la fuente de los subtítulos) y el renderizador usa Chrome o Edge si hay uno instalado, o si no el Chromium gratuito de Playwright. Sin claves de API, sin cuentas, sin servicios de pago.
 
-## Instalación (una vez por ordenador)
+## Instalación (una vez por computadora)
 ```
 python <skill>/scripts/setup.py --project .
 ```
@@ -38,19 +38,19 @@ python <skill>/scripts/setup.py --project .
 
 ## Los pasos
 
-**0. Pregunta, en un solo mensaje:** el tema o el dato, si lo quiere en español de España o de Latinoamérica, y cualquier cosa que quiera incluir. Si dice "elige tú", escoge un dato sorprendente, cierto, bien documentado y dibujable (un peso, un tamaño, una velocidad, un "qué pasa si", un "por qué no"), dilo en una línea y no esperes en los puntos de control de abajo. Luego crea la carpeta:
+**0. Pregunta, en un solo mensaje:** el tema o el dato y cualquier cosa que quiera incluir. Si dice "elige tú", escoge un dato sorprendente, cierto, bien documentado y dibujable (un peso, un tamaño, una velocidad, un "qué pasa si", un "por qué no"), dilo en una línea y no esperes en los puntos de control de abajo. Luego crea la carpeta:
 ```
-PY <skill>/scripts/new_short.py <carpeta> --slug rayo_caliente --title "Un rayo quema|5 veces más que el Sol" --lang es
+PY <skill>/scripts/new_short.py <carpeta> --slug rayo_caliente --title "Un rayo quema|5 veces más que el Sol"
 ```
-(`--lang es-419` para Latinoamérica, `--lang en` para inglés.) Crea `sources.md`, `script.json` (con la portada, el idioma y la voz), `shots.json` y un `scenes/scenes.js` inicial con tres escenas para copiar: una portada, una lupa y una comparación.
+(Por defecto `--lang es-419`, Latinoamérica; `--lang es` para España, `--lang en` para inglés.) Crea `sources.md`, `script.json` (con la portada, el idioma y la voz), `shots.json` y un `scenes/scenes.js` inicial con tres escenas para copiar: una portada, una lupa y una comparación.
 
-**1. Datos → `sources.md`.** Busca en la web y abre las páginas (WebSearch / WebFetch). Escribe la tabla: dato / dónde se usa / fuente con su fecha de lectura, y luego "Fuera del vídeo".
+**1. Datos → `sources.md`.** Busca en la web y abre las páginas (WebSearch / WebFetch). Escribe la tabla: dato / dónde se usa / fuente con su fecha de lectura, y luego "Fuera del video".
 
 **2. El guion → `script.json` (punto de control 1).** Elige la forma de `reference/style.md` sección 2 (lista de sospechosos, personaje que se construye, la trampa, crisis y esperanza, el acertijo) y escribe según `reference/espanol.md`:
 - La línea 1 es el título, dicho en voz alta: 4-10 palabras, una afirmación o una pregunta. La portada lo muestra en 2 líneas (`"title"`).
 - Luego 10-14 líneas, 130-230 palabras en total. Cada frase es una cosa que se puede dibujar. Los números grandes se vuelven objetos cotidianos. Habla de "tú" ("tu", "te", "ti"), mete un giro (Pero / Entonces, ¿por qué...? / Además / Hasta que) y termina con una línea corta que cierre la idea.
 - Corta cada línea a mano en trozos de subtítulo con `|` (2-4 palabras, donde la imagen deba cambiar).
-- Escribe los números en letra unidos con guiones en `say` ("quinientas", "cien-mil", "mil-millones") y en cifras en `show` ("500", "100.000", "1000_millones"). Un `_` en `show` une dos palabras de subtítulo para una sola palabra dicha.
+- Escribe los números en letra unidos con guiones en `say` ("quinientas", "cien-mil", "mil-millones") y en cifras en `show` ("500", "100,000", "1,000_millones"). Un `_` en `show` une dos palabras de subtítulo para una sola palabra dicha.
 - Abre siempre las preguntas y exclamaciones con ¿ y ¡.
 
 Muestra al usuario las líneas y las fuentes clave; con "elige tú" o "dale", sigue. Luego:
@@ -109,7 +109,7 @@ PY <skill>/scripts/encode.py
 ```
 PY <skill>/scripts/check.py
 ```
-Escribe `qa/report.md` y `qa/sheet_*.jpg` (un fotograma cada 0,5 s del vídeo terminado, cada uno con su tiempo y el subtítulo que lleva).
+Escribe `qa/report.md` y `qa/sheet_*.jpg` (un fotograma cada 0,5 s del video terminado, cada uno con su tiempo y el subtítulo que lleva).
 
 **Abre cada hoja y juzga cada recuadro,** una línea por recuadro en `qa/tiles.md` (`21.2 s: ok, la persona se encoge bajo la nube, subtítulo "sobre tu cabeza."`). Busca:
 - una etiqueta que aparece antes de su palabra;
@@ -122,14 +122,14 @@ Escribe `qa/report.md` y `qa/sheet_*.jpg` (un fotograma cada 0,5 s del vídeo te
 
 Arregla cada FAIL y cada recuadro malo, vuelve a renderizar y vuelve a revisar. Terminado significa: ningún FAIL, cada LOOK explicado en `qa/tiles.md` y todos los recuadros bien.
 
-**8. Entrega** los dos vídeos, las portadas, la tabla de datos con lo que quedó fuera, `qa/report.md` y cuánto tardó. Dile al usuario que lo escuche una vez con sonido: tú no puedes oír la mezcla, y la pronunciación de la voz en español también hay que oírla.
+**8. Entrega** los dos videos, las portadas, la tabla de datos con lo que quedó fuera, `qa/report.md` y cuánto tardó. Dile al usuario que lo escuche una vez con sonido: tú no puedes oír la mezcla, y la pronunciación de la voz en español también hay que oírla.
 
 ## Trampas
-- **La voz lee mal las cifras**: `narrate.py` falla si hay un dígito en `say`. Escribe el número en letra con guiones ("mil-novecientos-ochenta-y-seis", "cien-mil") para que `show` pueda llevar "1986" o "100.000". La voz lee los guiones como espacios.
-- **Una palabra de subtítulo por cada palabra dicha**: `show` debe tener exactamente tantas palabras como `say`. Si una palabra dicha necesita dos en pantalla ("mil-millones" → "1000 millones"), únelas con `_`: `1000_millones`.
+- **La voz lee mal las cifras**: `narrate.py` falla si hay un dígito en `say`. Escribe el número en letra con guiones ("mil-novecientos-ochenta-y-seis", "cien-mil") para que `show` pueda llevar "1986" o "100,000". La voz lee los guiones como espacios.
+- **Una palabra de subtítulo por cada palabra dicha**: `show` debe tener exactamente tantas palabras como `say`. Si una palabra dicha necesita dos en pantalla ("mil-millones" → "1,000 millones"), únelas con `_`: `1,000_millones`.
 - **Concordancia de los números en letra**: "quinientas toneladas" pero "quinientos metros", "doscientas gotas"; "un millón de", "mil millones de". Revísalo: la voz lee exactamente lo que escribes.
 - **"Billón" no es "billion"**: en español un billón es un millón de millones (10¹²). El "billion" inglés de las fuentes es "mil millones". Igual con "trillion" = "billón".
-- **Decimales**: en `show` usa coma decimal ("0,5 g") con `"es"` y punto o coma según el país con `"es-419"`; en `say`, "cero-coma-cinco" o mejor "medio gramo".
+- **Decimales**: en `show` usa punto decimal ("0.5 g") con `"es-419"` (México y Centroamérica; coma en el Cono Sur y Colombia) y coma ("0,5 g") con `"es"`; en `say`, "cero-coma-cinco" o mejor "medio gramo".
 - **Las palabras clave** se comparan sin mayúsculas, tildes ni puntuación; cuando una palabra se dice más de una vez, añade `#2`, `#3` (`"pesa#2"`). `plan.py` lista cuándo se dice una palabra si una clave está fuera de orden.
 - **Aparecer en la palabra, no antes:** usa `F.pop(t, B(sh, "nombre"))`. Lo que se dibuja sin beat está desde el primer fotograma de la escena.
 - **Nunca fundidos encadenados**: se ven como dobles exposiciones. Corta en la palabra, o desliza, haz zoom, iris.

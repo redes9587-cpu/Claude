@@ -13,7 +13,7 @@ W, H = 1080, 1920                 # the 9:16 master
 X_SIZE = (1008, 1152)             # the 7:8 X cut
 X_MAX_MB = 9.5
 
-# The languages the voice, the timing and the script checks know. script.json "lang" picks one (default "es"):
+# The languages the voice, the timing and the script checks know. script.json "lang" picks one (default "es-419"):
 #   "es" Spanish as spoken in Spain (z/ce/ci as "th"), "es-419" Latin American Spanish (seseo), "en" English.
 #   kokoro: Kokoro's lang code; voice: the default Kokoro voice (Kokoro v1.0 has ef_dora, em_alex, em_santa for Spanish);
 #   speed: the starter's Kokoro speed; wpm: the pace narrate.py aims for (Spanish words are longer, so fewer a minute:
@@ -27,7 +27,7 @@ LANGS = {
     "en": {"kokoro": "en-us", "voice": "am_liam+am_puck", "whisper": "base.en", "whisper_lang": "en", "locale": "en-US",
            "speed": 0.9, "wpm": (165, 185), "wpm_at_09": 179},
 }
-DEFAULT_LANG = "es"
+DEFAULT_LANG = "es-419"
 
 
 def lang_of(spec):

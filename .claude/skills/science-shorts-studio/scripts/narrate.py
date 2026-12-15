@@ -5,7 +5,7 @@
 
 script.json:
 {
- "slug": "cloud_weight", "lang": "es",            "es" (Spanish, the default) or "en" (English)
+ "slug": "cloud_weight", "lang": "es-419",        "es-419" (Latin American Spanish, the default), "es" (Spain) or "en"
  "voice": "em_alex", "speed": 1.0,                Kokoro (free, local): a voice name, or a mix "a+b" / "a:0.6+b:0.4".
                                                   Spanish: em_alex, em_santa (male), ef_dora (female). English: am_liam+am_puck ...
  "gap": 0.22, "max_pause": 0.3, "tail": 0.8,      seconds between lines, the longest pause kept inside a line, after the last

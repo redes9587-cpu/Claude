@@ -25,7 +25,7 @@
   const FONT = "Nunito, 'Segoe UI', Arial, sans-serif";
   // numbers on screen: window.LOCALE if scenes.js sets one (e.g. "es-AR"), else from script.json "lang":
   // es -> 1000, 10.000; es-419 -> 1,000; en -> 1,000
-  const locale = () => window.LOCALE || ({ en: "en-US", "es-419": "es-419" }[window.PLAN && window.PLAN.lang] || "es-ES");
+  const locale = () => window.LOCALE || ({ en: "en-US", es: "es-ES" }[window.PLAN && window.PLAN.lang] || "es-419");
 
   // ---------------------------------------------------------------- the palette (bright, saturated, never pure black)
   const PAL = {

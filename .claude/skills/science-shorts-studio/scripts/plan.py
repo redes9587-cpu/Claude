@@ -103,7 +103,7 @@ def main():
     cover = shots[int(cv)] if cover_t is None else None
     script = json.load(open(os.path.join(P, "script.json"), encoding="utf-8"))
     plan = {"slug": SH.get("slug") or script.get("slug", "short"), "title": script.get("title"),
-            "lang": script.get("lang", TM.get("lang", "es")),
+            "lang": script.get("lang", TM.get("lang", "es-419")),
             "fps": FPS, "total": TOTAL, "frames": int(round(TOTAL * FPS)), "size": [1080, 1920],
             "cover": cover_t if cover_t is not None else round((cover["start"] + cover["end"]) / 2, 3), "cuts": cuts,
             "hide_lines": SH.get("hide_lines", [0] if script.get("title") else []),
