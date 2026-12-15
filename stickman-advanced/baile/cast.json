@@ -1,0 +1,7 @@
+{"chars": {
+  "troffea": {"outfit": "#d63a2c", "trim": "#f2e6c8", "hat": "headscarf", "hat_color": "#f2e6c8", "hair": "bun", "hair_color": "#5a3a22", "extras": ["dress", "apron"]},
+  "consejero": {"outfit": "#1f2a44", "trim": "#d9ac3c", "hat": "beret", "hat_color": "#18181c", "hair": "short", "hair_color": "#8a8a8a", "extras": ["collar", "sash", "buttons"], "facial": "beard"},
+  "consejero2": {"outfit": "#4a1f2a", "trim": "#d9ac3c", "hat": "beret", "hat_color": "#18181c", "hair": "short", "hair_color": "#3b2a1e", "extras": ["collar", "buttons"], "facial": "mustache", "glasses": true}},
+ "groups": {"musico": {"count": 3, "seed": 5, "base": {"outfit": "#2c7a4a", "trim": "#e8c040", "hat": "beret", "hat_color": "#e8c040", "extras": ["stripes", "belt"]},
+                       "vary": {"hair_color": ["#3b2a1e", "#a8743c", "#1c1c1c"], "facial": ["none", "mustache", "stubble"]}}},
+ "crowd": {"count": 16, "seed": 9}}

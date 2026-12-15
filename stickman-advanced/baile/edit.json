@@ -1,0 +1,179 @@
+{
+ "fps": 30,
+ "frames": 449,
+ "edits": [
+  {
+   "edit": 80,
+   "frm": 0,
+   "to": 1,
+   "frames": 8,
+   "kind": "dissolve",
+   "t": 2.633
+  },
+  {
+   "edit": 146,
+   "frm": 1,
+   "to": 2,
+   "frames": 8,
+   "kind": "dissolve",
+   "t": 4.833
+  },
+  {
+   "edit": 235,
+   "frm": 2,
+   "to": 3,
+   "frames": 0,
+   "kind": "cut",
+   "t": 7.8
+  },
+  {
+   "edit": 292,
+   "frm": 3,
+   "to": 4,
+   "frames": 8,
+   "kind": "dissolve",
+   "t": 9.7
+  },
+  {
+   "edit": 333,
+   "frm": 4,
+   "to": 5,
+   "frames": 8,
+   "kind": "dissolve",
+   "t": 11.067
+  },
+  {
+   "edit": 367,
+   "frm": 5,
+   "to": 6,
+   "frames": 8,
+   "kind": "dissolve",
+   "t": 12.2
+  },
+  {
+   "edit": 418,
+   "frm": 6,
+   "to": 7,
+   "frames": 0,
+   "kind": "cut",
+   "t": 13.9
+  }
+ ],
+ "handles": [
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  142,
+  143,
+  144,
+  145,
+  146,
+  147,
+  148,
+  149,
+  288,
+  289,
+  290,
+  291,
+  292,
+  293,
+  294,
+  295,
+  329,
+  330,
+  331,
+  332,
+  333,
+  334,
+  335,
+  336,
+  363,
+  364,
+  365,
+  366,
+  367,
+  368,
+  369,
+  370
+ ],
+ "pass_": "main",
+ "shots": [
+  {
+   "i": 0,
+   "t0": 0.0,
+   "t1": 2.641,
+   "start": 1,
+   "look": "golden_hour",
+   "kind": "Cam",
+   "name": "hook"
+  },
+  {
+   "i": 1,
+   "t0": 2.641,
+   "t1": 4.822,
+   "start": 80,
+   "look": "golden_hour",
+   "kind": "Cam",
+   "name": "street"
+  },
+  {
+   "i": 2,
+   "t0": 4.822,
+   "t1": 7.806,
+   "start": 146,
+   "look": "golden_hour",
+   "kind": "Cam",
+   "name": "neighbours"
+  },
+  {
+   "i": 3,
+   "t0": 7.806,
+   "t1": 9.7,
+   "start": 235,
+   "look": "interior",
+   "kind": "Cam",
+   "name": "council"
+  },
+  {
+   "i": 4,
+   "t0": 9.7,
+   "t1": 11.082,
+   "start": 292,
+   "look": "golden_hour",
+   "kind": "Cam",
+   "name": "stage"
+  },
+  {
+   "i": 5,
+   "t0": 11.082,
+   "t1": 12.216,
+   "start": 333,
+   "look": "golden_hour",
+   "kind": "Cam",
+   "name": "musicians"
+  },
+  {
+   "i": 6,
+   "t0": 12.216,
+   "t1": 13.891,
+   "start": 367,
+   "look": "golden_hour",
+   "kind": "Cam",
+   "name": "cure"
+  },
+  {
+   "i": 7,
+   "t0": 13.891,
+   "t1": 14.98,
+   "start": 418,
+   "look": "golden_hour",
+   "kind": "Cam",
+   "name": "more"
+  }
+ ]
+}
