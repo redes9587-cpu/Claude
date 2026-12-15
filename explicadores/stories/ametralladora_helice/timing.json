@@ -1,0 +1,1597 @@
+{
+ "duration": 72.869,
+ "voice_seconds": 72.069,
+ "beats": [
+  {
+   "id": "pov",
+   "text": "Cada bala que disparas tiene que atravesar tu propia h\u00e9lice.",
+   "start": 0.0,
+   "speech_end": 3.146,
+   "end": 3.286
+  },
+  {
+   "id": "aim",
+   "text": "Es 1915, y un caza se apunta girando todo el avi\u00f3n, as\u00ed que el arma va justo detr\u00e1s de las palas.",
+   "start": 3.286,
+   "speech_end": 10.044,
+   "end": 10.184
+  },
+  {
+   "id": "risk",
+   "text": "Un solo disparo a destiempo, y tu propia h\u00e9lice salta en pedazos.",
+   "start": 10.184,
+   "speech_end": 14.11,
+   "end": 14.25
+  },
+  {
+   "id": "garros",
+   "text": "As\u00ed que el piloto franc\u00e9s Roland Garros atornill\u00f3 cu\u00f1as de acero a sus palas.",
+   "start": 14.25,
+   "speech_end": 18.414,
+   "end": 18.554
+  },
+  {
+   "id": "bounce",
+   "text": "Cualquier bala que golpeaba una pala rebotaba en el acero.",
+   "start": 18.554,
+   "speech_end": 21.668,
+   "end": 21.808
+  },
+  {
+   "id": "kills",
+   "text": "En abril de 1915, derrib\u00f3 tres aviones alemanes en menos de tres semanas.",
+   "start": 21.808,
+   "speech_end": 26.964,
+   "end": 27.104
+  },
+  {
+   "id": "down",
+   "text": "Entonces el fuego desde tierra lo derrib\u00f3 tras las l\u00edneas alemanas.",
+   "start": 27.104,
+   "speech_end": 30.869,
+   "end": 31.009
+  },
+  {
+   "id": "copy",
+   "text": "Los alemanes se quedaron con su h\u00e9lice, con cu\u00f1as y todo, y probaron el truco.",
+   "start": 31.009,
+   "speech_end": 35.876,
+   "end": 36.016
+  },
+  {
+   "id": "fail",
+   "text": "Pero sus balas ten\u00edan camisa de acero duro, y las cu\u00f1as no aguantaban los impactos.",
+   "start": 36.016,
+   "speech_end": 40.968,
+   "end": 41.108
+  },
+  {
+   "id": "flip",
+   "text": "As\u00ed que los ingenieros de Fokker dejaron de blindar la h\u00e9lice, y sincronizaron el arma.",
+   "start": 41.108,
+   "speech_end": 46.022,
+   "end": 46.162
+  },
+  {
+   "id": "cam",
+   "text": "Una leva en el motor gira con la h\u00e9lice, y una vez por vuelta, empuja una varilla.",
+   "start": 46.162,
+   "speech_end": 51.028,
+   "end": 51.168
+  },
+  {
+   "id": "rod",
+   "text": "La varilla dispara un tiro, justo cuando el camino est\u00e1 libre.",
+   "start": 51.168,
+   "speech_end": 54.874,
+   "end": 55.014
+  },
+  {
+   "id": "gap",
+   "text": "Las palas cruzan la l\u00ednea del arma unas 40 veces por segundo, y las balas pasan por los huecos.",
+   "start": 55.014,
+   "speech_end": 60.821,
+   "end": 60.961
+  },
+  {
+   "id": "scourge",
+   "text": "Desde julio de 1915, estos cazas dominaron el cielo, y esos meses recibieron un nombre: el Azote Fokker.",
+   "start": 60.961,
+   "speech_end": 68.383,
+   "end": 68.523
+  },
+  {
+   "id": "kick",
+   "text": "El arma nunca se apart\u00f3 del camino. Solo aprendi\u00f3 a esperar.",
+   "start": 68.523,
+   "speech_end": 72.069,
+   "end": 72.869
+  }
+ ],
+ "words": [
+  {
+   "w": "Cada",
+   "key": null,
+   "beat": "pov",
+   "start": 0.0,
+   "end": 0.271
+  },
+  {
+   "w": "bala",
+   "key": null,
+   "beat": "pov",
+   "start": 0.271,
+   "end": 0.542
+  },
+  {
+   "w": "que",
+   "key": null,
+   "beat": "pov",
+   "start": 0.542,
+   "end": 0.705
+  },
+  {
+   "w": "disparas",
+   "key": null,
+   "beat": "pov",
+   "start": 0.705,
+   "end": 1.193
+  },
+  {
+   "w": "tiene",
+   "key": null,
+   "beat": "pov",
+   "start": 1.193,
+   "end": 1.519
+  },
+  {
+   "w": "que",
+   "key": null,
+   "beat": "pov",
+   "start": 1.519,
+   "end": 1.681
+  },
+  {
+   "w": "atravesar",
+   "key": null,
+   "beat": "pov",
+   "start": 1.681,
+   "end": 2.278
+  },
+  {
+   "w": "tu",
+   "key": null,
+   "beat": "pov",
+   "start": 2.278,
+   "end": 2.441
+  },
+  {
+   "w": "propia",
+   "key": null,
+   "beat": "pov",
+   "start": 2.441,
+   "end": 2.82
+  },
+  {
+   "w": "h\u00e9lice.",
+   "key": "orange",
+   "beat": "pov",
+   "start": 2.82,
+   "end": 3.146
+  },
+  {
+   "w": "Es",
+   "key": null,
+   "beat": "aim",
+   "start": 3.406,
+   "end": 3.587
+  },
+  {
+   "w": "1915,",
+   "key": null,
+   "beat": "aim",
+   "start": 3.587,
+   "end": 4.972
+  },
+  {
+   "w": "y",
+   "key": null,
+   "beat": "aim",
+   "start": 5.112,
+   "end": 5.169
+  },
+  {
+   "w": "un",
+   "key": null,
+   "beat": "aim",
+   "start": 5.169,
+   "end": 5.341
+  },
+  {
+   "w": "caza",
+   "key": null,
+   "beat": "aim",
+   "start": 5.341,
+   "end": 5.627
+  },
+  {
+   "w": "se",
+   "key": null,
+   "beat": "aim",
+   "start": 5.627,
+   "end": 5.799
+  },
+  {
+   "w": "apunta",
+   "key": null,
+   "beat": "aim",
+   "start": 5.799,
+   "end": 6.2
+  },
+  {
+   "w": "girando",
+   "key": null,
+   "beat": "aim",
+   "start": 6.2,
+   "end": 6.658
+  },
+  {
+   "w": "todo",
+   "key": null,
+   "beat": "aim",
+   "start": 6.658,
+   "end": 6.944
+  },
+  {
+   "w": "el",
+   "key": null,
+   "beat": "aim",
+   "start": 6.944,
+   "end": 7.116
+  },
+  {
+   "w": "avi\u00f3n,",
+   "key": null,
+   "beat": "aim",
+   "start": 7.116,
+   "end": 7.459
+  },
+  {
+   "w": "as\u00ed",
+   "key": null,
+   "beat": "aim",
+   "start": 7.599,
+   "end": 7.822
+  },
+  {
+   "w": "que",
+   "key": null,
+   "beat": "aim",
+   "start": 7.822,
+   "end": 7.988
+  },
+  {
+   "w": "el",
+   "key": null,
+   "beat": "aim",
+   "start": 7.988,
+   "end": 8.155
+  },
+  {
+   "w": "arma",
+   "key": null,
+   "beat": "aim",
+   "start": 8.155,
+   "end": 8.433
+  },
+  {
+   "w": "va",
+   "key": null,
+   "beat": "aim",
+   "start": 8.433,
+   "end": 8.599
+  },
+  {
+   "w": "justo",
+   "key": null,
+   "beat": "aim",
+   "start": 8.599,
+   "end": 8.933
+  },
+  {
+   "w": "detr\u00e1s",
+   "key": null,
+   "beat": "aim",
+   "start": 8.933,
+   "end": 9.322
+  },
+  {
+   "w": "de",
+   "key": null,
+   "beat": "aim",
+   "start": 9.322,
+   "end": 9.488
+  },
+  {
+   "w": "las",
+   "key": null,
+   "beat": "aim",
+   "start": 9.488,
+   "end": 9.71
+  },
+  {
+   "w": "palas.",
+   "key": null,
+   "beat": "aim",
+   "start": 9.71,
+   "end": 10.044
+  },
+  {
+   "w": "Un",
+   "key": null,
+   "beat": "risk",
+   "start": 10.304,
+   "end": 10.479
+  },
+  {
+   "w": "solo",
+   "key": null,
+   "beat": "risk",
+   "start": 10.479,
+   "end": 10.772
+  },
+  {
+   "w": "disparo",
+   "key": null,
+   "beat": "risk",
+   "start": 10.772,
+   "end": 11.241
+  },
+  {
+   "w": "a",
+   "key": null,
+   "beat": "risk",
+   "start": 11.241,
+   "end": 11.358
+  },
+  {
+   "w": "destiempo,",
+   "key": null,
+   "beat": "risk",
+   "start": 11.358,
+   "end": 11.943
+  },
+  {
+   "w": "y",
+   "key": null,
+   "beat": "risk",
+   "start": 12.083,
+   "end": 12.143
+  },
+  {
+   "w": "tu",
+   "key": null,
+   "beat": "risk",
+   "start": 12.143,
+   "end": 12.322
+  },
+  {
+   "w": "propia",
+   "key": null,
+   "beat": "risk",
+   "start": 12.322,
+   "end": 12.739
+  },
+  {
+   "w": "h\u00e9lice",
+   "key": null,
+   "beat": "risk",
+   "start": 12.739,
+   "end": 13.097
+  },
+  {
+   "w": "salta",
+   "key": null,
+   "beat": "risk",
+   "start": 13.097,
+   "end": 13.454
+  },
+  {
+   "w": "en",
+   "key": null,
+   "beat": "risk",
+   "start": 13.454,
+   "end": 13.633
+  },
+  {
+   "w": "pedazos.",
+   "key": "orange",
+   "beat": "risk",
+   "start": 13.633,
+   "end": 14.11
+  },
+  {
+   "w": "As\u00ed",
+   "key": null,
+   "beat": "garros",
+   "start": 14.37,
+   "end": 14.586
+  },
+  {
+   "w": "que",
+   "key": null,
+   "beat": "garros",
+   "start": 14.586,
+   "end": 14.748
+  },
+  {
+   "w": "el",
+   "key": null,
+   "beat": "garros",
+   "start": 14.748,
+   "end": 14.909
+  },
+  {
+   "w": "piloto",
+   "key": null,
+   "beat": "garros",
+   "start": 14.909,
+   "end": 15.287
+  },
+  {
+   "w": "franc\u00e9s",
+   "key": null,
+   "beat": "garros",
+   "start": 15.287,
+   "end": 15.718
+  },
+  {
+   "w": "Roland",
+   "key": null,
+   "beat": "garros",
+   "start": 15.718,
+   "end": 16.095
+  },
+  {
+   "w": "Garros",
+   "key": "orange",
+   "beat": "garros",
+   "start": 16.095,
+   "end": 16.419
+  },
+  {
+   "w": "atornill\u00f3",
+   "key": null,
+   "beat": "garros",
+   "start": 16.419,
+   "end": 16.958
+  },
+  {
+   "w": "cu\u00f1as",
+   "key": null,
+   "beat": "garros",
+   "start": 16.958,
+   "end": 17.281
+  },
+  {
+   "w": "de",
+   "key": null,
+   "beat": "garros",
+   "start": 17.281,
+   "end": 17.443
+  },
+  {
+   "w": "acero",
+   "key": null,
+   "beat": "garros",
+   "start": 17.443,
+   "end": 17.767
+  },
+  {
+   "w": "a",
+   "key": null,
+   "beat": "garros",
+   "start": 17.767,
+   "end": 17.874
+  },
+  {
+   "w": "sus",
+   "key": null,
+   "beat": "garros",
+   "start": 17.874,
+   "end": 18.09
+  },
+  {
+   "w": "palas.",
+   "key": null,
+   "beat": "garros",
+   "start": 18.09,
+   "end": 18.414
+  },
+  {
+   "w": "Cualquier",
+   "key": null,
+   "beat": "bounce",
+   "start": 18.674,
+   "end": 19.138
+  },
+  {
+   "w": "bala",
+   "key": null,
+   "beat": "bounce",
+   "start": 19.138,
+   "end": 19.396
+  },
+  {
+   "w": "que",
+   "key": null,
+   "beat": "bounce",
+   "start": 19.396,
+   "end": 19.551
+  },
+  {
+   "w": "golpeaba",
+   "key": null,
+   "beat": "bounce",
+   "start": 19.551,
+   "end": 20.067
+  },
+  {
+   "w": "una",
+   "key": null,
+   "beat": "bounce",
+   "start": 20.067,
+   "end": 20.274
+  },
+  {
+   "w": "pala",
+   "key": null,
+   "beat": "bounce",
+   "start": 20.274,
+   "end": 20.532
+  },
+  {
+   "w": "rebotaba",
+   "key": null,
+   "beat": "bounce",
+   "start": 20.532,
+   "end": 21.048
+  },
+  {
+   "w": "en",
+   "key": null,
+   "beat": "bounce",
+   "start": 21.048,
+   "end": 21.203
+  },
+  {
+   "w": "el",
+   "key": null,
+   "beat": "bounce",
+   "start": 21.203,
+   "end": 21.358
+  },
+  {
+   "w": "acero.",
+   "key": null,
+   "beat": "bounce",
+   "start": 21.358,
+   "end": 21.668
+  },
+  {
+   "w": "En",
+   "key": null,
+   "beat": "kills",
+   "start": 21.928,
+   "end": 22.087
+  },
+  {
+   "w": "abril",
+   "key": null,
+   "beat": "kills",
+   "start": 22.087,
+   "end": 22.405
+  },
+  {
+   "w": "de",
+   "key": null,
+   "beat": "kills",
+   "start": 22.405,
+   "end": 22.564
+  },
+  {
+   "w": "1915,",
+   "key": null,
+   "beat": "kills",
+   "start": 22.564,
+   "end": 23.784
+  },
+  {
+   "w": "derrib\u00f3",
+   "key": null,
+   "beat": "kills",
+   "start": 23.924,
+   "end": 24.358
+  },
+  {
+   "w": "tres",
+   "key": null,
+   "beat": "kills",
+   "start": 24.358,
+   "end": 24.63
+  },
+  {
+   "w": "aviones",
+   "key": null,
+   "beat": "kills",
+   "start": 24.63,
+   "end": 25.064
+  },
+  {
+   "w": "alemanes",
+   "key": null,
+   "beat": "kills",
+   "start": 25.064,
+   "end": 25.607
+  },
+  {
+   "w": "en",
+   "key": null,
+   "beat": "kills",
+   "start": 25.607,
+   "end": 25.77
+  },
+  {
+   "w": "menos",
+   "key": null,
+   "beat": "kills",
+   "start": 25.77,
+   "end": 26.096
+  },
+  {
+   "w": "de",
+   "key": null,
+   "beat": "kills",
+   "start": 26.096,
+   "end": 26.259
+  },
+  {
+   "w": "tres",
+   "key": null,
+   "beat": "kills",
+   "start": 26.259,
+   "end": 26.53
+  },
+  {
+   "w": "semanas.",
+   "key": null,
+   "beat": "kills",
+   "start": 26.53,
+   "end": 26.964
+  },
+  {
+   "w": "Entonces",
+   "key": null,
+   "beat": "down",
+   "start": 27.224,
+   "end": 27.714
+  },
+  {
+   "w": "el",
+   "key": null,
+   "beat": "down",
+   "start": 27.714,
+   "end": 27.877
+  },
+  {
+   "w": "fuego",
+   "key": null,
+   "beat": "down",
+   "start": 27.877,
+   "end": 28.204
+  },
+  {
+   "w": "desde",
+   "key": null,
+   "beat": "down",
+   "start": 28.204,
+   "end": 28.53
+  },
+  {
+   "w": "tierra",
+   "key": null,
+   "beat": "down",
+   "start": 28.53,
+   "end": 28.856
+  },
+  {
+   "w": "lo",
+   "key": null,
+   "beat": "down",
+   "start": 28.856,
+   "end": 29.02
+  },
+  {
+   "w": "derrib\u00f3",
+   "key": null,
+   "beat": "down",
+   "start": 29.02,
+   "end": 29.455
+  },
+  {
+   "w": "tras",
+   "key": null,
+   "beat": "down",
+   "start": 29.455,
+   "end": 29.727
+  },
+  {
+   "w": "las",
+   "key": null,
+   "beat": "down",
+   "start": 29.727,
+   "end": 29.944
+  },
+  {
+   "w": "l\u00edneas",
+   "key": null,
+   "beat": "down",
+   "start": 29.944,
+   "end": 30.325
+  },
+  {
+   "w": "alemanas.",
+   "key": null,
+   "beat": "down",
+   "start": 30.325,
+   "end": 30.869
+  },
+  {
+   "w": "Los",
+   "key": null,
+   "beat": "copy",
+   "start": 31.129,
+   "end": 31.348
+  },
+  {
+   "w": "alemanes",
+   "key": null,
+   "beat": "copy",
+   "start": 31.348,
+   "end": 31.894
+  },
+  {
+   "w": "se",
+   "key": null,
+   "beat": "copy",
+   "start": 31.894,
+   "end": 32.058
+  },
+  {
+   "w": "quedaron",
+   "key": null,
+   "beat": "copy",
+   "start": 32.058,
+   "end": 32.495
+  },
+  {
+   "w": "con",
+   "key": null,
+   "beat": "copy",
+   "start": 32.495,
+   "end": 32.713
+  },
+  {
+   "w": "su",
+   "key": null,
+   "beat": "copy",
+   "start": 32.713,
+   "end": 32.877
+  },
+  {
+   "w": "h\u00e9lice,",
+   "key": null,
+   "beat": "copy",
+   "start": 32.877,
+   "end": 33.205
+  },
+  {
+   "w": "con",
+   "key": null,
+   "beat": "copy",
+   "start": 33.345,
+   "end": 33.637
+  },
+  {
+   "w": "cu\u00f1as",
+   "key": null,
+   "beat": "copy",
+   "start": 33.637,
+   "end": 34.076
+  },
+  {
+   "w": "y",
+   "key": null,
+   "beat": "copy",
+   "start": 34.076,
+   "end": 34.15
+  },
+  {
+   "w": "todo,",
+   "key": null,
+   "beat": "copy",
+   "start": 34.15,
+   "end": 34.515
+  },
+  {
+   "w": "y",
+   "key": null,
+   "beat": "copy",
+   "start": 34.655,
+   "end": 34.72
+  },
+  {
+   "w": "probaron",
+   "key": null,
+   "beat": "copy",
+   "start": 34.72,
+   "end": 35.298
+  },
+  {
+   "w": "el",
+   "key": null,
+   "beat": "copy",
+   "start": 35.298,
+   "end": 35.49
+  },
+  {
+   "w": "truco.",
+   "key": null,
+   "beat": "copy",
+   "start": 35.49,
+   "end": 35.876
+  },
+  {
+   "w": "Pero",
+   "key": null,
+   "beat": "fail",
+   "start": 36.136,
+   "end": 36.423
+  },
+  {
+   "w": "sus",
+   "key": null,
+   "beat": "fail",
+   "start": 36.423,
+   "end": 36.653
+  },
+  {
+   "w": "balas",
+   "key": null,
+   "beat": "fail",
+   "start": 36.653,
+   "end": 36.997
+  },
+  {
+   "w": "ten\u00edan",
+   "key": null,
+   "beat": "fail",
+   "start": 36.997,
+   "end": 37.399
+  },
+  {
+   "w": "camisa",
+   "key": null,
+   "beat": "fail",
+   "start": 37.399,
+   "end": 37.801
+  },
+  {
+   "w": "de",
+   "key": null,
+   "beat": "fail",
+   "start": 37.801,
+   "end": 37.974
+  },
+  {
+   "w": "acero",
+   "key": null,
+   "beat": "fail",
+   "start": 37.974,
+   "end": 38.318
+  },
+  {
+   "w": "duro,",
+   "key": null,
+   "beat": "fail",
+   "start": 38.318,
+   "end": 38.605
+  },
+  {
+   "w": "y",
+   "key": null,
+   "beat": "fail",
+   "start": 38.745,
+   "end": 38.802
+  },
+  {
+   "w": "las",
+   "key": null,
+   "beat": "fail",
+   "start": 38.802,
+   "end": 39.03
+  },
+  {
+   "w": "cu\u00f1as",
+   "key": null,
+   "beat": "fail",
+   "start": 39.03,
+   "end": 39.372
+  },
+  {
+   "w": "no",
+   "key": null,
+   "beat": "fail",
+   "start": 39.372,
+   "end": 39.543
+  },
+  {
+   "w": "aguantaban",
+   "key": null,
+   "beat": "fail",
+   "start": 39.543,
+   "end": 40.227
+  },
+  {
+   "w": "los",
+   "key": null,
+   "beat": "fail",
+   "start": 40.227,
+   "end": 40.455
+  },
+  {
+   "w": "impactos.",
+   "key": "orange",
+   "beat": "fail",
+   "start": 40.455,
+   "end": 40.968
+  },
+  {
+   "w": "As\u00ed",
+   "key": null,
+   "beat": "flip",
+   "start": 41.228,
+   "end": 41.44
+  },
+  {
+   "w": "que",
+   "key": null,
+   "beat": "flip",
+   "start": 41.44,
+   "end": 41.6
+  },
+  {
+   "w": "los",
+   "key": null,
+   "beat": "flip",
+   "start": 41.6,
+   "end": 41.813
+  },
+  {
+   "w": "ingenieros",
+   "key": null,
+   "beat": "flip",
+   "start": 41.813,
+   "end": 42.451
+  },
+  {
+   "w": "de",
+   "key": null,
+   "beat": "flip",
+   "start": 42.451,
+   "end": 42.611
+  },
+  {
+   "w": "Fokker",
+   "key": "orange",
+   "beat": "flip",
+   "start": 42.611,
+   "end": 42.983
+  },
+  {
+   "w": "dejaron",
+   "key": null,
+   "beat": "flip",
+   "start": 42.983,
+   "end": 43.408
+  },
+  {
+   "w": "de",
+   "key": null,
+   "beat": "flip",
+   "start": 43.408,
+   "end": 43.568
+  },
+  {
+   "w": "blindar",
+   "key": null,
+   "beat": "flip",
+   "start": 43.568,
+   "end": 43.993
+  },
+  {
+   "w": "la",
+   "key": null,
+   "beat": "flip",
+   "start": 43.993,
+   "end": 44.153
+  },
+  {
+   "w": "h\u00e9lice,",
+   "key": null,
+   "beat": "flip",
+   "start": 44.153,
+   "end": 44.472
+  },
+  {
+   "w": "y",
+   "key": null,
+   "beat": "flip",
+   "start": 44.612,
+   "end": 44.671
+  },
+  {
+   "w": "sincronizaron",
+   "key": null,
+   "beat": "flip",
+   "start": 44.671,
+   "end": 45.552
+  },
+  {
+   "w": "el",
+   "key": null,
+   "beat": "flip",
+   "start": 45.552,
+   "end": 45.728
+  },
+  {
+   "w": "arma.",
+   "key": null,
+   "beat": "flip",
+   "start": 45.728,
+   "end": 46.022
+  },
+  {
+   "w": "Una",
+   "key": null,
+   "beat": "cam",
+   "start": 46.282,
+   "end": 46.492
+  },
+  {
+   "w": "leva",
+   "key": "orange",
+   "beat": "cam",
+   "start": 46.492,
+   "end": 46.755
+  },
+  {
+   "w": "en",
+   "key": null,
+   "beat": "cam",
+   "start": 46.755,
+   "end": 46.913
+  },
+  {
+   "w": "el",
+   "key": null,
+   "beat": "cam",
+   "start": 46.913,
+   "end": 47.071
+  },
+  {
+   "w": "motor",
+   "key": null,
+   "beat": "cam",
+   "start": 47.071,
+   "end": 47.387
+  },
+  {
+   "w": "gira",
+   "key": null,
+   "beat": "cam",
+   "start": 47.387,
+   "end": 47.65
+  },
+  {
+   "w": "con",
+   "key": null,
+   "beat": "cam",
+   "start": 47.65,
+   "end": 47.861
+  },
+  {
+   "w": "la",
+   "key": null,
+   "beat": "cam",
+   "start": 47.861,
+   "end": 48.019
+  },
+  {
+   "w": "h\u00e9lice,",
+   "key": null,
+   "beat": "cam",
+   "start": 48.019,
+   "end": 48.334
+  },
+  {
+   "w": "y",
+   "key": null,
+   "beat": "cam",
+   "start": 48.474,
+   "end": 48.533
+  },
+  {
+   "w": "una",
+   "key": null,
+   "beat": "cam",
+   "start": 48.533,
+   "end": 48.768
+  },
+  {
+   "w": "vez",
+   "key": null,
+   "beat": "cam",
+   "start": 48.768,
+   "end": 49.003
+  },
+  {
+   "w": "por",
+   "key": null,
+   "beat": "cam",
+   "start": 49.003,
+   "end": 49.238
+  },
+  {
+   "w": "vuelta,",
+   "key": null,
+   "beat": "cam",
+   "start": 49.238,
+   "end": 49.65
+  },
+  {
+   "w": "empuja",
+   "key": null,
+   "beat": "cam",
+   "start": 49.79,
+   "end": 50.271
+  },
+  {
+   "w": "una",
+   "key": null,
+   "beat": "cam",
+   "start": 50.271,
+   "end": 50.547
+  },
+  {
+   "w": "varilla.",
+   "key": "orange",
+   "beat": "cam",
+   "start": 50.547,
+   "end": 51.028
+  },
+  {
+   "w": "La",
+   "key": null,
+   "beat": "rod",
+   "start": 51.288,
+   "end": 51.472
+  },
+  {
+   "w": "varilla",
+   "key": null,
+   "beat": "rod",
+   "start": 51.472,
+   "end": 51.899
+  },
+  {
+   "w": "dispara",
+   "key": null,
+   "beat": "rod",
+   "start": 51.899,
+   "end": 52.387
+  },
+  {
+   "w": "un",
+   "key": null,
+   "beat": "rod",
+   "start": 52.387,
+   "end": 52.57
+  },
+  {
+   "w": "tiro,",
+   "key": null,
+   "beat": "rod",
+   "start": 52.57,
+   "end": 52.876
+  },
+  {
+   "w": "justo",
+   "key": null,
+   "beat": "rod",
+   "start": 53.016,
+   "end": 53.344
+  },
+  {
+   "w": "cuando",
+   "key": null,
+   "beat": "rod",
+   "start": 53.344,
+   "end": 53.726
+  },
+  {
+   "w": "el",
+   "key": null,
+   "beat": "rod",
+   "start": 53.726,
+   "end": 53.89
+  },
+  {
+   "w": "camino",
+   "key": null,
+   "beat": "rod",
+   "start": 53.89,
+   "end": 54.273
+  },
+  {
+   "w": "est\u00e1",
+   "key": null,
+   "beat": "rod",
+   "start": 54.273,
+   "end": 54.546
+  },
+  {
+   "w": "libre.",
+   "key": "green",
+   "beat": "rod",
+   "start": 54.546,
+   "end": 54.874
+  },
+  {
+   "w": "Las",
+   "key": null,
+   "beat": "gap",
+   "start": 55.134,
+   "end": 55.353
+  },
+  {
+   "w": "palas",
+   "key": null,
+   "beat": "gap",
+   "start": 55.353,
+   "end": 55.682
+  },
+  {
+   "w": "cruzan",
+   "key": null,
+   "beat": "gap",
+   "start": 55.682,
+   "end": 56.065
+  },
+  {
+   "w": "la",
+   "key": null,
+   "beat": "gap",
+   "start": 56.065,
+   "end": 56.229
+  },
+  {
+   "w": "l\u00ednea",
+   "key": null,
+   "beat": "gap",
+   "start": 56.229,
+   "end": 56.558
+  },
+  {
+   "w": "del",
+   "key": null,
+   "beat": "gap",
+   "start": 56.558,
+   "end": 56.777
+  },
+  {
+   "w": "arma",
+   "key": null,
+   "beat": "gap",
+   "start": 56.777,
+   "end": 57.051
+  },
+  {
+   "w": "unas",
+   "key": null,
+   "beat": "gap",
+   "start": 57.051,
+   "end": 57.325
+  },
+  {
+   "w": "40",
+   "key": null,
+   "beat": "gap",
+   "start": 57.325,
+   "end": 57.818
+  },
+  {
+   "w": "veces",
+   "key": null,
+   "beat": "gap",
+   "start": 57.818,
+   "end": 58.146
+  },
+  {
+   "w": "por",
+   "key": null,
+   "beat": "gap",
+   "start": 58.146,
+   "end": 58.365
+  },
+  {
+   "w": "segundo,",
+   "key": null,
+   "beat": "gap",
+   "start": 58.365,
+   "end": 58.803
+  },
+  {
+   "w": "y",
+   "key": null,
+   "beat": "gap",
+   "start": 58.943,
+   "end": 59.004
+  },
+  {
+   "w": "las",
+   "key": null,
+   "beat": "gap",
+   "start": 59.004,
+   "end": 59.246
+  },
+  {
+   "w": "balas",
+   "key": null,
+   "beat": "gap",
+   "start": 59.246,
+   "end": 59.61
+  },
+  {
+   "w": "pasan",
+   "key": null,
+   "beat": "gap",
+   "start": 59.61,
+   "end": 59.973
+  },
+  {
+   "w": "por",
+   "key": null,
+   "beat": "gap",
+   "start": 59.973,
+   "end": 60.215
+  },
+  {
+   "w": "los",
+   "key": null,
+   "beat": "gap",
+   "start": 60.215,
+   "end": 60.458
+  },
+  {
+   "w": "huecos.",
+   "key": "green",
+   "beat": "gap",
+   "start": 60.458,
+   "end": 60.821
+  },
+  {
+   "w": "Desde",
+   "key": null,
+   "beat": "scourge",
+   "start": 61.081,
+   "end": 61.397
+  },
+  {
+   "w": "julio",
+   "key": null,
+   "beat": "scourge",
+   "start": 61.397,
+   "end": 61.713
+  },
+  {
+   "w": "de",
+   "key": null,
+   "beat": "scourge",
+   "start": 61.713,
+   "end": 61.87
+  },
+  {
+   "w": "1915,",
+   "key": null,
+   "beat": "scourge",
+   "start": 61.87,
+   "end": 63.081
+  },
+  {
+   "w": "estos",
+   "key": null,
+   "beat": "scourge",
+   "start": 63.221,
+   "end": 63.555
+  },
+  {
+   "w": "cazas",
+   "key": null,
+   "beat": "scourge",
+   "start": 63.555,
+   "end": 63.89
+  },
+  {
+   "w": "dominaron",
+   "key": null,
+   "beat": "scourge",
+   "start": 63.89,
+   "end": 64.502
+  },
+  {
+   "w": "el",
+   "key": null,
+   "beat": "scourge",
+   "start": 64.502,
+   "end": 64.669
+  },
+  {
+   "w": "cielo,",
+   "key": null,
+   "beat": "scourge",
+   "start": 64.669,
+   "end": 65.004
+  },
+  {
+   "w": "y",
+   "key": null,
+   "beat": "scourge",
+   "start": 65.144,
+   "end": 65.203
+  },
+  {
+   "w": "esos",
+   "key": null,
+   "beat": "scourge",
+   "start": 65.203,
+   "end": 65.501
+  },
+  {
+   "w": "meses",
+   "key": null,
+   "beat": "scourge",
+   "start": 65.501,
+   "end": 65.858
+  },
+  {
+   "w": "recibieron",
+   "key": null,
+   "beat": "scourge",
+   "start": 65.858,
+   "end": 66.571
+  },
+  {
+   "w": "un",
+   "key": null,
+   "beat": "scourge",
+   "start": 66.571,
+   "end": 66.75
+  },
+  {
+   "w": "nombre:",
+   "key": null,
+   "beat": "scourge",
+   "start": 66.75,
+   "end": 67.166
+  },
+  {
+   "w": "el",
+   "key": null,
+   "beat": "scourge",
+   "start": 67.306,
+   "end": 67.508
+  },
+  {
+   "w": "Azote",
+   "key": "orange",
+   "beat": "scourge",
+   "start": 67.508,
+   "end": 67.912
+  },
+  {
+   "w": "Fokker.",
+   "key": "orange",
+   "beat": "scourge",
+   "start": 67.912,
+   "end": 68.383
+  },
+  {
+   "w": "El",
+   "key": null,
+   "beat": "kick",
+   "start": 68.643,
+   "end": 68.803
+  },
+  {
+   "w": "arma",
+   "key": null,
+   "beat": "kick",
+   "start": 68.803,
+   "end": 69.071
+  },
+  {
+   "w": "nunca",
+   "key": null,
+   "beat": "kick",
+   "start": 69.071,
+   "end": 69.392
+  },
+  {
+   "w": "se",
+   "key": null,
+   "beat": "kick",
+   "start": 69.392,
+   "end": 69.553
+  },
+  {
+   "w": "apart\u00f3",
+   "key": null,
+   "beat": "kick",
+   "start": 69.553,
+   "end": 69.981
+  },
+  {
+   "w": "del",
+   "key": null,
+   "beat": "kick",
+   "start": 69.981,
+   "end": 70.195
+  },
+  {
+   "w": "camino.",
+   "key": null,
+   "beat": "kick",
+   "start": 70.195,
+   "end": 70.57
+  },
+  {
+   "w": "Solo",
+   "key": null,
+   "beat": "kick",
+   "start": 70.71,
+   "end": 70.971
+  },
+  {
+   "w": "aprendi\u00f3",
+   "key": null,
+   "beat": "kick",
+   "start": 70.971,
+   "end": 71.494
+  },
+  {
+   "w": "a",
+   "key": null,
+   "beat": "kick",
+   "start": 71.494,
+   "end": 71.598
+  },
+  {
+   "w": "esperar.",
+   "key": "orange",
+   "beat": "kick",
+   "start": 71.598,
+   "end": 72.069
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Shim: runs Blender's "bpy" Python module like the blender executable (-b --python FILE -- args / --version).
+export EGL_PLATFORM=${EGL_PLATFORM:-surfaceless}
+DIR="$(cd "$(dirname "$0")/.." && pwd)"
+PY="$DIR/.venv/bin/python"
+if [[ " $* " == *" --version "* ]]; then exec "$PY" -c "import bpy;print('Blender',bpy.app.version_string)"; fi
+SCRIPT=""; REST=()
+while [[ $# -gt 0 ]]; do
+  case "$1" in
+    --python) SCRIPT="$2"; shift 2;;
+    --) REST=("$@"); break;;
+    *) shift;;
+  esac
+done
+exec "$PY" -c "import sys,runpy,bpy; sys.argv=['blender']+sys.argv[1:]; runpy.run_path(sys.argv[1] if False else '$SCRIPT', run_name='__main__')" "${REST[@]}"

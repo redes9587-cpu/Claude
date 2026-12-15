@@ -1,0 +1,77 @@
+[
+ {
+  "name": "pov",
+  "start": 0.0,
+  "end": 3.286
+ },
+ {
+  "name": "aim",
+  "start": 3.286,
+  "end": 10.184
+ },
+ {
+  "name": "risk",
+  "start": 10.184,
+  "end": 14.25
+ },
+ {
+  "name": "garros",
+  "start": 14.25,
+  "end": 18.554
+ },
+ {
+  "name": "bounce",
+  "start": 18.554,
+  "end": 21.808
+ },
+ {
+  "name": "kills",
+  "start": 21.808,
+  "end": 27.104
+ },
+ {
+  "name": "down",
+  "start": 27.104,
+  "end": 31.009
+ },
+ {
+  "name": "copy",
+  "start": 31.009,
+  "end": 36.016
+ },
+ {
+  "name": "fail",
+  "start": 36.016,
+  "end": 41.108
+ },
+ {
+  "name": "flip",
+  "start": 41.108,
+  "end": 46.162
+ },
+ {
+  "name": "cam",
+  "start": 46.162,
+  "end": 51.168
+ },
+ {
+  "name": "rod",
+  "start": 51.168,
+  "end": 55.014
+ },
+ {
+  "name": "gap",
+  "start": 55.014,
+  "end": 60.961
+ },
+ {
+  "name": "scourge",
+  "start": 60.961,
+  "end": 68.523
+ },
+ {
+  "name": "kick",
+  "start": 68.523,
+  "end": 72.869
+ }
+]

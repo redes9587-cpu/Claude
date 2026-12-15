@@ -1,0 +1,8 @@
+.venv/
+kit/assets/kokoro/
+kit/env.json
+__pycache__/
+stories/*/frames/
+stories/*/stills/still_*.jpg
+stories/*/voice_untightened.wav
+stories/*/render_log.txt
