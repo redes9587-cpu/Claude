@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# Shorts: archivos generados al renderizar (pesados)
+shorts/*/build/
+shorts/*/out/
+shorts/*/qa/
