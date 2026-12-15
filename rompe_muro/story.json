@@ -1,0 +1,1136 @@
+{
+ "slug": "rompe_el_muro",
+ "title": "¿QUIÉN ROMPE EL ^MURO?^",
+ "end_title": "¿CUÁL ERES ^TÚ?^",
+ "duration": 32.4,
+ "end_at": 29.6,
+ "accent": "gold",
+ "palette": "white",
+ "set": {
+  "backdrop": "brick",
+  "ground": "concrete",
+  "weather": "dust",
+  "length": 2.4,
+  "props": [
+   {
+    "type": "bulb",
+    "x": -0.12
+   },
+   {
+    "type": "bulb",
+    "x": 0.5
+   }
+  ]
+ },
+ "lanes": [
+  {
+   "name": "IRA",
+   "start": -0.04,
+   "props": [
+    {
+     "type": "brick_wall",
+     "id": "w",
+     "x": 0.92,
+     "w": 80,
+     "h": 250
+    }
+   ],
+   "events": [
+    {
+     "t": 0,
+     "do": "run",
+     "to": 0.4,
+     "dur": 2.6
+    },
+    {
+     "t": 2.9,
+     "say": "¡QUITA DE *EN MEDIO!*"
+    },
+    {
+     "t": 2.6,
+     "do": "run",
+     "to": 0.86,
+     "dur": 2.4
+    },
+    {
+     "t": 5.0,
+     "do": "punch"
+    },
+    {
+     "t": 5.2,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 5.2,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.8
+    },
+    {
+     "t": 5.2,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 5
+    },
+    {
+     "t": 5.7,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 5.7,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.8
+    },
+    {
+     "t": 5.7,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 5
+    },
+    {
+     "t": 6.2,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 6.2,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.8
+    },
+    {
+     "t": 6.2,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 5
+    },
+    {
+     "t": 6.6,
+     "do": "yell"
+    },
+    {
+     "t": 7.0,
+     "say": "¡ROMPE, *MURO ESTÚPIDO!*"
+    },
+    {
+     "t": 8.4,
+     "do": "run",
+     "to": 0.88,
+     "dur": 0.3
+    },
+    {
+     "t": 8.7,
+     "fx": "impact",
+     "x": 0.9,
+     "size": 1.3
+    },
+    {
+     "t": 8.7,
+     "do": "knocked",
+     "to": 0.8,
+     "dur": 0.4
+    },
+    {
+     "t": 8.7,
+     "shake": true,
+     "dur": 0.5
+    },
+    {
+     "t": 9.2,
+     "fx": "stars",
+     "dur": 2.6
+    },
+    {
+     "t": 9.3,
+     "do": "lie_back"
+    },
+    {
+     "t": 12.6,
+     "do": "getup"
+    },
+    {
+     "t": 13.2,
+     "do": "stomp"
+    },
+    {
+     "t": 13.6,
+     "say": "AHORA ESTOY *FURIOSO.*"
+    },
+    {
+     "t": 15.0,
+     "do": "stomp"
+    },
+    {
+     "t": 16.8,
+     "evolve": "FURIA"
+    },
+    {
+     "t": 17.9,
+     "do": "yell"
+    },
+    {
+     "t": 18.0,
+     "fx": "sparks",
+     "size": 1.2
+    },
+    {
+     "t": 18.6,
+     "do": "run",
+     "to": 0.86,
+     "dur": 0.8
+    },
+    {
+     "t": 19.4,
+     "do": "punch"
+    },
+    {
+     "t": 19.6,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 19.6,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 1.2
+    },
+    {
+     "t": 19.6,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 8
+    },
+    {
+     "t": 20.1,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 20.1,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 1.2
+    },
+    {
+     "t": 20.1,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 8
+    },
+    {
+     "t": 20.6,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 20.6,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 1.2
+    },
+    {
+     "t": 20.6,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 8
+    },
+    {
+     "t": 21.2,
+     "say": "JAJAJA. *¡MÁS!*"
+    },
+    {
+     "t": 21.4,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 21.4,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 1.2
+    },
+    {
+     "t": 21.4,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 8
+    },
+    {
+     "t": 22.2,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 22.2,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 1.2
+    },
+    {
+     "t": 22.2,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 8
+    },
+    {
+     "t": 23.0,
+     "do": "flex"
+    },
+    {
+     "t": 24.0,
+     "do": "punch"
+    },
+    {
+     "t": 24.2,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 24.2,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 1.2
+    },
+    {
+     "t": 24.2,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 8
+    },
+    {
+     "t": 25.0,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 25.0,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 1.2
+    },
+    {
+     "t": 25.0,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 8
+    },
+    {
+     "t": 26.8,
+     "prop": "w",
+     "break": true
+    },
+    {
+     "t": 26.8,
+     "fx": "dust",
+     "x": 0.92,
+     "size": 1.6
+    },
+    {
+     "t": 26.8,
+     "shake": true,
+     "dur": 0.6,
+     "amp": 9
+    },
+    {
+     "t": 26.8,
+     "do": "knocked",
+     "to": 0.82,
+     "dur": 0.4
+    },
+    {
+     "t": 27.0,
+     "fx": "poof",
+     "x": 0.84
+    },
+    {
+     "t": 27.2,
+     "fx": "stars",
+     "dur": 5
+    },
+    {
+     "t": 27.4,
+     "do": "lie_back"
+    },
+    {
+     "t": 27.8,
+     "rank": "3º"
+    },
+    {
+     "t": 28.6,
+     "dim": true
+    }
+   ],
+   "red": true
+  },
+  {
+   "name": "OBSESIÓN",
+   "start": -0.04,
+   "hat": "headband",
+   "held": "pickaxe",
+   "props": [
+    {
+     "type": "brick_wall",
+     "id": "w",
+     "x": 0.92,
+     "w": 80,
+     "h": 250
+    }
+   ],
+   "events": [
+    {
+     "t": 0,
+     "do": "run",
+     "to": 0.5,
+     "dur": 3.0
+    },
+    {
+     "t": 3.8,
+     "say": "MÁS RÁPIDO. *MÁS.*"
+    },
+    {
+     "t": 3.0,
+     "do": "run",
+     "to": 0.86,
+     "dur": 2.2
+    },
+    {
+     "t": 5.2,
+     "do": "dig"
+    },
+    {
+     "t": 5.6,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 5.6,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.6
+    },
+    {
+     "t": 5.6,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 3
+    },
+    {
+     "t": 5.6,
+     "fx": "chips",
+     "x": 0.89
+    },
+    {
+     "t": 6.4,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 6.4,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.6
+    },
+    {
+     "t": 6.4,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 3
+    },
+    {
+     "t": 6.4,
+     "fx": "chips",
+     "x": 0.89
+    },
+    {
+     "t": 7.2,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 7.2,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.6
+    },
+    {
+     "t": 7.2,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 3
+    },
+    {
+     "t": 8.0,
+     "fx": "sweat",
+     "dur": 3
+    },
+    {
+     "t": 8.0,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 8.0,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.6
+    },
+    {
+     "t": 8.0,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 3
+    },
+    {
+     "t": 10.1,
+     "say": "OTRA. *OTRA.*"
+    },
+    {
+     "t": 9.6,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 9.6,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.6
+    },
+    {
+     "t": 9.6,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 3
+    },
+    {
+     "t": 10.6,
+     "do": "stumble"
+    },
+    {
+     "t": 11.4,
+     "do": "fall"
+    },
+    {
+     "t": 11.4,
+     "fx": "dust"
+    },
+    {
+     "t": 11.8,
+     "do": "lie"
+    },
+    {
+     "t": 11.8,
+     "fx": "stars",
+     "dur": 1.4
+    },
+    {
+     "t": 13.2,
+     "do": "crawl",
+     "to": 0.85,
+     "dur": 1.0
+    },
+    {
+     "t": 14.2,
+     "do": "getup"
+    },
+    {
+     "t": 14.8,
+     "say": "NO VOY A *PARAR.*"
+    },
+    {
+     "t": 15.4,
+     "glow": true
+    },
+    {
+     "t": 15.6,
+     "do": "dig"
+    },
+    {
+     "t": 16.2,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 16.2,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.7
+    },
+    {
+     "t": 16.2,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 4
+    },
+    {
+     "t": 16.2,
+     "fx": "chips",
+     "x": 0.89
+    },
+    {
+     "t": 17.0,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 17.0,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.7
+    },
+    {
+     "t": 17.0,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 4
+    },
+    {
+     "t": 17.8,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 17.8,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.7
+    },
+    {
+     "t": 17.8,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 4
+    },
+    {
+     "t": 17.8,
+     "fx": "chips",
+     "x": 0.89
+    },
+    {
+     "t": 19.4,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 19.4,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.7
+    },
+    {
+     "t": 19.4,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 4
+    },
+    {
+     "t": 20.2,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 20.2,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.7
+    },
+    {
+     "t": 20.2,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 4
+    },
+    {
+     "t": 20.2,
+     "fx": "chips",
+     "x": 0.89
+    },
+    {
+     "t": 21.0,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 21.0,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.7
+    },
+    {
+     "t": 21.0,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 4
+    },
+    {
+     "t": 23.0,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 23.0,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.7
+    },
+    {
+     "t": 23.0,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 4
+    },
+    {
+     "t": 23.8,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 23.8,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.7
+    },
+    {
+     "t": 23.8,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 4
+    },
+    {
+     "t": 24.6,
+     "say": "*CASI...*"
+    },
+    {
+     "t": 25.2,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 25.2,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.7
+    },
+    {
+     "t": 25.2,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 4
+    },
+    {
+     "t": 26.0,
+     "prop": "w",
+     "break": true
+    },
+    {
+     "t": 26.0,
+     "fx": "dust",
+     "x": 0.92,
+     "size": 1.6
+    },
+    {
+     "t": 26.0,
+     "shake": true,
+     "dur": 0.6,
+     "amp": 9
+    },
+    {
+     "t": 26.0,
+     "do": "kneel"
+    },
+    {
+     "t": 26.0,
+     "glow": false
+    },
+    {
+     "t": 26.2,
+     "rank": "2º"
+    },
+    {
+     "t": 27.4,
+     "dim": true
+    }
+   ],
+   "red": true
+  },
+  {
+   "name": "DISCIPLINA",
+   "start": -0.04,
+   "hat": "helmet",
+   "held": "hammer",
+   "props": [
+    {
+     "type": "brick_wall",
+     "id": "w",
+     "x": 0.92,
+     "w": 80,
+     "h": 250
+    }
+   ],
+   "events": [
+    {
+     "t": 0,
+     "do": "walk",
+     "to": 0.3,
+     "dur": 3.4
+    },
+    {
+     "t": 1.9,
+     "say": "UN GOLPE CADA VEZ."
+    },
+    {
+     "t": 3.4,
+     "do": "walk",
+     "to": 0.86,
+     "dur": 3.6
+    },
+    {
+     "t": 7.0,
+     "do": "dig"
+    },
+    {
+     "t": 7.4,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 7.4,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.6
+    },
+    {
+     "t": 7.4,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 3
+    },
+    {
+     "t": 8.6,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 8.6,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.6
+    },
+    {
+     "t": 8.6,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 3
+    },
+    {
+     "t": 9.8,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 9.8,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.6
+    },
+    {
+     "t": 9.8,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 3
+    },
+    {
+     "t": 11.0,
+     "do": "idle"
+    },
+    {
+     "t": 11.4,
+     "say": "RESPIRA. LUEGO ^GOLPEA.^"
+    },
+    {
+     "t": 12.4,
+     "do": "dig"
+    },
+    {
+     "t": 12.8,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 12.8,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.6
+    },
+    {
+     "t": 12.8,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 3
+    },
+    {
+     "t": 14.0,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 14.0,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.6
+    },
+    {
+     "t": 14.0,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 3
+    },
+    {
+     "t": 15.2,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 15.2,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.6
+    },
+    {
+     "t": 15.2,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 3
+    },
+    {
+     "t": 16.4,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 16.4,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.6
+    },
+    {
+     "t": 16.4,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 3
+    },
+    {
+     "t": 17.4,
+     "do": "idle"
+    },
+    {
+     "t": 18.4,
+     "do": "dig"
+    },
+    {
+     "t": 19.0,
+     "say": "MISMO GOLPE. *CADA DÍA.*"
+    },
+    {
+     "t": 19.2,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 19.2,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.6
+    },
+    {
+     "t": 19.2,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 3
+    },
+    {
+     "t": 20.4,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 20.4,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.6
+    },
+    {
+     "t": 20.4,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 3
+    },
+    {
+     "t": 21.6,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 21.6,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.6
+    },
+    {
+     "t": 21.6,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 3
+    },
+    {
+     "t": 22.8,
+     "prop": "w",
+     "break": true
+    },
+    {
+     "t": 22.8,
+     "fx": "dust",
+     "x": 0.92,
+     "size": 1.6
+    },
+    {
+     "t": 22.8,
+     "shake": true,
+     "dur": 0.6,
+     "amp": 9
+    },
+    {
+     "t": 23.6,
+     "do": "walk",
+     "to": 1.02,
+     "dur": 1.0
+    },
+    {
+     "t": 24.6,
+     "do": "celebrate"
+    },
+    {
+     "t": 24.6,
+     "rank": "1º"
+    },
+    {
+     "t": 24.6,
+     "fx": "flash",
+     "x": 1.02
+    },
+    {
+     "t": 24.8,
+     "fx": "rays",
+     "x": 1.02
+    },
+    {
+     "t": 27.6,
+     "say": "GOLPE A GOLPE. ^HECHO.^"
+    }
+   ],
+   "red": false
+  },
+  {
+   "name": "MOTIVACIÓN",
+   "start": -0.04,
+   "props": [
+    {
+     "type": "brick_wall",
+     "id": "w",
+     "x": 0.92,
+     "w": 80,
+     "h": 250
+    }
+   ],
+   "events": [
+    {
+     "t": 0,
+     "do": "run",
+     "to": 0.55,
+     "dur": 2.2
+    },
+    {
+     "t": 0.6,
+     "say": "FÁCIL. ¡LO ^TENGO!^"
+    },
+    {
+     "t": 2.2,
+     "do": "run",
+     "to": 0.86,
+     "dur": 1.6
+    },
+    {
+     "t": 3.8,
+     "do": "punch"
+    },
+    {
+     "t": 4.0,
+     "prop": "w",
+     "hit": true
+    },
+    {
+     "t": 4.0,
+     "fx": "impact",
+     "x": 0.89,
+     "size": 0.8
+    },
+    {
+     "t": 4.0,
+     "shake": true,
+     "dur": 0.3,
+     "amp": 5
+    },
+    {
+     "t": 4.4,
+     "do": "idle"
+    },
+    {
+     "t": 4.5,
+     "fx": "exclaim"
+    },
+    {
+     "t": 4.9,
+     "do": "shiver"
+    },
+    {
+     "t": 5.2,
+     "say": "AY. *DEMASIADO DURO...*"
+    },
+    {
+     "t": 6.8,
+     "do": "look"
+    },
+    {
+     "t": 7.6,
+     "do": "walk_back",
+     "to": 0.8,
+     "dur": 0.8
+    },
+    {
+     "t": 8.4,
+     "do": "sit"
+    },
+    {
+     "t": 8.4,
+     "held": "phone"
+    },
+    {
+     "t": 9.0,
+     "say": "LO INTENTO *MAÑANA.*"
+    },
+    {
+     "t": 10.2,
+     "grey": 0.6
+    },
+    {
+     "t": 12.0,
+     "fx": "zzz",
+     "dur": 17
+    }
+   ],
+   "red": false
+  }
+ ]
+}
