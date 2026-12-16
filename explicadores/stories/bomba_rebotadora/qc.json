@@ -1,0 +1,15 @@
+{
+ "video": "/home/user/Claude/explicadores/stories/bomba_rebotadora/final.mp4",
+ "duration": 70.33,
+ "width": 1080,
+ "height": 1920,
+ "fps": 30.0,
+ "audio": true,
+ "black": [],
+ "freezes": [],
+ "lufs": -16.6,
+ "peak_db": -1.5,
+ "fails": [],
+ "warnings": [],
+ "sheet": "/home/user/Claude/explicadores/stories/bomba_rebotadora/qc_sheet.jpg"
+}
