@@ -45,3 +45,14 @@ Cómo un hoyo en tu jardín se convierte en un aljibe 🌧️ ¿Eres de los que 
 | 1 mm de lluvia sobre 1 m² = 1 litro; 10 mm sobre 100 m² = 1000 L antes de pérdidas, por eso dice "casi" | segura (aritmética) | 1 mm × 1 m² = 0,001 m³ = 1 L |
 | Nombres de las piezas en español | "rebosadero" y "desviador de primeras lluvias" son de uso común; "tranquilizador de entrada" y "aspiración flotante" son los nombres que usan los fabricantes en España | revisar con un vendedor local si el canal se orienta a un solo país |
 | No es agua potable sin tratar | segura | **No se dice en la voz:** el guion solo habla de regar. Pon "No apta para beber sin tratar" en la descripción si alguien pregunta. |
+
+## Cómo renderizarlo en tu PC (escena ya escrita y probada)
+Necesitas la carpeta del kit ya preparada (pasos 1.1 a 1.5 de `whatif-3d-studio-es/whatif_guide_es.md`). Luego:
+1. Copia `script.json` y `scene.py` de esta carpeta a `story/` dentro de la carpeta del kit.
+2. `PY kit/voice.py story`: voz Kokoro `em_alex` y los tiempos reales de cada palabra (~73 s). La escena sigue a las palabras sola.
+3. `BLENDER -b --factory-startup --python kit/build.py -- story --stills 0.5,11.5,21,33,46,57.5,66`: mira los fotogramas antes del render largo.
+4. `BLENDER -b --factory-startup --python kit/build.py -- story --final`: ~2.200 fotogramas, 1-1,5 h en una RTX 3070.
+5. `PY kit/sound.py story`, `PY kit/finish.py story` y `PY kit/check.py story`: debe decir PASS.
+6. Publica `story/final.mp4` (y `final_x78.mp4` en X) con el texto de arriba.
+
+O abre Claude Code en esa carpeta y dile: *"Renderiza story/ con la escena que ya está, siguiendo los pasos 4, 6 y 7 de CLAUDE.md."*
