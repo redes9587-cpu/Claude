@@ -1,0 +1,26 @@
+{
+ "slug": "piedras_rinones",
+ "lang": "es-419",
+ "series": "Así se forma · Episodio 2",
+ "title": ["Tus riñones", "pueden fabricar piedras"],
+ "voice": "em_alex", "speed": 1.0, "gap": 0.36, "max_pause": 0.34, "tail": 0.8,
+ "lines": [
+  {"say": "Tus riñones | pueden fabricar piedras. | Así es como pasa.", "pause": 0.1},
+  {"say": "Tus riñones filtran | tu sangre | y hacen la orina."},
+  {"say": "Si tomas poca agua, | la orina | se concentra."},
+  {"say": "Y minerales | como el calcio | y el oxalato | se juntan en cristales."},
+  {"say": "Cristal sobre cristal | van creciendo: | de grano de arena | a chícharo."},
+  {"say": "Cuando una baja | por el tubo | hacia la vejiga, | puede doler muchísimo."},
+  {"say": "Dolor fuerte | en el costado | o sangre | en la orina: | ve al médico.", "pause": 0.2},
+  {"say": "La buena noticia: | lo más importante | es gratis: | el agua."},
+  {"say": "En un estudio | de cinco años, | quienes tomaban | dos litros de agua | al día",
+   "show": "En un estudio | de 5 años, | quienes tomaban | 2 litros de agua | al día"},
+  {"say": "tuvieron menos | de la mitad | de recaídas."},
+  {"say": "Pero ojo, | un dato al revés: | no dejes el calcio."},
+  {"say": "El calcio | de la comida | atrapa al oxalato | en tu intestino, | antes de llegar | al riñón."},
+  {"say": "En otro estudio, | comer calcio normal, | con menos sal | y menos carne, | tuvo casi la mitad | de recaídas | que quitar el calcio."},
+  {"say": "¿Y la chanca piedra? | En estudios pequeños | parece ayudar, | pero aún falta prueba."},
+  {"say": "Úsala con tu médico, | no en lugar | de él.", "pause": 0.2},
+  {"say": "Las piedras se forman | gota a gota. | Se previenen igual: | vaso a vaso."}
+ ]
+}

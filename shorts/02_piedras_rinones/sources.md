@@ -1,0 +1,24 @@
+# Fuentes: piedras_rinones (Así se forma · Episodio 2)
+
+Cada dato de la voz, los subtítulos o la imagen, dónde se usa y la página de donde salió. Todas leídas el 16-12-2026.
+
+| Dato | Dónde se usa | Fuente (leída el 16-12-2026) |
+|---|---|---|
+| Las piedras se forman en los riñones cuando ciertos minerales están altos en la orina; van del tamaño de un grano de arena al de un chícharo (guisante) | Líneas 1, 4, 5 | [NIDDK, Definition & Facts for Kidney Stones](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/definition-facts) |
+| Las más comunes son de calcio, sobre todo de oxalato de calcio | Línea 4 ("como el calcio y el oxalato") | [NIDDK, Definition & Facts](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/definition-facts) |
+| Los riñones filtran la sangre y producen la orina; poca agua concentra la orina y favorece los cristales | Líneas 2-3 | [NIDDK, Kidney Stones](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones); [NIDDK, Eating, Diet & Nutrition](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition) |
+| El dolor fuerte aparece cuando la piedra baja por el uréter (el "tubo" hacia la vejiga); dolor intenso en la espalda, el costado o la ingle, o sangre en la orina, son motivos para buscar atención médica | Líneas 6-7 | [NIDDK, Kidney Stones (síntomas y cuándo ver al médico)](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones) |
+| Tomar suficiente líquido, sobre todo agua, es lo más importante para prevenir piedras | Línea 8 | [NIDDK, Eating, Diet & Nutrition for Kidney Stones](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition) |
+| Ensayo de 5 años con 199 personas que ya habían tenido piedras de calcio: con ≥2 L de agua al día volvieron a tener piedras 12 de 99; con cuidado habitual, 27 de 100 (menos de la mitad) | Líneas 9-10 | Borghi et al., *J Urol* 1996;155:839-43; reseña en [PMC10838424](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10838424/) |
+| El calcio de la comida no aumenta el riesgo de piedras de oxalato de calcio; comer muy poco calcio puede subirlo, porque el calcio se une al oxalato en el estómago e intestino antes de llegar al riñón | Líneas 11-12 | [NIDDK, Eating, Diet & Nutrition](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition); [National Kidney Foundation, Kidney Stones Diet and Prevention](https://www.kidney.org/kidney-topics/kidney-stones-diet-and-prevention) |
+| Ensayo de 5 años con 120 hombres con piedras de oxalato de calcio y calcio alto en la orina: dieta con calcio normal, menos sal y menos proteína animal tuvo 20 % de recaídas frente a 38 % con dieta baja en calcio (riesgo relativo 0.49, "casi la mitad") | Línea 13 | Borghi et al., *NEJM* 2002 ([PubMed 11784873](https://pubmed.ncbi.nlm.nih.gov/11784873/)) |
+| Chanca piedra (*Phyllanthus niruri*): en laboratorio y animales frena la unión de cristales; en personas hay estudios pequeños (menos calcio en la orina en un subgrupo; en un ensayo de 150 pacientes, más personas sin restos después de litotricia). Las reseñas piden ensayos más grandes y largos | Línea 14 ("en estudios pequeños parece ayudar, pero aún falta prueba") | Reseña, *Int Braz J Urol* 2010 ([PubMed 21176271](https://pubmed.ncbi.nlm.nih.gov/21176271/)); ensayo tras litotricia ([PubMed 16890682](https://pubmed.ncbi.nlm.nih.gov/16890682/)); calcio urinario ([PubMed 15221244](https://pubmed.ncbi.nlm.nih.gov/15221244/)) |
+
+## Fuera del video
+- **"1 de cada 10 personas tendrá una piedra":** NIDDK da 11 % de los hombres y 6 % de las mujeres en EE. UU.; otras fuentes dan cifras distintas y no tengo una cifra confiable para Latinoamérica. Se queda fuera.
+- **"La mitad vuelve a tener otra en 5 años":** las cifras varían mucho según el estudio (de 20 % a 50 % a 5 años). Mejor usar la comparación del ensayo del agua, que es concreta.
+- **Limón / limonada:** su citrato frena los cristales y la limonada sube el citrato en algunas personas, pero los estudios son pequeños y se contradicen, y ninguno muestra menos piedras. Buen candidato para el bloque "Plantas que ayudan".
+- **Cuántos litros exactos:** las guías de EE. UU. y Europa hablan de orinar 2.5 L o más al día, lo que depende del calor y la persona. El video dice el dato del estudio (2 L de agua al día) y no da una receta.
+- **Dejar la espinaca, las nueces, etc. (oxalato):** solo aplica a algunas personas, según sus análisis; lo decide su médico. Muy detallado para 60 s.
+- **"Es el dolor más fuerte, como un parto":** comparación muy repetida pero sin una fuente sólida; el video dice "puede doler muchísimo".
+- **Que el ensayo del calcio fue solo en hombres con calcio alto en la orina:** está en esta tabla; el video dice "en otro estudio" sin generalizar una cifra a todos.

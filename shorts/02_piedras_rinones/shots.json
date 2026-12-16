@@ -1,0 +1,61 @@
+{
+ "slug": "piedras_rinones",
+ "music": {
+  "gain": 1.0,
+  "bpm": 84,
+  "root": 146.83,
+  "mood": "wonder"
+ },
+ "cover": 0,
+ "shots": [
+  {
+   "fn": "S_title",
+   "at": 0,
+   "what": "the title card",
+   "beats": {
+    "title": [
+     0.05,
+     "pop",
+     0.35
+    ],
+    "t2": [
+     0.6,
+     "pop",
+     0.3
+    ]
+   }
+  },
+  {
+   "fn": "S_inset",
+   "at": 2,
+   "transition": "zoom",
+   "focus": [
+    540,
+    820
+   ],
+   "what": "a magnifier",
+   "beats": {
+    "inset": [
+     0.05,
+     "pop",
+     0.3
+    ],
+    "label": 0.8
+   }
+  },
+  {
+   "fn": "S_compare",
+   "at": 3,
+   "transition": "slide",
+   "what": "a comparison",
+   "beats": {
+    "tip": [
+     0.3,
+     "thud",
+     0.5
+    ],
+    "num": 0.9
+   }
+  }
+ ]
+}
