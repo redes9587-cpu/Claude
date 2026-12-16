@@ -36,7 +36,7 @@ def build(W, T):
                  extra=dict(pile=(-4.2, 2.2), pile_size=1.0, clods=26, start=0.5, arc=1.3))
     down = W.pipe("downpipe", [(DP[0], DP[1], 6.05), (DP[0], DP[1], 0.35), (DP[0], DP[1] - 0.25, 0.1)], 0.055, pvc_grey)
     feed0 = W.pipe("feed_first", [(DP[0], DP[1] - 0.25, 0.1), (2.2, 2.0, 0.09), (1.5, 1.2, 0.3)], 0.055, pvc_grey, t0=1.3, t1=1.9)
-    W.flow("pour_first", [(1.5, 1.2, 0.3), (1.35, 1.2, 0.05), (1.2, 1.2, -1.6)], 1.9, s("leak") + 0.8, n=12, size=0.035)
+    W.flow("pour_first", [(1.5, 1.2, 0.3), (1.35, 1.2, 0.05), (1.2, 1.2, -1.6)], 1.9, s("leak") + 0.8, n=22, size=0.026)
     pond, _ = W.liquid("pit_water", PROF, SY, W.M("water"),
                        [(1.9, -SZ - 0.05), (3.6, -0.7), (s("leak") + 0.5, -0.7), (s("leak") + 2.8, -SZ - 0.05)])
     W.sfx("pour", 1.9, 0.4, dur=2.0)
@@ -73,7 +73,7 @@ def build(W, T):
                     0.055, pvc_grey, t0=t_c + 0.3, t1=t_c + 0.7)
     col_in = W.cyl("inlet_collar", 0.085, 0.1, (INLET[0], INLET[1], TOP - 0.06), pvc_grey)
     W.appear(col_in, t_c + 0.6, "pop", 0.3)
-    W.flow("pour_tank", [(INLET[0], INLET[1], TOP - 0.25), (INLET[0], INLET[1], FLOOR + 0.1)], t_c + 0.7, wd("calm", "despacio"), n=12, size=0.03)
+    W.flow("pour_tank", [(INLET[0], INLET[1], TOP - 0.25), (INLET[0], INLET[1], FLOOR + 0.1)], t_c + 0.7, wd("calm", "despacio"), n=22, size=0.022)
     W.sfx("thud", t_tank + 0.3, 0.6); W.sfx("pour", t_c + 0.7, 0.3, dur=2.5)
     shots += [W.view("high", F, s("tank"), t_c - 0.2, push=0.15, slide=0.4),
               W.view("wide", F, t_c - 0.2, e("tank") + 0.05, push=0.12, slide=-0.5)]
@@ -170,7 +170,7 @@ def build(W, T):
     stones = W.gravel("soakaway_gravel", ((-4.05, -2.65), (0.0, 1.1), (-1.77, -0.36)), t=wd("over", "grava") - 0.3)
     cap_soil = W.box("soakaway_cap", (1.42, 1.1, 0.32), (-3.35, 0.55, -0.33), "soil")
     cap_turf = W.box("soakaway_turf", (1.42, 1.1, 0.012), (-3.35, 0.55, -0.012), "grass")
-    for o in (cap_soil, cap_turf): W.appear(o, wd("over", "grava") + 0.3, "drop", 0.4, dist=1.0)
+    for o in (cap_soil, cap_turf): W.appear(o, wd("over", "grava") + 0.3, "grow_z", 0.4)
     over_pipe = W.pipe("overflow", [(-SX / 2 + 0.05, 0.02, STORM + 0.02), (-2.2, 0.02, STORM - 0.05), (-2.75, 0.02, STORM - 0.18)], 0.055, pvc_grey,
                        t0=t_o + 0.6, t1=t_o + 1.2)
     col_o = W.cyl("overflow_collar", 0.085, 0.12, (-SX / 2 - 0.02, 0.02, STORM + 0.02), pvc_grey, axis="X", origin="center")
@@ -209,7 +209,7 @@ def build(W, T):
     for o in [tote, totew] + cage: W.vanish(o, s("end") + 0.2, "pop", 0.4)
     shots += [W.view("high", (3.6, 2.6, 0.0), s("liters"), wd("liters", "litro") + 0.6, push=0.15, slide=0.3),
               W.view("right", (3.4, 2.4, 0.3), wd("liters", "litro") + 0.6, t_m - 0.6, push=0.12, slide=-0.4),
-              W.view("wide", (2.6, 1.6, 0.0), t_m - 0.6, e("liters") + 0.05, push=0.15, slide=0.4)]
+              W.view("close", (3.6, 2.2, 0.75), t_m - 0.6, e("liters") + 0.05, push=0.12, slide=0.4)]
 
     # ---- end: a hose from the pump waters the vegetable bed ------------------------------------------------------------------------
     bed = W.box("veg_bed", (2.2, 1.4, 0.32), (-4.6, 4.2, 0.0), "wood", bevel=0.02)
