@@ -1,61 +1,46 @@
 {
  "slug": "piedras_rinones",
- "music": {
-  "gain": 1.0,
-  "bpm": 84,
-  "root": 146.83,
-  "mood": "wonder"
- },
- "cover": 0,
+ "music": {"gain": 1.0, "bpm": 84, "root": 138.59, "mood": "wonder"},
+ "cover": "3.0s",
  "shots": [
-  {
-   "fn": "S_title",
-   "at": 0,
-   "what": "the title card",
-   "beats": {
-    "title": [
-     0.05,
-     "pop",
-     0.35
-    ],
-    "t2": [
-     0.6,
-     "pop",
-     0.3
-    ]
-   }
-  },
-  {
-   "fn": "S_inset",
-   "at": 2,
-   "transition": "zoom",
-   "focus": [
-    540,
-    820
-   ],
-   "what": "a magnifier",
-   "beats": {
-    "inset": [
-     0.05,
-     "pop",
-     0.3
-    ],
-    "label": 0.8
-   }
-  },
-  {
-   "fn": "S_compare",
-   "at": 3,
-   "transition": "slide",
-   "what": "a comparison",
-   "beats": {
-    "tip": [
-     0.3,
-     "thud",
-     0.5
-    ],
-    "num": 0.9
-   }
-  }
+  {"fn": "S_title", "at": 0, "what": "portada: un riñón con cara; tres piedritas saltan de él; el título en 2 líneas",
+   "beats": {"title": [0.05, "pop", 0.35], "t2": ["fabricar", "pop", 0.3], "stones": ["piedras", "bloop", 0.35], "look": ["pasa", "swish", 0.25]},
+   "sfx": [["shimmer", 0.06, 0.25]]},
+  {"fn": "S_filter", "at": 3, "transition": "zoom", "focus": [540, 900], "what": "el riñón filtra: la sangre entra por un tubo y salen gotas amarillas de orina",
+   "beats": {"blood": ["sangre", "pop", 0.3], "urine": ["orina", "bloop", 0.35]}, "amb": {"kind": "bubbles", "level": 0.3}},
+  {"fn": "S_dry", "at": 6, "transition": "slide", "what": "tú bajo el sol con un vaso que se vacía; al lado un frasco de orina que se oscurece",
+   "beats": {"glass": ["agua", "swish", 0.3], "vial": ["orina#2", "pop", 0.3], "dark": ["concentra", "thud", 0.45]}},
+  {"fn": "S_minerals", "at": 9, "transition": "zoom", "focus": [780, 1250], "what": "una lupa dentro de la orina: bolitas de calcio y estrellitas de oxalato que se juntan",
+   "beats": {"ca": ["calcio", "pop", 0.3], "ox": ["oxalato", "pop", 0.3], "join": ["juntan", "click", 0.45]}, "amb": {"kind": "bubbles", "level": 0.3}},
+  {"fn": "S_grow", "at": 13, "transition": "cut", "what": "el cristal crece capa sobre capa hasta ser una piedrita con cara",
+   "beats": {"c1": ["cristal#2", "pop", 0.3], "grow": ["creciendo", "riser", 0.25]}},
+  {"fn": "S_size", "at": 15, "transition": "slide", "what": "un grano de arena bajo una lupa; luego un chícharo junto a una piedra del mismo tamaño",
+   "beats": {"sand": ["arena", "pop", 0.3], "pea": ["chicharo", "pop", 0.35]}},
+  {"fn": "S_ureter", "at": 17, "transition": "zoom", "focus": [540, 700], "what": "riñón, tubo y vejiga; la piedra baja por el tubo y todo tiembla de dolor",
+   "beats": {"go": ["baja", "swish", 0.3], "tube": ["tubo", "pop", 0.25], "bladder": ["vejiga", "pop", 0.3], "pain": ["muchisimo", "thud", 0.55]}},
+  {"fn": "S_pain", "at": 21, "transition": "cut", "what": "tú con la mano en el costado y rayos de dolor; una gota de sangre y un frasco; llega tu médico",
+   "beats": {"pain": ["dolor", "thud", 0.4], "side": ["costado", "pop", 0.3], "blood": ["sangre#2", "pop", 0.3], "urine": ["orina#3", "pop", 0.3], "doc": ["medico", "ding", 0.35]}},
+  {"fn": "S_good", "at": 26, "transition": "iris", "focus": [540, 1000], "what": "rayos de luz; un vaso con cara se llena de agua; etiqueta GRATIS",
+   "beats": {"news": ["noticia", "shimmer", 0.3], "imp": ["importante", "pop", 0.3], "free": ["gratis", "ding", 0.4], "water": ["agua#2", "bloop", 0.35]}},
+  {"fn": "S_study", "at": 30, "transition": "slide", "what": "un estudio: calendario de 5 años, un grupo de personas, botellas de 2 litros, AL DÍA",
+   "beats": {"board": ["estudio", "pop", 0.3], "years": ["cinco", "pop", 0.3], "group": ["tomaban", "pop", 0.3], "bottles": ["litros", "bloop", 0.3], "day": ["dia", "tick", 0.3]}},
+  {"fn": "S_result", "at": 35, "transition": "zoom", "focus": [540, 900], "what": "dos barras de recaídas: sin cambios 27 de 100, con agua 12 de 99; MENOS DE LA MITAD",
+   "beats": {"fall": ["menos", "whoosh", 0.3], "tag": ["mitad", "thud", 0.5], "rec": ["recaidas", "pop", 0.3]}},
+  {"fn": "S_twist", "at": 38, "transition": "whip", "what": "¡OJO! y una flecha que da la vuelta; un vaso de leche y un queso; NO DEJES EL CALCIO",
+   "beats": {"ojo": ["ojo", "boing", 0.4], "flip": ["reves", "swish", 0.3], "milk": ["dejes", "pop", 0.3], "tag": ["calcio#2", "thud", 0.45]}},
+  {"fn": "S_gut", "at": 41, "transition": "zoom", "focus": [540, 900], "what": "dentro del intestino: el calcio de la comida atrapa al oxalato y se abrazan en parejas",
+   "beats": {"food": ["comida", "pop", 0.3], "grab": ["atrapa", "click", 0.4], "gut": ["intestino", "pop", 0.3]}, "amb": {"kind": "bubbles", "level": 0.25}},
+  {"fn": "S_safe", "at": 45, "transition": "slide", "what": "las parejas se van por otro camino; el riñón, limpio y feliz, recibe un check",
+   "beats": {"exit": ["llegar", "swish", 0.3], "kid": ["rinon", "ding", 0.35]}},
+  {"fn": "S_diet", "at": 47, "transition": "slide", "what": "otro estudio: leche y queso (calcio normal), un salero que baja, un bistec más chico",
+   "beats": {"board": ["estudio#2", "pop", 0.3], "milk": ["normal", "pop", 0.3], "salt": ["sal", "pop", 0.3], "meat": ["carne", "pop", 0.3]}},
+  {"fn": "S_result2", "at": 51, "transition": "zoom", "focus": [540, 900], "what": "dos barras: quitar el calcio 38 %, calcio normal 20 %; CASI LA MITAD",
+   "beats": {"fall": ["tuvo", "whoosh", 0.3], "tag": ["mitad#2", "thud", 0.5], "rec": ["recaidas#2", "pop", 0.3], "x": ["quitar", "pop", 0.3]}},
+  {"fn": "S_plant", "at": 54, "transition": "iris", "focus": [540, 1000], "what": "la chanca piedra crece; estudios pequeños, un check chico, una lupa con ?: FALTA PRUEBA",
+   "beats": {"plant": ["chanca", "sparkle", 0.3], "small": ["pequenos", "pop", 0.3], "help": ["ayudar", "ding", 0.3], "proof": ["prueba", "thud", 0.45]}, "amb": {"kind": "wind", "level": 0.2}},
+  {"fn": "S_together", "at": 58, "transition": "slide", "what": "tú con la plantita junto a tu médico; un cambio tachado: no en lugar de él; un check",
+   "beats": {"doc": ["medico#2", "pop", 0.3], "no": ["lugar", "thud", 0.4], "ok": ["59.17s", "ding", 0.35]}},
+  {"fn": "S_end", "at": 61, "transition": "iris", "focus": [540, 900], "what": "cierre: una piedra crece gota a gota; vasos de agua aparecen uno a uno; el riñón feliz",
+   "beats": {"form": ["forman", "pop", 0.3], "drip": ["gota", "bloop", 0.3], "prev": ["previenen", "pop", 0.3], "glass": ["vaso", "pop", 0.35], "glass2": ["vaso#2", "pop", 0.35]}}
  ]
 }
