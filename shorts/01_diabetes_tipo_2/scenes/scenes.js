@@ -262,7 +262,7 @@ function S_lock(t, T, sh) {
     const R = F.rng(21);
     for (let i = 0; i < 14; i++) { const a = R() * 6.28, d = 60 + 90 * R(); out.push(F.at(540 + Math.cos(a) * d, 860 + Math.sin(a) * d * 1.2, gk * (0.7 + 0.7 * R()), 0, F.blob(F.P.circle(0, 0, 30), "#f2d14a", { k: 8, h: 3, dark: "#c9a52a" }))); }
     out.push(key(140 + wig, 880, 0.95, wig * 0.6, { mood: jam ? "worried" : "smile", sweat: jam, t }));
-    out.push(F.tag("Resistencia a la insulina", 540, 1330, { p: F.pop(t, B(sh, "jam") + 0.35), size: 46 }));
+    out.push(F.tag("Resistencia a la insulina", 540, 400, { p: F.pop(t, B(sh, "jam") + 0.35), size: 46 }));
     return out;
   }, null, CELL);
 }
@@ -358,7 +358,7 @@ function S_world(t, T, sh) {
       out.push(mini(x, y + F.bob(t, 3, 0.7, i), 0.42, cols[Math.floor(R() * cols.length)], { skin: [C.skin, C.skin2, C.skin3][i % 3] }));
     }
     out.push(F.counter(Math.round(589 * k), 540, 470, { p: F.pop(t, B(sh, "count")), size: 96, unit: "millones", border: C.magenta }));
-    out.push(F.pill("ADULTOS CON DIABETES", 540, 1440 - 40, { p: F.pop(t, B(sh, "adults")), bg: C.magenta, size: 40 }));
+    out.push(F.pill("ADULTOS CON DIABETES", 540, 610, { p: F.pop(t, B(sh, "adults")), bg: C.magenta, size: 40 }));
     return out;
   }, null, VIOLET);
 }
@@ -494,7 +494,9 @@ function S_remission(t, T, sh) {
     for (let i = 0; i < 10; i++) {
       const row = Math.floor(i / 5), col = i % 5, x = 120 + col * 150, y = 880 + row * 300, ok = i % 2 === 0;
       const sx = ok ? 1 - 0.18 * sl : 1;
-      out.push(F.g(mini(0, 0, 0.8, ok ? C.green : "#8f86c9"), { transform: `translate(${x} ${(y + F.bob(t, 3, 0.7, i)).toFixed(1)}) scale(${sx.toFixed(3)} 1)` }));
+      const ip = F.pop(t, 0.5 + i * 0.13, 0.4);
+      if (ip <= 0) continue;
+      out.push(F.g(mini(0, 0, 0.8 * ip, ok ? C.green : "#8f86c9"), { transform: `translate(${x} ${(y + F.bob(t, 10, 0.9, i)).toFixed(1)}) scale(${sx.toFixed(3)} 1)` }));
       if (ok) out.push(check(x + 44, y - 150, 30, F.prog(t, h0 + (i / 2) * 0.12, 0.3)));
     }
     const dp = F.pop(t, B(sh, "doc"), 0.45);
