@@ -26,7 +26,7 @@ const SUBS = [
   [24.98, 26.0, '¿Tienes gato?'], [26.0, 27.58, 'Aquí no podrías tenerlo:'], [27.58, 28.52, 'están prohibidos'], [28.52, 29.95, 'para proteger a las aves.'],
   [30.0, 31.26, 'Y lo más raro…'], [31.3, 32.6, 'si vas a dar a luz,'], [32.6, 33.8, 'te mandan al continente'], [33.8, 35.25, 'semanas antes.'],
   [35.3, 37.15, 'Y desde 1950'], [37.2, 39.03, 'no se entierra a nadie aquí,'], [39.05, 40.12, 'porque el hielo no deja'], [40.12, 41.9, 'que los cuerpos se descompongan.'],
-  [42.0, 43.16, '¿Tú aguantarías?'], [43.16, 44.7, 'Comenta sí o no…'], [44.72, 99, 'porque…'],
+  [42.0, 43.16, '¿Tú aguantarías?'], [43.16, 44.7, 'Comenta sí o no…'], [44.72, 46.4, 'porque si vivieras aquí…'],
 ];
 
 // ---------- utilidades ----------
@@ -83,10 +83,13 @@ function camera(t) {
     const k = easeInOut(prog(t, 35.3, 36.5));
     return [lerp(target[0], LYB[0], k), lerp(target[1], LYB[1] - 0.15, k), mid * Math.pow(zoomIn / mid, k), 0];
   }
-  // salida: alejar y volver a girar (enlaza con el inicio)
+  // salida: alejar y acelerar el giro hasta el estado exacto del fotograma 0 (bucle sin salto)
+  const TEND = 47.6;
   const k = easeInOut(prog(t, 42, 44.2));
-  const spin = Math.pow(prog(t, 43, 45.1), 2) * 160;
-  return [LYB[0] - spin, lerp(LYB[1] - 0.15, 25 + (LYB[1] - 28) * (1 - prog(t, 43, 45.1)), prog(t, 42.5, 45.1)), zoomIn * Math.pow(globe / zoomIn, k), 0];
+  const u = prog(t, 43, TEND);
+  const spin = Math.pow(u, 3) * 540;
+  const lat = lerp(LYB[1] - 0.15, 25, easeInOut(prog(t, 42.5, TEND)));
+  return [LYB[0] - spin, lat, zoomIn * Math.pow(globe / zoomIn, k), 0];
 }
 
 // ---------- capas ----------
@@ -122,7 +125,7 @@ function drawMap(t) {
   ctx.beginPath(); others.forEach(f => path(f)); ctx.fillStyle = '#5f7f93'; ctx.fill();
   ctx.strokeStyle = 'rgba(10,25,40,0.6)'; ctx.lineWidth = 1; ctx.stroke();
   // Noruega resaltada
-  const hl = prog(t, 3.2, 4.6);
+  const hl = prog(t, 3.2, 4.6) * (1 - prog(t, 45.6, 47.2));
   ctx.beginPath(); norway.forEach(f => path(f));
   ctx.fillStyle = `rgb(${lerp(95, 236, hl)},${lerp(127, 242, hl)},${lerp(147, 246, hl)})`; ctx.fill();
   ctx.strokeStyle = `rgba(255,200,80,${0.9 * hl})`; ctx.lineWidth = 3; ctx.stroke();
@@ -251,7 +254,7 @@ function drawGraves(t) {
 function drawCards(t) {
   const top = 330;
   // gancho
-  const h = win(t, 0.0, 4.8, 0.25);
+  const h = t < 4.8 ? 1 - prog(t, 4.55, 4.8) : 0;
   if (h > 0) {
     text('SI VIVIERAS AQUÍ…', W / 2, top - 70, 58, { alpha: h, color: '#ffcf4a', stroke: 12 });
     const s1 = pop(prog(t, 1.65, 2.05));
@@ -306,7 +309,9 @@ function drawCards(t) {
     chip('NO SE ENTIERRA A NADIE', W / 2, top + 160, 48, '#0b2a4a', '#fff', win(t, 37.3, 42.0, 0.25), pop(prog(t, 37.35, 37.7)));
   }
   // cierre
-  const o = win(t, 42.1, 99, 0.25);
+  const hdr = prog(t, 44.9, 45.3);
+  if (hdr > 0) text('SI VIVIERAS AQUÍ…', W / 2, top - 70, 58, { alpha: hdr, color: '#ffcf4a', stroke: 12 });
+  const o = win(t, 42.1, 45.0, 0.25);
   if (o > 0) {
     const s = pop(prog(t, 42.1, 42.5));
     ctx.save(); ctx.translate(W / 2, top + 20); ctx.scale(s, s);
