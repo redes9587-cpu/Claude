@@ -240,22 +240,22 @@ function S_dry(t, T, sh) {
 // ---------------------------------------------------------------- 3. el calcio y el oxalato se juntan en cristales
 function S_minerals(t, T, sh) {
   const c = F.drift(t, T, [540, 900, 1.0], [540, 900, 1.04]);
-  const cp = F.pop(t, B(sh, "ca"), 0.4), op = F.pop(t, B(sh, "ox"), 0.4), j = F.ease.inOut ? F.ease.inOut(F.prog(t, B(sh, "join"), 0.9)) : F.prog(t, B(sh, "join"), 0.9);
+  const cp = F.pop(t, B(sh, "ca"), 0.4), op = F.pop(t, B(sh, "ox"), 0.4), j = F.ease.inout ? F.ease.inout(F.prog(t, B(sh, "join"), 0.9)) : F.prog(t, B(sh, "join"), 0.9);
   return F.frame(c, () => {
     const R = F.rng(12), inner = [];
     for (let i = 0; i < 16; i++) {
-      const isCa = i % 2 === 0, a0 = R() * 6.28, d0 = 120 + 190 * R(), ph = R() * 6.28;
+      const isCa = i % 2 === 0, a0 = R() * 6.28, d0 = 110 + 180 * R(), ph = R() * 6.28;
       const fx = Math.cos(a0) * d0 + 18 * Math.sin(t * 0.9 + ph), fy = Math.sin(a0) * d0 + 14 * Math.cos(t * 0.8 + ph);
       const ca = i / 16 * 6.28, cd = i < 8 ? 46 : 92, cx = Math.cos(ca * (i < 8 ? 1 : 1)) * cd, cy = Math.sin(ca) * cd;
       const x = F.lerp(fx, cx, j), y = F.lerp(fy, cy, j);
-      inner.push(isCa ? caBall(x, y, 30, cp) : oxa(x, y, 38, t * 40 + i * 30, op));
+      inner.push(isCa ? caBall(x, y, 30, Math.max(0.55, cp)) : oxa(x, y, 38, t * 40 + i * 30, Math.max(0.55, op)));
     }
     if (j > 0.9) inner.unshift(F.glow(0, 0, 220, "#ffffff", 0.5 * (j - 0.9) * 10));
     return [F.bokeh(6, [-300, 300, 1700, 1500], t, 3, "#fff3c0", 0.08),
-      F.inset(540, 880, 400, inner, { p: F.pop(t, 0.05, 0.5), ring: "#ffffff", bg: "#f3cf55" }),
+      F.inset(540, 840, 380, inner, { p: F.pop(t, 0.05, 0.5), ring: "#ffffff", bg: "#f3cf55" }),
       F.pill("CALCIO", 300, 400, { p: cp, bg: "#7d86b8", size: 50 }),
       F.pill("OXALATO", 780, 400, { p: op, bg: "#7a4fe0", size: 50 }),
-      F.tag("Cristales", 540, 1370, { p: F.pop(t, B(sh, "join") + 0.6), size: 64, rot: -3 })];
+      F.tag("Cristales", 540, 1290, { p: F.pop(t, B(sh, "join") + 0.6), size: 64, rot: -3 })];
   }, null, PEE);
 }
 
@@ -285,16 +285,16 @@ function S_size(t, T, sh) {
     pebble(270, 1218, 9, 0, { seed: 2 }),
     F.inset(270, 740, 200, [pebble(0, 0, 90, t * 10, { seed: 2, face: true, mood: "smile" })], { p: sp, ring: "#ffffff", bg: "#fdf0cf", from: [270, 1210] }),
     F.pill("GRANO DE ARENA", 270, 470, { p: sp, bg: "#b9853f", size: 40 }),
-    pp > 0 ? F.at(640, 1100, pp, 0, F.circle(0, 0, 115, "#7ccf4a", { dark: "#4f9e2c", lite: "#c8f59a" }) + F.face(0, 4, 1.0, { mood: "happy", base: "#7ccf4a", lid: "#7ccf4a" })) : "",
-    pp > 0 ? pebble(895, 1104, 118 * pp, -t * 6, { seed: 6, face: true, mood: "smug" }) : "",
-    F.pill("CHÍCHARO", 640, 910, { p: F.pop(t, B(sh, "pea") + 0.1), bg: "#4f9e2c", size: 46 }),
+    pp > 0 ? F.at(590, 1100, pp, 0, F.circle(0, 0, 115, "#7ccf4a", { dark: "#4f9e2c", lite: "#c8f59a" }) + F.face(0, 4, 1.0, { mood: "happy", base: "#7ccf4a", lid: "#7ccf4a" })) : "",
+    pp > 0 ? pebble(840, 1104, 118 * pp, -t * 6, { seed: 6, face: true, mood: "smug" }) : "",
+    F.pill("CHÍCHARO", 590, 910, { p: F.pop(t, B(sh, "pea") + 0.1), bg: "#4f9e2c", size: 46 }),
   ], null, ["#3a6ea5", "#7fb3e0", "#d8ecff"]);
 }
 
 // ---------------------------------------------------------------- 6. cuando una baja por el tubo hacia la vejiga, puede doler muchísimo
 function S_ureter(t, T, sh) {
   const c = F.shake(F.drift(t, T, [540, 900, 1.02], [540, 980, 1.0]), t, B(sh, "pain"), 22);
-  const g0 = B(sh, "go"), k = F.ease.inOut ? F.ease.inOut(F.prog(t, g0, 2.6)) : F.prog(t, g0, 2.6), pain = t > B(sh, "pain");
+  const g0 = B(sh, "go"), k = F.ease.inout ? F.ease.inout(F.prog(t, g0, 2.6)) : F.prog(t, g0, 2.6), pain = t > B(sh, "pain");
   const P0 = [540, 700], P1 = [380, 880], P2 = [700, 1020], P3 = [540, 1170];
   const bz = (u, i) => (1 - u) ** 3 * P0[i] + 3 * (1 - u) ** 2 * u * P1[i] + 3 * (1 - u) * u * u * P2[i] + u ** 3 * P3[i];
   const sx = bz(k, 0), sy = bz(k, 1);
@@ -319,8 +319,8 @@ function S_pain(t, T, sh) {
   const sd = t > B(sh, "side"), dp = F.prog(t, B(sh, "doc"), 0.6);
   return F.frame(F.shake(c, t, B(sh, "pain") + 0.1, 10), () => [
     F.bokeh(6, [-300, 300, 1700, 900], t, 3, "#ffffff", 0.1),
-    F.person(360, 1400, 0.95, Object.assign({}, ME, { mood: sd ? "grit" : "worried", lean: sd ? -6 : 0, arms: [[30, 100], [15, 10]] })),
-    zaps(300, 1110, 1.0, F.prog(t, B(sh, "side"), 0.25), t),
+    F.person(360, 1400, 0.95, Object.assign({}, ME, { mood: sd ? "grit" : "worried", lean: sd ? 6 : 0, arms: [[15, 10], [30, 100]] })),
+    zaps(450, 1200, 1.0, F.prog(t, B(sh, "side"), 0.25), t),
     F.pop(t, B(sh, "blood")) > 0 ? F.at(700, 560 + F.bob(t, 6, 0.8), F.pop(t, B(sh, "blood")), 0, F.drop(0, 0, 52, { color: "#e8384f" })) : "",
     glass(880, 660, 0.6 * F.pop(t, B(sh, "urine")), 0.7, { liq: "#f08a7a" }),
     dp > 0 ? doctor(F.lerp(1250, 820, F.ease.out(dp)), 1400, 0.85, { mood: "happy", look: [-1, 0] }) : "",
@@ -421,9 +421,8 @@ function S_safe(t, T, sh) {
     out.push(kidney(760, 640 + F.bob(t, 8, 0.6), 0.9, { mood: kp > 0.5 ? "happy" : "smile", look: [-0.6, 0.6] }));
     out.push(F.arrow([[120, 1000], [480, 1120], [900, 1260]], { p: F.prog(t, e0, 0.6), color: "#ffffff", w: 22 }));
     for (let i = 0; i < 4; i++) {
-      const k = Math.max(0, (t - e0) * 0.6 - i * 0.18), x = F.lerp(120, 1100, k) - i * 10, y = 1000 + 260 * k;
-      const x0 = 160 + i * 110, y0 = 960;
-      const xx = t < e0 ? x0 : x, yy = t < e0 ? y0 + F.bob(t, 6, 0.8, i) : y;
+      const x0 = 160 + i * 110, y0 = 960 + F.bob(t, 6, 0.8, i), k = F.ease.in(Math.min(1, Math.max(0, (t - e0) * 0.7 - i * 0.1)));
+      const xx = F.lerp(x0, 1250, k), yy = F.lerp(y0, 1300, k);
       out.push(caBall(xx, yy, 34, 1, { face: true, mood: "happy" }), oxa(xx + 40, yy - 4, 30, i * 30, 1));
     }
     out.push(check(900, 470, 56, kp));
@@ -443,7 +442,7 @@ function S_diet(t, T, sh) {
     mp > 0 ? glass(180, 1180, 0.95 * mp, 0.85, { liq: "#fbf8ff", face: true }) : "", mp > 0 ? cheese(330, 1180, 0.7 * mp) : "",
     sp > 0 ? salt(560, 1180, 0.95 * sp * ss) : "",
     ep > 0 ? meat(850, 1130, 1.0 * ep * ms) : "",
-    F.pill("CALCIO NORMAL", 250, 860, { p: F.pop(t, B(sh, "milk") + 0.1), bg: C.green, size: 40 }),
+    F.pill("CALCIO NORMAL", 290, 860, { p: F.pop(t, B(sh, "milk") + 0.1), bg: C.green, size: 40 }),
     F.pill("MENOS SAL", 560, 720, { p: F.pop(t, B(sh, "salt") + 0.1), bg: "#4a5278", size: 40 }),
     F.pill("MENOS CARNE", 850, 940, { p: F.pop(t, B(sh, "meat") + 0.1), bg: "#9a2e36", size: 40 }),
     F.pill("OTRO ESTUDIO", 540, 380, { p: F.pop(t, B(sh, "board")), bg: "#3b2a9e", size: 48 }),
@@ -499,11 +498,11 @@ function S_together(t, T, sh) {
 function S_end(t, T, sh) {
   const c = F.drift(t, T, [540, 980, 1.06], [540, 960, 1.0]);
   const f0 = B(sh, "form"), d0 = B(sh, "drip");
-  const r = 30 + 40 * F.prog(t, f0, 0.5) + 30 * F.prog(t, d0, 1.0);
+  const r = (30 + 40 * F.prog(t, f0, 0.5) + 30 * F.prog(t, d0, 1.0)) * (1 - 0.55 * F.prog(t, B(sh, "prev"), 1.6));
   return F.frame(c, () => {
     const out = [F.bokeh(9, [-300, 200, 1700, 1600], t, 6, "#ffffff", 0.06)];
     out.push(kidney(540, 560 + F.bob(t, 8, 0.5), 0.85, { mood: t > B(sh, "glass") ? "happy" : "smile", blink: (t % 2.6) < 0.12 ? 1 : 0 }));
-    out.push(pebble(270, 1230, r, t * 6, { seed: 5, face: r > 60, mood: "smug" }));
+    out.push(pebble(270, 1230, r, t * 6, { seed: 5, face: r > 45, mood: t > B(sh, "prev") + 0.4 ? "worried" : "smug" }));
     if (t > d0) for (let i = 0; i < 3; i++) { const k = ((t - d0) * 1.1 + i / 3) % 1; out.push(F.drop(270, F.lerp(880, 1230 - r, k), 18, { color: PEE1 })); }
     [["prev", 600], ["glass", 780], ["glass2", 960]].forEach(([b, x], i) => {
       const p = F.pop(t, B(sh, b), 0.4);
