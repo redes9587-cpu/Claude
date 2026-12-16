@@ -1,0 +1,9 @@
+{
+ "pills": [
+  {"text": "Barnes Wallis · 1942", "beat": "wallis", "seconds": 3.4},
+  {"text": "Escuadrón 617 · mayo 1943", "beat": "raid", "seconds": 3.4}
+ ],
+ "cuts": {"default": "whip"},
+ "whip_frames": 3,
+ "music_db": -21
+}

@@ -226,12 +226,48 @@ def sky_world(hdr_path=None, strength=1.0, rotation_deg=0.0):
         nt.links.new(env.outputs["Color"], mix.inputs[6])
         nt.links.new(mix.outputs[2], bg.inputs["Color"])
     else:
-        sky = nt.nodes.new("ShaderNodeTexSky")
-        _try(sky, "sky_type", "NISHITA")
-        _try(sky, "sun_elevation", math.radians(45))
-        _try(sky, "sun_rotation", math.radians(-35 - rotation_deg))
-        nt.links.new(sky.outputs["Color"], bg.inputs["Color"])
-        _SKY.update({"sky": sky, "sun_az": math.radians(-35), "sun_el": math.radians(45), "horizon": (0.55, 0.62, 0.72), "path": None})
+        # no sky picture: a painted sky made in code (blue gradient + soft noise clouds), so no download is needed
+        coord = nt.nodes.new("ShaderNodeTexCoord")
+        sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+        nt.links.new(coord.outputs["Generated"], sep.inputs[0])
+        grad = nt.nodes.new("ShaderNodeValToRGB")
+        horizon = col("#d4e2ef")[:3]
+        cr = grad.color_ramp
+        cr.elements[0].position, cr.elements[0].color = 0.0, (*horizon, 1)
+        cr.elements[1].position, cr.elements[1].color = 0.55, col("#2f6db8")
+        e = cr.elements.new(0.12)
+        e.color = col("#8fb6de")
+        nt.links.new(sep.outputs["Z"], grad.inputs["Fac"])
+        # clouds: noise on the view direction, squashed toward the horizon so they look like a cloud deck
+        mp = nt.nodes.new("ShaderNodeMapping")
+        mp.inputs["Scale"].default_value = (1.0, 1.0, 3.0)
+        mp.inputs["Rotation"].default_value[2] = math.radians(rotation_deg)
+        nt.links.new(coord.outputs["Generated"], mp.inputs["Vector"])
+        nz = nt.nodes.new("ShaderNodeTexNoise")
+        nz.inputs["Scale"].default_value = 2.2
+        _try(nz.inputs["Detail"], "default_value", 8.0)
+        _try(nz.inputs["Roughness"], "default_value", 0.6)
+        nt.links.new(mp.outputs["Vector"], nz.inputs["Vector"])
+        cm = nt.nodes.new("ShaderNodeValToRGB")
+        cm.color_ramp.elements[0].position = 0.5
+        cm.color_ramp.elements[1].position = 0.68
+        nt.links.new(nz.outputs["Fac"], cm.inputs["Fac"])
+        # no clouds right at the horizon or straight up
+        band = nt.nodes.new("ShaderNodeMapRange")
+        band.inputs["From Min"].default_value = 0.02
+        band.inputs["From Max"].default_value = 0.10
+        nt.links.new(sep.outputs["Z"], band.inputs["Value"])
+        mulc = nt.nodes.new("ShaderNodeMath")
+        mulc.operation = "MULTIPLY"
+        nt.links.new(cm.outputs["Color"], mulc.inputs[0])
+        nt.links.new(band.outputs["Result"], mulc.inputs[1])
+        mix = nt.nodes.new("ShaderNodeMix")
+        mix.data_type = "RGBA"
+        nt.links.new(mulc.outputs[0], mix.inputs[0])
+        nt.links.new(grad.outputs["Color"], mix.inputs[6])
+        mix.inputs[7].default_value = col("#f4f6f8")
+        nt.links.new(mix.outputs[2], bg.inputs["Color"])
+        _SKY.update({"sky": None, "sun_az": math.radians(-35), "sun_el": math.radians(45), "horizon": horizon, "path": None})
     nt.links.new(bg.outputs["Background"], out.inputs["Surface"])
     return wd
 
