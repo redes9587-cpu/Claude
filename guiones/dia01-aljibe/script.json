@@ -1,0 +1,65 @@
+{
+ "title": "Cómo un hoyo en tu jardín se convierte en un aljibe",
+ "voice": "em_alex",
+ "lang": "es",
+ "speed": 1.2,
+ "lines": [
+  {
+   "id": "open",
+   "text": "Si cavas un hoyo en tu jardín y lo llenas con la lluvia del tejado, tienes un aljibe."
+  },
+  {
+   "id": "leak",
+   "text": "Pero la tierra se bebe el agua, y al día siguiente el hoyo está vacío."
+  },
+  {
+   "id": "tank",
+   "text": "Así que entierras un depósito de plástico grueso, y el canalón del tejado lo llena por un tubo."
+  },
+  {
+   "id": "dirty",
+   "text": "Pero los primeros litros de cada lluvia arrastran el polvo, las hojas y la caca de pájaro."
+  },
+  {
+   "id": "flush",
+   "text": "Así que pones un tubo que se llena primero con esa agua sucia, y cuando está lleno, deja pasar la limpia. Esto es un desviador de primeras lluvias.",
+   "pause": 0.3
+  },
+  {
+   "id": "mud",
+   "text": "Pero cada chorro que cae dentro remueve el barro del fondo, y el agua se enturbia."
+  },
+  {
+   "id": "calm",
+   "text": "Así que el tubo baja hasta el fondo y se curva hacia arriba, y el agua entra despacio sin levantar el barro. Esto es un tranquilizador de entrada.",
+   "pause": 0.3
+  },
+  {
+   "id": "pump",
+   "text": "Para sacarla, la bomba aspira desde una boya, cerca de la superficie, lejos del barro y de lo que flota. Esto es una aspiración flotante.",
+   "pause": 0.3
+  },
+  {
+   "id": "green",
+   "text": "Pero si le entra luz, el agua se vuelve verde. Por eso el depósito va enterrado y a oscuras: sin luz, las algas no crecen."
+  },
+  {
+   "id": "storm",
+   "text": "Pero llega una tormenta, el depósito se llena y el agua empieza a subir por el canalón."
+  },
+  {
+   "id": "over",
+   "text": "Así que un tubo en lo alto se lleva lo que sobra a una zanja de grava. Esto es un rebosadero.",
+   "pause": 0.3
+  },
+  {
+   "id": "liters",
+   "text": "Y aquí viene lo increíble: un milímetro de lluvia sobre un metro cuadrado de tejado es un litro de agua. Una lluvia de un centímetro sobre un tejado de cien metros cuadrados son casi mil litros."
+  },
+  {
+   "id": "end",
+   "text": "Conecta una manguera para regar el huerto. Felicidades, has construido un aljibe."
+  }
+ ],
+ "pause": 0.08
+}
