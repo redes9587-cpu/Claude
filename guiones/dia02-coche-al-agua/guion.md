@@ -1,15 +1,17 @@
 # Día 2 · ¿Qué harías tú?: "Tu coche cae al agua"
 
-- **Estilo:** `estilos/supervivencia-thriller.md` (personaje Rafa; voz propuesta Miguel `eA1KGxXkPw301wzoKzzz`, pendiente de confirmar)
+- **Estilo:** `estilos/supervivencia-thriller.md` (personaje Rafa; voz Miguel `eA1KGxXkPw301wzoKzzz`, modelo `eleven_v4`)
 - **Duración objetivo:** 52–58 s · **156 palabras** (a ~170 palabras/min)
 - **Espectador:** de 18 a 45 años, que conduce o va en coche a diario, a veces con niños. Le toca el miedo de "¿y si me pasa a mí?". Se lleva 4 pasos que puede recordar.
+
+> **La voz final es `voz_v4.txt`**: el mismo texto, humanizado y con etiquetas de emoción para `eleven_v4`. La tabla de abajo es el plan de imagen. Si la voz y la tabla no coinciden palabra por palabra, manda `voz_v4.txt`.
 
 ## Guion con planos
 | Tiempo | Voz | Imagen (Rafa, stickman con chaleco naranja) | Texto en pantalla |
 |---|---|---|---|
 | 0–3 s | Tu coche acaba de caer a un río. Tienes, más o menos, un minuto. | El coche cae y salpica, con Rafa al volante. Arranca la cuenta atrás 60. | **60** (cuenta atrás) |
 | 3–7 s | Y lo primero que vas a querer hacer… te pone en peligro. | Primer plano de los ojos de Rafa, que mira el móvil. | |
-| 7–11 s | Coger el móvil para llamar a emergencias. No. Cada segundo cuenta. | Rafa coge el móvil; una X roja lo tacha. | ❌ LLAMAR |
+| 7–11 s | Agarrar el móvil para llamar a emergencias. No. Cada segundo cuenta. | Rafa coge el móvil; una X roja lo tacha. | ❌ LLAMAR |
 | 11–16 s | Empujar la puerta. Tampoco: el agua aprieta desde fuera y casi no se mueve. | Rafa empuja la puerta; flechas azules de agua la presionan desde fuera. | ❌ PUERTA |
 | 16–20 s | Y no esperes a que se llene de agua para abrirla. Ese consejo de película llega tarde. | El agua sube por dentro; la imagen se congela. | ❌ ESPERAR |
 | 20–22 s | ¿A que tú también habrías empujado la puerta? | Rafa mira a cámara, avergonzado. | ¿Tú también? |

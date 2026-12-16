@@ -1,8 +1,10 @@
 # Día 3 · Inventos que te salvan la vida: "El clic que regalaron"
 
-- **Estilo:** `estilos/avatar-explicador.md` (personaje Nico; voz propuesta Alex `HQ5bXqNBmx4NxyFLSjCA`, pendiente de confirmar)
+- **Estilo:** `estilos/avatar-explicador.md` (personaje Nico; voz Daniel `OBZYgl3mMau7WE6jCWvm`, modelo `eleven_v4`)
 - **Duración objetivo:** 52–58 s · **166 palabras** (a ~170 palabras/min)
 - **Espectador:** de 18 a 45 años, que se pone el cinturón por costumbre y nunca se ha preguntado por qué es así. Le despierta curiosidad, y un poco de orgullo de "yo sí me lo pongo". Se lleva una historia para contar en el coche.
+
+> **La voz final es `voz_v4.txt`**: el mismo texto, humanizado y con etiquetas de emoción para `eleven_v4`. La tabla de abajo es el plan de imagen. Si la voz y la tabla no coinciden palabra por palabra, manda `voz_v4.txt`.
 
 ## Guion con planos
 | Tiempo | Voz | Imagen (Nico, camiseta amarilla y gafas redondas) | Texto en pantalla |
