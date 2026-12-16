@@ -37,3 +37,6 @@ Si tu coche cae al agua tienes alrededor de un minuto. Cinturón, ventana, niño
 | No romper el parabrisas: es laminado y el morro se hunde primero | segura | [NPR](https://www.npr.org/2024/03/26/1241003930/car-submerged-underwater-escape), [IFLScience](https://www.iflscience.com/how-common-safety-myths-about-submerged-cars-may-actually-kill-69780) |
 | Esperar a que se llene para abrir la puerta es un mito peligroso | segura | [IFLScience](https://www.iflscience.com/how-common-safety-myths-about-submerged-cars-may-actually-kill-69780) |
 | "Rómpela por una esquina" | práctica habitual con martillos y punzones rompecristales | **Revisar:** algunos coches nuevos llevan ventanillas laminadas que no se rompen. Por eso el paso 2 dice primero "ábrela ya". Si quieres, añade en pantalla "Si tus ventanillas son laminadas, ábrelas antes". |
+
+## Voz final
+`voz_final.mp3`: toma 1 elegida, con la voz de la hoja de estilo y `eleven_v4`. La toma 2 sigue en el historial de ElevenLabs.

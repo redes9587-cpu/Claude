@@ -14,6 +14,7 @@ Estado: voz elegida por su sonido humano. Personaje pendiente de confirmar.
 - **Etiquetas solo donde cambia el tono**, de 5 a 8 por vídeo, en inglés y entre corchetes: `[nervous]`, `[softly]`, `[exhales]`, `[chuckles]`, `[pause]`. Nunca acciones (`[runs]`): no se interpretan.
 - **Un momento imperfecto por vídeo:** un suspiro, una risa corta o un comentario propio ("Yo me lo pienso"). Es lo que más suena a persona.
 - **Palabras de la calle en español neutro:** "agarrar", no "coger" (en parte de América es vulgar); "móvil" o "celular" según el público objetivo.
+- **Una sola toma por vídeo** (`generations_count: 1`): dos tomas cuestan el doble. Solo se repite si una palabra sale mal.
 - **Sin `voice_settings` de velocidad:** el ritmo se marca con `[slowly]`, `[pause]` y la puntuación.
 - El texto exacto que se envía a ElevenLabs va en `voz_v4.txt` dentro de la carpeta de cada guion.
 - Prohibido: consejos sin fuente oficial o de experto citado; sangre o heridas; prometer que "así sobrevives siempre".

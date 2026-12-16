@@ -34,3 +34,6 @@ El cinturón de tres puntos se inventó en 1959… y su dueño lo dejó libre pa
 | −45 % de riesgo de lesión mortal en asientos delanteros (turismos) | segura: cifra de la NHTSA, citada de memoria | **Revisar el enlace en nhtsa.gov antes de publicar** |
 | "Muchos coches solo traían una banda por la cintura" | segura (cinturón de dos puntos) | [DPMA](https://www.dpma.de/en/explore/milestones/inventions-that-made-history/three-point-safety-belt) |
 | Ojo marca: no usar el logo de Volvo en el dibujo, solo el nombre en texto | — | evita problemas de marca registrada |
+
+## Voz final
+`voz_final.mp3`: toma 1 elegida, con la voz de la hoja de estilo y `eleven_v4`. La toma 2 sigue en el historial de ElevenLabs.
