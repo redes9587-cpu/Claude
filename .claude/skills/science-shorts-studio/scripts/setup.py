@@ -22,7 +22,7 @@ from _common import HOME, ENV_FILE, LANGS
 PKGS = ["numpy", "pillow", "imageio-ffmpeg", "kokoro-onnx", "soundfile", "faster-whisper", "websockets"]
 FILES = [("https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx", "models/kokoro-v1.0.onnx"),
          ("https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin", "models/voices-v1.0.bin"),
-         ("https://github.com/google/fonts/raw/main/ofl/nunito/Nunito%5Bwght%5D.ttf", "fonts/Nunito.ttf")]
+         ("https://raw.githubusercontent.com/google/fonts/main/ofl/nunito/Nunito%5Bwght%5D.ttf", "fonts/Nunito.ttf")]
 WIN, MAC = os.name == "nt", sys.platform == "darwin"
 VENV = os.path.join(HOME, "venv")
 PY = os.path.join(VENV, "Scripts", "python.exe") if WIN else os.path.join(VENV, "bin", "python")

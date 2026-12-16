@@ -6,7 +6,7 @@ Molde de cada episodio: gancho → cómo se forma, por dentro del cuerpo → el 
 
 | # | Episodio | Carpeta | Guion | Video |
 |---|---|---|---|---|
-| 1 | Diabetes tipo 2 | `01_diabetes_tipo_2/` | Aprobado (15-12-2026) | Pendiente |
+| 1 | Diabetes tipo 2 | `01_diabetes_tipo_2/` | Aprobado (15-12-2026) | En render (16-12-2026) |
 | 2 | Piedras en los riñones | | | |
 | 3 | Cáncer: la célula que olvida frenar | | | |
 | 4 | Presión alta | | | |

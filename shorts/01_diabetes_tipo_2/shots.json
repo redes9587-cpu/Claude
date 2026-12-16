@@ -1,61 +1,51 @@
 {
  "slug": "diabetes_tipo_2",
- "music": {
-  "gain": 1.0,
-  "bpm": 84,
-  "root": 146.83,
-  "mood": "wonder"
- },
- "cover": 0,
+ "music": {"gain": 1.0, "bpm": 84, "root": 146.83, "mood": "wonder"},
+ "cover": "3.0s",
  "shots": [
-  {
-   "fn": "S_title",
-   "at": 0,
-   "what": "the title card",
-   "beats": {
-    "title": [
-     0.05,
-     "pop",
-     0.35
-    ],
-    "t2": [
-     0.6,
-     "pop",
-     0.3
-    ]
-   }
-  },
-  {
-   "fn": "S_inset",
-   "at": 2,
-   "transition": "zoom",
-   "focus": [
-    540,
-    820
-   ],
-   "what": "a magnifier",
-   "beats": {
-    "inset": [
-     0.05,
-     "pop",
-     0.3
-    ],
-    "label": 0.8
-   }
-  },
-  {
-   "fn": "S_compare",
-   "at": 3,
-   "transition": "slide",
-   "what": "a comparison",
-   "beats": {
-    "tip": [
-     0.3,
-     "thud",
-     0.5
-    ],
-    "num": 0.9
-   }
-  }
+  {"fn": "S_title", "at": 0, "what": "portada: una gota de sangre con cara sostiene una cucharita; el azúcar aparece en la cuchara; el título en 2 líneas",
+   "beats": {"title": [0.05, "pop", 0.35], "hold": ["guarda", "pop", 0.25], "t2": ["cucharadita", "pop", 0.3], "sugar": ["azucar", "sparkle", 0.3]},
+   "sfx": [["shimmer", 0.06, 0.25]]},
+  {"fn": "S_soda", "at": 3, "transition": "slide", "what": "una lata de refresco sin marca; 10 cucharitas aparecen una tras otra en fila; etiqueta MÁS DE 10",
+   "beats": {"can": ["refresco", "pop", 0.35], "spoons": ["trae", null], "tag": ["diez", "thud", 0.5]}},
+  {"fn": "S_where", "at": 5, "transition": "zoom", "focus": [540, 900], "what": "dentro de un vaso sanguíneo: glóbulos rojos y cubitos de azúcar flotando; un ? sobre el azúcar",
+   "beats": {"q": ["va", "boing", 0.3], "glow": ["azucar#2", "shimmer", 0.25]}, "amb": {"kind": "bubbles", "level": 0.35}},
+  {"fn": "S_key", "at": 8, "transition": "zoom", "focus": [540, 900], "what": "la insulina es una llave dorada con cara; abre la puerta de una célula y el azúcar entra",
+   "beats": {"key": ["llave", "ding", 0.35], "open": ["abre", "click", 0.4], "enter": ["11.86s", "swish", 0.3]}, "amb": {"kind": "hum", "level": 0.2}},
+  {"fn": "S_eat", "at": 12, "transition": "slide", "what": "tú en la mesa; los platos se apilan día tras día",
+   "beats": {"p1": ["comes", "pop", 0.3], "p2": ["mas", "pop", 0.3], "p3": ["dia", "pop", 0.3]}},
+  {"fn": "S_lock", "at": 14, "transition": "zoom", "focus": [540, 860], "what": "la cerradura de la célula se llena de grasa; la llave se atasca y suda",
+   "beats": {"gunk": ["cerraduras", "bloop", 0.3], "jam": ["atascando", "thud", 0.45]}},
+  {"fn": "S_pancreas", "at": 16, "transition": "slide", "what": "el páncreas como una fábrica con cara que saca llaves por una banda; cada vez más rápido",
+   "beats": {"keys": ["fabrica", "pop", 0.3], "fast": ["compensar", "riser", 0.2]}, "amb": {"kind": "hum", "level": 0.25}},
+  {"fn": "S_years", "at": 19, "transition": "cut", "what": "un calendario que pasa hojas de año en año; tú tranquilo, sin notar nada",
+   "beats": {"flip": ["anos", "tick", 0.2], "you": ["notes", "pop", 0.3]}, "sfx": [["tick", 0.15, 0.14, {"n": 6, "step": 0.18}]]},
+  {"fn": "S_tired", "at": 21, "transition": "cut", "what": "el páncreas agotado, con sueño; la última llave cae al suelo",
+   "beats": {"drop": ["alcanza", "boing", 0.3]}},
+  {"fn": "S_outside", "at": 22, "transition": "zoom", "focus": [540, 820], "what": "la célula con la puerta trabada; el azúcar se amontona afuera, en la sangre",
+   "beats": {"pile": ["azucar#4", "bloop", 0.3], "out": ["afuera", "thud", 0.4], "blood": ["sangre#2", null]}, "amb": {"kind": "bubbles", "level": 0.35}},
+  {"fn": "S_diabetes", "at": 25, "transition": "iris", "focus": [540, 900], "what": "la sangre llena de azúcar; etiqueta DIABETES TIPO 2",
+   "beats": {"tag": ["diabetes", "thud", 0.55], "two": ["dos", "pop", 0.35]}},
+  {"fn": "S_world", "at": 27, "transition": "slide", "what": "una multitud de personitas se llena; un contador sube a 589 millones",
+   "beats": {"count": ["quinientos-ochenta-y-nueve", "tick", 0.3], "adults": ["adultos", "pop", 0.3]}, "sfx": [["tick", "quinientos-ochenta-y-nueve", 0.15, {"n": 8, "step": 0.12}]]},
+  {"fn": "S_unaware", "at": 30, "transition": "cut", "what": "10 personas en fila; 4 se iluminan con un signo de pregunta; etiqueta NO LO SABEN",
+   "beats": {"four": ["cuatro", "pop", 0.3], "q": ["saben", "boing", 0.35]}},
+  {"fn": "S_good", "at": 32, "transition": "iris", "focus": [540, 900], "what": "rayos de luz, la llave feliz; una señal roja de ALTO aparece en 'frenar'",
+   "beats": {"sun": ["noticia", "shimmer", 0.3], "stop": ["frenar", "thud", 0.5]}},
+  {"fn": "S_study", "at": 34, "transition": "slide", "what": "una tabla de estudio con una fila de personas; etiqueta PERSONAS EN RIESGO",
+   "beats": {"board": ["estudio", "pop", 0.3], "row": ["personas", "pop", 0.3], "risk": ["riesgo", "pop", 0.35]}},
+  {"fn": "S_habits", "at": 36, "transition": "cut", "move": true, "what": "tú caminando por las colinas; aparecen 'menos peso', un reloj de 30 min y 5 días marcados",
+   "beats": {"kg": ["peso", "pop", 0.3], "clock": ["media", "pop", 0.3], "days": ["semana", "ding", 0.3]}, "amb": {"kind": "wind", "level": 0.25},
+   "sfx": [["tick", "dias", 0.15, {"n": 5, "step": 0.14}]]},
+  {"fn": "S_risk", "at": 39, "transition": "zoom", "focus": [540, 900], "what": "dos barras de riesgo; la de hábitos baja; etiqueta -58 %",
+   "beats": {"fall": ["bajo", "whoosh", 0.3], "tag": ["cincuenta-y-ocho", "thud", 0.55]}},
+  {"fn": "S_walkmeal", "at": 41, "transition": "slide", "what": "un plato vacío y tú caminando; un cronómetro corre; etiqueta 2 A 5 MIN",
+   "beats": {"watch": ["dos#2", "tick", 0.3], "plate": ["despues", "pop", 0.3]}, "amb": {"kind": "wind", "level": 0.2}},
+  {"fn": "S_muscle", "at": 44, "transition": "zoom", "focus": [540, 900], "what": "una célula de músculo abre su puerta sola y el azúcar entra; la llave se sorprende",
+   "beats": {"flex": ["musculos", "boing", 0.3], "open": ["puerta", "click", 0.4], "key": ["sin#2", "pop", 0.3]}, "amb": {"kind": "hum", "level": 0.2}},
+  {"fn": "S_remission", "at": 48, "transition": "slide", "what": "10 personas; la mitad recibe un check verde; etiqueta REMISIÓN; aparece su médico",
+   "beats": {"half": ["mitad", "ding", 0.3], "tag": ["remision", "thud", 0.45], "slim": ["bajar#2", "swish", 0.25], "doc": ["medico", "pop", 0.35]}},
+  {"fn": "S_end", "at": 53, "transition": "iris", "focus": [540, 900], "what": "vuelve la gota con su cucharita; tú apareces y señalas: lo decides tú",
+   "beats": {"spoon": ["cucharadita#2", "sparkle", 0.3], "you": ["decides", "pop", 0.35]}}
  ]
 }
