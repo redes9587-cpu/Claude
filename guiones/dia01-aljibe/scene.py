@@ -187,8 +187,8 @@ def build(W, T):
     tile = W.box("square_metre", (1.0, 1.0, 0.012), (3.6, 2.6, 0.004), "arrow_blue")
     W.appear(tile, t_mm - 0.3, "pop", 0.4)
     W.rain(t_mm - 0.2, wd("liters", "litro") + 0.3, area=((3.1, 4.1), (2.1, 3.1)), n=30)
-    bottle = W.cyl("litre_bottle", 0.06, 0.26, (4.3, 2.4, 0.0), W.M("glass"), verts=24)
-    bwater = W.cyl("litre_water", 0.052, 0.24, (4.3, 2.4, 0.005), "flow", verts=24)
+    bottle = W.cyl("litre_bottle", 0.09, 0.36, (4.3, 2.4, 0.0), W.M("glass"), verts=24)
+    bwater = W.cyl("litre_water", 0.08, 0.33, (4.3, 2.4, 0.005), "flow", verts=24)
     W.appear(bottle, wd("liters", "litro") - 0.2, "pop", 0.3)
     W.level(bwater, [(wd("liters", "litro") - 0.1, 0.0), (wd("liters", "litro") + 0.5, 1.0)])
     t_m = wd("liters", "mil")
@@ -204,8 +204,8 @@ def build(W, T):
         cage.append(W.box(f"tote_ring_r{k}", (0.03, 1.03, 0.03), (4.1, 2.6, z), "steel"))
     W.vanish(tile, t_m - 0.6, "pop", 0.3); W.vanish(bottle, t_m - 0.6, "pop", 0.3); W.vanish(bwater, t_m - 0.6, "pop", 0.3)
     for o in [tote] + cage: W.appear(o, t_m - 0.5, "drop", 0.5, dist=2.0)
-    W.level(totew, [(t_m - 0.1, 0.0), (t_m + 1.2, 1.0)])
-    W.sfx("thud", t_m - 0.05, 0.6); W.sfx("pour", t_m, 0.35, dur=1.4)
+    W.level(totew, [(t_m - 0.1, 0.0), (t_m + 0.6, 1.0)])
+    W.sfx("thud", t_m - 0.05, 0.6); W.sfx("pour", t_m, 0.35, dur=0.8)
     for o in [tote, totew] + cage: W.vanish(o, s("end") + 0.2, "pop", 0.4)
     shots += [W.view("high", (3.6, 2.6, 0.0), s("liters"), wd("liters", "litro") + 0.6, push=0.15, slide=0.3),
               W.view("right", (3.4, 2.4, 0.3), wd("liters", "litro") + 0.6, t_m - 0.6, push=0.12, slide=-0.4),
